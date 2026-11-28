@@ -1,0 +1,135 @@
+PROCESS rf_trees_100 wasmtime RPS=100
+COMPLETE rf_trees_100 wasmtime RPS=100 runs=45/45
+PROCESS rf_trees_100 wasmtime RPS=600
+COMPLETE rf_trees_100 wasmtime RPS=600 runs=60/60
+PROCESS rf_trees_100 wasmtime RPS=2400
+COMPLETE rf_trees_100 wasmtime RPS=2400 runs=60/60
+PROCESS rf_trees_100 docker RPS=100
+COMPLETE rf_trees_100 docker RPS=100 runs=45/45
+PROCESS rf_trees_100 docker RPS=600
+COMPLETE rf_trees_100 docker RPS=600 runs=60/60
+PROCESS rf_trees_100 docker RPS=2400
+COMPLETE rf_trees_100 docker RPS=2400 runs=60/60
+PROCESS rf_trees_200 wasmtime RPS=100
+COMPLETE rf_trees_200 wasmtime RPS=100 runs=60/60
+PROCESS rf_trees_200 wasmtime RPS=600
+COMPLETE rf_trees_200 wasmtime RPS=600 runs=60/60
+PROCESS rf_trees_200 wasmtime RPS=2400
+COMPLETE rf_trees_200 wasmtime RPS=2400 runs=60/60
+PROCESS rf_trees_200 docker RPS=100
+COMPLETE rf_trees_200 docker RPS=100 runs=60/60
+PROCESS rf_trees_200 docker RPS=600
+COMPLETE rf_trees_200 docker RPS=600 runs=60/60
+PROCESS rf_trees_200 docker RPS=2400
+COMPLETE rf_trees_200 docker RPS=2400 runs=60/60
+PROCESS rf_trees_400 wasmtime RPS=100
+COMPLETE rf_trees_400 wasmtime RPS=100 runs=60/60
+PROCESS rf_trees_400 wasmtime RPS=600
+COMPLETE rf_trees_400 wasmtime RPS=600 runs=60/60
+PROCESS rf_trees_400 wasmtime RPS=2400
+COMPLETE rf_trees_400 wasmtime RPS=2400 runs=60/60
+PROCESS rf_trees_400 docker RPS=100
+COMPLETE rf_trees_400 docker RPS=100 runs=60/60
+PROCESS rf_trees_400 docker RPS=600
+COMPLETE rf_trees_400 docker RPS=600 runs=60/60
+PROCESS rf_trees_400 docker RPS=2400
+COMPLETE rf_trees_400 docker RPS=2400 runs=60/60
+PROCESS svm_c_0p03 wasmtime RPS=100
+COMPLETE svm_c_0p03 wasmtime RPS=100 runs=60/60
+PROCESS svm_c_0p03 wasmtime RPS=600
+COMPLETE svm_c_0p03 wasmtime RPS=600 runs=50/50
+PROCESS svm_c_0p03 wasmtime RPS=2400
+COMPLETE svm_c_0p03 wasmtime RPS=2400 runs=60/60
+PROCESS svm_c_0p03 docker RPS=100
+COMPLETE svm_c_0p03 docker RPS=100 runs=54/54
+PROCESS svm_c_0p03 docker RPS=600
+COMPLETE svm_c_0p03 docker RPS=600 runs=60/60
+PROCESS svm_c_0p03 docker RPS=2400
+COMPLETE svm_c_0p03 docker RPS=2400 runs=60/60
+PROCESS svm_c_0p1 wasmtime RPS=100
+COMPLETE svm_c_0p1 wasmtime RPS=100 runs=60/60
+PROCESS svm_c_0p1 wasmtime RPS=600
+COMPLETE svm_c_0p1 wasmtime RPS=600 runs=48/48
+PROCESS svm_c_0p1 wasmtime RPS=2400
+COMPLETE svm_c_0p1 wasmtime RPS=2400 runs=60/60
+PROCESS svm_c_0p1 docker RPS=100
+COMPLETE svm_c_0p1 docker RPS=100 runs=37/37
+PROCESS svm_c_0p1 docker RPS=600
+COMPLETE svm_c_0p1 docker RPS=600 runs=60/60
+PROCESS svm_c_0p1 docker RPS=2400
+COMPLETE svm_c_0p1 docker RPS=2400 runs=60/60
+PROCESS svm_c_0p3 wasmtime RPS=100
+COMPLETE svm_c_0p3 wasmtime RPS=100 runs=60/60
+PROCESS svm_c_0p3 wasmtime RPS=600
+COMPLETE svm_c_0p3 wasmtime RPS=600 runs=51/51
+PROCESS svm_c_0p3 wasmtime RPS=2400
+COMPLETE svm_c_0p3 wasmtime RPS=2400 runs=60/60
+PROCESS svm_c_0p3 docker RPS=100
+COMPLETE svm_c_0p3 docker RPS=100 runs=29/29
+PROCESS svm_c_0p3 docker RPS=600
+COMPLETE svm_c_0p3 docker RPS=600 runs=60/60
+PROCESS svm_c_0p3 docker RPS=2400
+COMPLETE svm_c_0p3 docker RPS=2400 runs=60/60
+PROCESS mlp_width_64 wasmtime RPS=100
+COMPLETE mlp_width_64 wasmtime RPS=100 runs=60/60
+PROCESS mlp_width_64 wasmtime RPS=600
+COMPLETE mlp_width_64 wasmtime RPS=600 runs=60/60
+PROCESS mlp_width_64 wasmtime RPS=2400
+COMPLETE mlp_width_64 wasmtime RPS=2400 runs=20/20
+PROCESS mlp_width_64 docker RPS=100
+COMPLETE mlp_width_64 docker RPS=100 runs=20/20
+PROCESS mlp_width_64 docker RPS=600
+COMPLETE mlp_width_64 docker RPS=600 runs=25/25
+PROCESS mlp_width_64 docker RPS=2400
+COMPLETE mlp_width_64 docker RPS=2400 runs=20/20
+PROCESS mlp_width_128 wasmtime RPS=100
+COMPLETE mlp_width_128 wasmtime RPS=100 runs=29/29
+PROCESS mlp_width_128 wasmtime RPS=600
+COMPLETE mlp_width_128 wasmtime RPS=600 runs=38/38
+PROCESS mlp_width_128 wasmtime RPS=2400
+COMPLETE mlp_width_128 wasmtime RPS=2400 runs=20/20
+PROCESS mlp_width_128 docker RPS=100
+COMPLETE mlp_width_128 docker RPS=100 runs=20/20
+PROCESS mlp_width_128 docker RPS=600
+COMPLETE mlp_width_128 docker RPS=600 runs=20/20
+PROCESS mlp_width_128 docker RPS=2400
+COMPLETE mlp_width_128 docker RPS=2400 runs=22/22
+PROCESS mlp_width_256 wasmtime RPS=100
+COMPLETE mlp_width_256 wasmtime RPS=100 runs=20/20
+PROCESS mlp_width_256 wasmtime RPS=600
+COMPLETE mlp_width_256 wasmtime RPS=600 runs=43/43
+PROCESS mlp_width_256 wasmtime RPS=2400
+COMPLETE mlp_width_256 wasmtime RPS=2400 runs=20/20
+PROCESS mlp_width_256 docker RPS=100
+COMPLETE mlp_width_256 docker RPS=100 runs=20/20
+PROCESS mlp_width_256 docker RPS=600
+COMPLETE mlp_width_256 docker RPS=600 runs=21/21
+PROCESS mlp_width_256 docker RPS=2400
+COMPLETE mlp_width_256 docker RPS=2400 runs=20/20
+{
+  "scaled_models": 9,
+  "serving_conditions": 54,
+  "matched_latency_comparisons": 27,
+  "wasmtime_lower_observed_p95": 27,
+  "docker_lower_observed_p95": 0,
+  "memory_comparisons": 63,
+  "memory_precision_passed": 63,
+  "decomposition_components": 297,
+  "decomposition_precision_passed": 146,
+  "repetition_means": 2537,
+  "coverage_and_record_limitations": [
+    {
+      "source": "/home/sallar/wasiMultitenant/research_enhancement/reports/wp4_scaled_gateway_adaptive/mlp_width_64/20261127_153850_3641588/mlp_width_64_wasmtime/rps600_rep21.requests.jsonl",
+      "reason": "Missing repetition summary"
+    }
+  ],
+  "interpretation": [
+    "Measured latency and memory are distinct conditions.",
+    "Native is compute attribution, not a deployment backend.",
+    "Wasmtime typed-call timing includes host-call overhead.",
+    "Crossover estimates are illustrative, not validated.",
+    "No synthetic Docker advantage is manufactured.",
+    "No automatic supervisor GO decision is asserted."
+  ]
+}
+WP4 BOUNDARY ANALYSIS FINISHED

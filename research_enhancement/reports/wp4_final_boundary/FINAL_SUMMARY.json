@@ -1,0 +1,26 @@
+{
+  "scaled_models": 9,
+  "serving_conditions": 54,
+  "matched_latency_comparisons": 27,
+  "wasmtime_lower_observed_p95": 27,
+  "docker_lower_observed_p95": 0,
+  "memory_comparisons": 63,
+  "memory_precision_passed": 63,
+  "decomposition_components": 297,
+  "decomposition_precision_passed": 146,
+  "repetition_means": 2537,
+  "coverage_and_record_limitations": [
+    {
+      "source": "/home/sallar/wasiMultitenant/research_enhancement/reports/wp4_scaled_gateway_adaptive/mlp_width_64/20261127_153850_3641588/mlp_width_64_wasmtime/rps600_rep21.requests.jsonl",
+      "reason": "Missing repetition summary"
+    }
+  ],
+  "interpretation": [
+    "Measured latency and memory are distinct conditions.",
+    "Native is compute attribution, not a deployment backend.",
+    "Wasmtime typed-call timing includes host-call overhead.",
+    "Crossover estimates are illustrative, not validated.",
+    "No synthetic Docker advantage is manufactured.",
+    "No automatic supervisor GO decision is asserted."
+  ]
+}
