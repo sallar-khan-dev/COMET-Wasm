@@ -1,0 +1,11 @@
+{
+  "original_harness": "/home/sallar/wasiMultitenant/COMET_Auto_Workplan_v4.py",
+  "original_harness_sha256": "9db002945513c331443360033b5844dbfbf3cdb57b493d405d35c9e48b03831e",
+  "patched_harness": "/home/sallar/wasiMultitenant/COMET_Auto_Workplan_v4_RF_Validated_20261124.py",
+  "corrected_image": "comet-wp1-rf:validated-20261123",
+  "image_digest": "sha256:694b2945ddfb6758e9ebd3f24435cd5ba74a0953faf493e54a0def73d15bbd9f",
+  "reason": "Historical RF image was superseded by the 2026-11-23 validated image; legacy image identity gate is stale.",
+  "pilot_preservation": "new run directory; existing 1,027 WP1 repetitions untouched",
+  "method": "same supervisor WP1 LR/RF open-loop rate grid, reference oracle, no-op, resource sampling",
+  "scope": "WP1 controlled pilot only; no native-process substitution; no GO asserted"
+}

@@ -1,0 +1,17 @@
+COMET-Wasm WP1–WP3 SUPERVISOR GATE: NO_GO
+Corrected WP1 pilot: 60 repetitions; 20/20 conditions; 0 request losses
+No-op headroom 4800 RPS: confirmed
+WP2: 98/98 density cells and all seven staged Wasmtime PSS measurements previously completed
+WP3: 13366428 valid paired backend service decompositions
+PASS: 9/16 plan evidence requirements
+
+UNRESOLVED WP1 §4.2 effective Wasmtime/native/Docker worker equivalence: Need comparable configured inference capacity and actual Linux thread/context-switch counts under load; native-process resource comparison is not present in this pilot
+UNRESOLVED WP1 §4.1 common gateway including native-process path: Native-process measurements through the same gateway are not demonstrated by this pilot
+UNRESOLVED WP1 §4.4 varied input/validation: Confirm actual run traces/golden equality and cross-path sequence with saved artifacts
+UNRESOLVED WP2 §5 Docker application PSS LR/RF: Missing Docker app PSS
+UNRESOLVED WP2 §5 separately attributable Docker runtime/helper PSS: Shim/helper PSS is not readable under current host permissions; report it as unavailable, not zero. Document whether separately attributable helper overhead can be measured.
+UNRESOLVED WP2 §5.1 Wasmtime JIT/AOT pilot deployment choice: Freeze and document measured deployment choice before WP4
+UNRESOLVED WP3 §6.2 warm tenant admission: The 2.5% limit is not a universal supervisor gate, but uncertainty and warm admission comparability must be documented; do not equate Docker start with new container creation
+
+WP4: NOT STARTED; supervisor STOP/GO remains unmet.
+Detailed report: /home/sallar/wasiMultitenant/research_enhancement/reports/wp1_wp3_consolidated_final/20261124_043546/FINAL_GATE.json

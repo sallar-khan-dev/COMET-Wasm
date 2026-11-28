@@ -1,0 +1,11 @@
+{
+  "wasmtime_warm_admission_batched": {
+    "n": 60,
+    "batch_size": 1000,
+    "mean_ms": 0.008290701516666665,
+    "student_t_95_relative_half_width_pct": 4.945850788527493,
+    "precision_2_5_pct_accepted": false
+  },
+  "docker_warm_start": "Existing accepted result retained; not rerun",
+  "wp1_wp3_stop_go": "NO_GO until all supervisor-required evidence is trustworthy"
+}

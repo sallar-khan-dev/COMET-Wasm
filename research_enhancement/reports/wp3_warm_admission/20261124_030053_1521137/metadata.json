@@ -1,0 +1,9 @@
+{
+  "scope": "Supervisor \u00a76.2 warm tenant admission; not deployment cold start",
+  "wasm_path": "/home/sallar/wasiMultitenant/wasm/tenant_lr_real/target/wasm32-unknown-unknown/release/tenant_lr_real.wasm",
+  "docker_image": "comet-wp1cap-lr:latest",
+  "docker_image_id": "sha256:883b5a144ebcc2cd75a22ce38b1f8dcf29a99cf0396feef939d12c9a054927e5",
+  "repetitions": 60,
+  "cpu": 0,
+  "generated_utc": "2026-11-24T03:00:53.803705+00:00"
+}

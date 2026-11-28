@@ -1,0 +1,1264 @@
+{
+  "timestamp_utc": "2026-11-24T04:35:46.514021+00:00",
+  "scope": "Single consolidated WP1\u2013WP3 supervisor decision from existing data",
+  "GO": false,
+  "decision": "NO_GO",
+  "completed_wp1_pilot": {
+    "repetitions": 60,
+    "cells": 20,
+    "losses": 0,
+    "conditions": [
+      {
+        "model": "lr",
+        "backend": "docker",
+        "rps": 100,
+        "repetitions": 3,
+        "offered": 4500,
+        "success": 4500,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "backend_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 0.95,
+          "mean": 1.1733333333333333,
+          "max": 1.42
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 0.88,
+          "mean": 0.95,
+          "max": 1.02
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.961906,
+          "mean": 2.1244199999999998,
+          "max": 2.237091
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.153234,
+          "mean": 2.27744,
+          "max": 2.349201
+        }
+      },
+      {
+        "model": "lr",
+        "backend": "docker",
+        "rps": 300,
+        "repetitions": 3,
+        "offered": 13500,
+        "success": 13500,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "backend_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 2.1,
+          "mean": 2.1466666666666665,
+          "max": 2.17
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 2.71,
+          "mean": 2.8233333333333333,
+          "max": 2.98
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.906893,
+          "mean": 2.023486,
+          "max": 2.114318
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.035557,
+          "mean": 2.14809,
+          "max": 2.224902
+        }
+      },
+      {
+        "model": "lr",
+        "backend": "docker",
+        "rps": 600,
+        "repetitions": 3,
+        "offered": 27000,
+        "success": 27000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "backend_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.136666666666667,
+          "max": 4.27
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 5.15,
+          "mean": 5.266666666666667,
+          "max": 5.36
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.804987,
+          "mean": 1.9053506666666666,
+          "max": 2.037013
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 1.937522,
+          "mean": 2.018228,
+          "max": 2.138592
+        }
+      },
+      {
+        "model": "lr",
+        "backend": "docker",
+        "rps": 1200,
+        "repetitions": 3,
+        "offered": 54000,
+        "success": 54000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "backend_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 7.66,
+          "mean": 7.706666666666667,
+          "max": 7.73
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 9.83,
+          "mean": 9.92,
+          "max": 10.03
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 2.034984,
+          "mean": 2.0655093333333334,
+          "max": 2.093732
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.323857,
+          "mean": 2.356676333333333,
+          "max": 2.418535
+        }
+      },
+      {
+        "model": "lr",
+        "backend": "docker",
+        "rps": 2400,
+        "repetitions": 3,
+        "offered": 108000,
+        "success": 108000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "backend_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 13.93,
+          "mean": 14.51,
+          "max": 15.4
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 16.67,
+          "mean": 16.823333333333334,
+          "max": 17.0
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 2.238277,
+          "mean": 2.2718463333333334,
+          "max": 2.31713
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.521269,
+          "mean": 2.567975,
+          "max": 2.598825
+        }
+      },
+      {
+        "model": "lr",
+        "backend": "wasmtime",
+        "rps": 100,
+        "repetitions": 3,
+        "offered": 4500,
+        "success": 4500,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "backend_threads": null,
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 1.49,
+          "mean": 1.74,
+          "max": 1.9
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 0.54,
+          "mean": 0.7233333333333334,
+          "max": 0.88
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.668275,
+          "mean": 1.8684893333333332,
+          "max": 2.08351
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 1.742205,
+          "mean": 1.9693903333333334,
+          "max": 2.232789
+        }
+      },
+      {
+        "model": "lr",
+        "backend": "wasmtime",
+        "rps": 300,
+        "repetitions": 3,
+        "offered": 13500,
+        "success": 13500,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "backend_threads": null,
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 2.17,
+          "mean": 2.1933333333333334,
+          "max": 2.24
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 1.56,
+          "mean": 1.6733333333333333,
+          "max": 1.83
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.964848,
+          "mean": 1.9989443333333334,
+          "max": 2.032211
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.071794,
+          "mean": 2.1149803333333335,
+          "max": 2.17226
+        }
+      },
+      {
+        "model": "lr",
+        "backend": "wasmtime",
+        "rps": 600,
+        "repetitions": 3,
+        "offered": 27000,
+        "success": 27000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "backend_threads": null,
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 4.14,
+          "mean": 4.16,
+          "max": 4.2
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 2.98,
+          "mean": 3.1166666666666667,
+          "max": 3.25
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.885644,
+          "mean": 1.9845116666666667,
+          "max": 2.107334
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 1.956877,
+          "mean": 2.0525160000000002,
+          "max": 2.176874
+        }
+      },
+      {
+        "model": "lr",
+        "backend": "wasmtime",
+        "rps": 1200,
+        "repetitions": 3,
+        "offered": 54000,
+        "success": 54000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "backend_threads": null,
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 7.59,
+          "mean": 7.636666666666667,
+          "max": 7.73
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 5.63,
+          "mean": 5.786666666666667,
+          "max": 5.9
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.885687,
+          "mean": 1.9067516666666666,
+          "max": 1.925914
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.118617,
+          "mean": 2.140591333333333,
+          "max": 2.166962
+        }
+      },
+      {
+        "model": "lr",
+        "backend": "wasmtime",
+        "rps": 2400,
+        "repetitions": 3,
+        "offered": 108000,
+        "success": 108000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "backend_threads": null,
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 13.87,
+          "mean": 13.976666666666667,
+          "max": 14.13
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 10.13,
+          "mean": 10.356666666666667,
+          "max": 10.47
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.77538,
+          "mean": 1.8005716666666667,
+          "max": 1.824904
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 1.93811,
+          "mean": 1.94982,
+          "max": 1.960398
+        }
+      },
+      {
+        "model": "rf",
+        "backend": "docker",
+        "rps": 100,
+        "repetitions": 3,
+        "offered": 4500,
+        "success": 4500,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "backend_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 1.22,
+          "mean": 1.3766666666666667,
+          "max": 1.49
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 0.95,
+          "mean": 0.9966666666666667,
+          "max": 1.02
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 2.201728,
+          "mean": 2.257760333333333,
+          "max": 2.30226
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.306237,
+          "mean": 2.351157,
+          "max": 2.380566
+        }
+      },
+      {
+        "model": "rf",
+        "backend": "docker",
+        "rps": 300,
+        "repetitions": 3,
+        "offered": 13500,
+        "success": 13500,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "backend_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 2.24,
+          "mean": 2.33,
+          "max": 2.44
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 2.85,
+          "mean": 2.8966666666666665,
+          "max": 2.92
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.983147,
+          "mean": 2.0719503333333336,
+          "max": 2.1347
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.102798,
+          "mean": 2.190302,
+          "max": 2.250091
+        }
+      },
+      {
+        "model": "rf",
+        "backend": "docker",
+        "rps": 600,
+        "repetitions": 3,
+        "offered": 27000,
+        "success": 27000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "backend_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 4.2,
+          "mean": 4.336666666666667,
+          "max": 4.47
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 5.56,
+          "mean": 5.693333333333333,
+          "max": 5.83
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.901415,
+          "mean": 2.03803,
+          "max": 2.261489
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.010452,
+          "mean": 2.2114603333333336,
+          "max": 2.400269
+        }
+      },
+      {
+        "model": "rf",
+        "backend": "docker",
+        "rps": 1200,
+        "repetitions": 3,
+        "offered": 54000,
+        "success": 54000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "backend_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 8.61,
+          "mean": 8.89,
+          "max": 9.13
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 10.53,
+          "mean": 10.86,
+          "max": 11.27
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 2.073232,
+          "mean": 2.1156746666666666,
+          "max": 2.14345
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.598393,
+          "mean": 3.178499,
+          "max": 4.043291
+        }
+      },
+      {
+        "model": "rf",
+        "backend": "docker",
+        "rps": 2400,
+        "repetitions": 3,
+        "offered": 108000,
+        "success": 108000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "backend_threads": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 14.87,
+          "mean": 15.133333333333333,
+          "max": 15.33
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 16.87,
+          "mean": 17.043333333333333,
+          "max": 17.33
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 2.295792,
+          "mean": 2.298268,
+          "max": 2.300927
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.583404,
+          "mean": 2.7463806666666666,
+          "max": 3.047741
+        }
+      },
+      {
+        "model": "rf",
+        "backend": "wasmtime",
+        "rps": 100,
+        "repetitions": 3,
+        "offered": 4500,
+        "success": 4500,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "backend_threads": null,
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 1.83,
+          "mean": 1.9,
+          "max": 1.97
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 0.61,
+          "mean": 0.7233333333333334,
+          "max": 0.81
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.960133,
+          "mean": 2.0571916666666668,
+          "max": 2.130632
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.041598,
+          "mean": 2.2016946666666666,
+          "max": 2.289751
+        }
+      },
+      {
+        "model": "rf",
+        "backend": "wasmtime",
+        "rps": 300,
+        "repetitions": 3,
+        "offered": 13500,
+        "success": 13500,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "backend_threads": null,
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 2.37,
+          "mean": 2.3933333333333335,
+          "max": 2.44
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 1.76,
+          "mean": 1.83,
+          "max": 1.9
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.762313,
+          "mean": 1.8982756666666667,
+          "max": 2.009908
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 1.889219,
+          "mean": 2.0199583333333333,
+          "max": 2.129108
+        }
+      },
+      {
+        "model": "rf",
+        "backend": "wasmtime",
+        "rps": 600,
+        "repetitions": 3,
+        "offered": 27000,
+        "success": 27000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "backend_threads": null,
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 4.47,
+          "mean": 4.54,
+          "max": 4.61
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 3.53,
+          "mean": 3.5733333333333333,
+          "max": 3.66
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.975218,
+          "mean": 2.018618666666667,
+          "max": 2.064242
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.094233,
+          "mean": 2.120157,
+          "max": 2.135871
+        }
+      },
+      {
+        "model": "rf",
+        "backend": "wasmtime",
+        "rps": 1200,
+        "repetitions": 3,
+        "offered": 54000,
+        "success": 54000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "backend_threads": null,
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 8.27,
+          "mean": 8.556666666666667,
+          "max": 8.73
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 6.8,
+          "mean": 6.956666666666667,
+          "max": 7.07
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.987785,
+          "mean": 2.001445,
+          "max": 2.021236
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.055705,
+          "mean": 2.0711026666666665,
+          "max": 2.089864
+        }
+      },
+      {
+        "model": "rf",
+        "backend": "wasmtime",
+        "rps": 2400,
+        "repetitions": 3,
+        "offered": 108000,
+        "success": 108000,
+        "lost": 0,
+        "gateway_threads": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "backend_threads": null,
+        "client_cpu_pct": {
+          "count": 3,
+          "min": 14.73,
+          "mean": 14.863333333333333,
+          "max": 14.93
+        },
+        "gateway_cpu_pct": {
+          "count": 3,
+          "min": 13.13,
+          "mean": 13.176666666666666,
+          "max": 13.2
+        },
+        "p95_ms": {
+          "count": 3,
+          "min": 1.950731,
+          "mean": 1.9838230000000001,
+          "max": 2.021275
+        },
+        "p99_ms": {
+          "count": 3,
+          "min": 2.186255,
+          "mean": 2.2152106666666667,
+          "max": 2.243286
+        }
+      }
+    ],
+    "resources": {
+      "('lr', 'wasmtime', 100)": {
+        "gateway": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "docker_backend": null
+      },
+      "('lr', 'wasmtime', 300)": {
+        "gateway": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "docker_backend": null
+      },
+      "('lr', 'wasmtime', 600)": {
+        "gateway": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "docker_backend": null
+      },
+      "('lr', 'wasmtime', 1200)": {
+        "gateway": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "docker_backend": null
+      },
+      "('lr', 'wasmtime', 2400)": {
+        "gateway": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "docker_backend": null
+      },
+      "('lr', 'docker', 100)": {
+        "gateway": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        }
+      },
+      "('lr', 'docker', 300)": {
+        "gateway": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        }
+      },
+      "('lr', 'docker', 600)": {
+        "gateway": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        }
+      },
+      "('lr', 'docker', 1200)": {
+        "gateway": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        }
+      },
+      "('lr', 'docker', 2400)": {
+        "gateway": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        }
+      },
+      "('rf', 'wasmtime', 100)": {
+        "gateway": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "docker_backend": null
+      },
+      "('rf', 'wasmtime', 300)": {
+        "gateway": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "docker_backend": null
+      },
+      "('rf', 'wasmtime', 600)": {
+        "gateway": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "docker_backend": null
+      },
+      "('rf', 'wasmtime', 1200)": {
+        "gateway": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "docker_backend": null
+      },
+      "('rf', 'wasmtime', 2400)": {
+        "gateway": {
+          "count": 3,
+          "min": 4.0,
+          "mean": 4.0,
+          "max": 4.0
+        },
+        "docker_backend": null
+      },
+      "('rf', 'docker', 100)": {
+        "gateway": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        }
+      },
+      "('rf', 'docker', 300)": {
+        "gateway": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        }
+      },
+      "('rf', 'docker', 600)": {
+        "gateway": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        }
+      },
+      "('rf', 'docker', 1200)": {
+        "gateway": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        }
+      },
+      "('rf', 'docker', 2400)": {
+        "gateway": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "count": 3,
+          "min": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        }
+      }
+    }
+  },
+  "checks": [
+    {
+      "requirement": "WP1 \u00a74.5 LR/RF pilot coverage",
+      "status": "PASS",
+      "evidence": "60 repetitions, 20/20 conditions",
+      "remaining": ""
+    },
+    {
+      "requirement": "WP1 \u00a74.3 observed 0 request loss in controlled pilot",
+      "status": "PASS",
+      "evidence": "0 lost requests across 828000 requests",
+      "remaining": ""
+    },
+    {
+      "requirement": "WP1 \u00a74.3 measured no-op headroom",
+      "status": "PASS",
+      "evidence": "4800 RPS offered, 14900/14900 successes in all four configurations",
+      "remaining": ""
+    },
+    {
+      "requirement": "WP1 \u00a74.2 server CPU pinning consistent within setup",
+      "status": "PASS",
+      "evidence": {
+        "lr_wasmtime": {
+          "gateway": "0"
+        },
+        "lr_docker": {
+          "gateway": "0",
+          "docker_backend": "0"
+        },
+        "rf_wasmtime": {
+          "gateway": "0"
+        },
+        "rf_docker": {
+          "gateway": "0",
+          "docker_backend": "0"
+        }
+      },
+      "remaining": "Some baseline CPU pinning missing or unequal"
+    },
+    {
+      "requirement": "WP1 \u00a74.2 effective Wasmtime/native/Docker worker equivalence",
+      "status": "UNVERIFIED",
+      "evidence": "Gateway thread counts are not equivalent to serving worker capacity. Wasmtime uses bounded blocking task pool and single mutex worker; Docker has separate backend.",
+      "remaining": "Need comparable configured inference capacity and actual Linux thread/context-switch counts under load; native-process resource comparison is not present in this pilot"
+    },
+    {
+      "requirement": "WP1 \u00a74.1 common gateway including native-process path",
+      "status": "UNVERIFIED",
+      "evidence": "Corrected LR/RF run measured Wasmtime and Docker through common ingress",
+      "remaining": "Native-process measurements through the same gateway are not demonstrated by this pilot"
+    },
+    {
+      "requirement": "WP1 \u00a74.4 varied input/validation",
+      "status": "UNVERIFIED",
+      "evidence": "Harness is designed to generate deterministic golden traces and preflight predictions",
+      "remaining": "Confirm actual run traces/golden equality and cross-path sequence with saved artifacts"
+    },
+    {
+      "requirement": "WP2 \u00a75 Wasmtime staged base/Engine/Module/two-instance PSS",
+      "status": "PASS",
+      "evidence": "All seven model stages measured, 20 fresh-process repetitions each (140), as reported by experiment output",
+      "remaining": ""
+    },
+    {
+      "requirement": "WP2 \u00a75 98 density application PSS cells",
+      "status": "PASS",
+      "evidence": "98/98 application PSS conditions readable, seven models \u00d7 two backends \u00d7 seven tenant densities",
+      "remaining": ""
+    },
+    {
+      "requirement": "WP2 \u00a75 Docker application PSS LR/RF",
+      "status": "FAIL",
+      "evidence": {
+        "images": null
+      },
+      "remaining": "Missing Docker app PSS"
+    },
+    {
+      "requirement": "WP2 \u00a75 separately attributable Docker runtime/helper PSS",
+      "status": "UNVERIFIED",
+      "evidence": {
+        "images": null
+      },
+      "remaining": "Shim/helper PSS is not readable under current host permissions; report it as unavailable, not zero. Document whether separately attributable helper overhead can be measured."
+    },
+    {
+      "requirement": "WP2 \u00a75.1 Wasmtime JIT/AOT pilot deployment choice",
+      "status": "UNVERIFIED",
+      "evidence": "AOT/JIT pilot previously completed, selected configuration decision not available in this audit",
+      "remaining": "Freeze and document measured deployment choice before WP4"
+    },
+    {
+      "requirement": "WP3 \u00a76.1 LR/RF full service span decomposition",
+      "status": "PASS",
+      "evidence": "13366428 valid paired request timing records: {'lr_wasmtime': {'records': 1980000, 'valid_pairs': 1980000}, 'lr_docker': {'records': 3964500, 'valid_pairs': 3964486, 'missing_required_response_fields': 14}, 'rf_wasmtime': {'records': 3334500, 'valid_pairs': 3334500}, 'rf_docker': {'records': 4087500, 'valid_pairs': 4087442, 'missing_required_response_fields': 58}}",
+      "remaining": ""
+    },
+    {
+      "requirement": "WP3 \u00a76.1 LR/RF batched native/Wasm/host-copy timing",
+      "status": "PASS",
+      "evidence": "LR/RF batched native, Wasmtime and copy timing runner completed successfully 2026-11-24",
+      "remaining": "Validate quantitative measurement and native black_box anti-elimination before publication"
+    },
+    {
+      "requirement": "WP3 \u00a76.2 symmetric cold HTTP deployment readiness",
+      "status": "PASS",
+      "evidence": "Previously reported 60 trials each backend and accepted cold-start precision",
+      "remaining": ""
+    },
+    {
+      "requirement": "WP3 \u00a76.2 warm tenant admission",
+      "status": "UNVERIFIED",
+      "evidence": "Wasmtime 60\u00d71000 batch mean 0.0082907 ms, 95% relative half-width 4.95%; Docker 60 warm-start mean 237.33 ms, 95% relative half-width 1.47%",
+      "remaining": "The 2.5% limit is not a universal supervisor gate, but uncertainty and warm admission comparability must be documented; do not equate Docker start with new container creation"
+    }
+  ],
+  "unresolved_requirements": [
+    {
+      "requirement": "WP1 \u00a74.2 effective Wasmtime/native/Docker worker equivalence",
+      "status": "UNVERIFIED",
+      "evidence": "Gateway thread counts are not equivalent to serving worker capacity. Wasmtime uses bounded blocking task pool and single mutex worker; Docker has separate backend.",
+      "remaining": "Need comparable configured inference capacity and actual Linux thread/context-switch counts under load; native-process resource comparison is not present in this pilot"
+    },
+    {
+      "requirement": "WP1 \u00a74.1 common gateway including native-process path",
+      "status": "UNVERIFIED",
+      "evidence": "Corrected LR/RF run measured Wasmtime and Docker through common ingress",
+      "remaining": "Native-process measurements through the same gateway are not demonstrated by this pilot"
+    },
+    {
+      "requirement": "WP1 \u00a74.4 varied input/validation",
+      "status": "UNVERIFIED",
+      "evidence": "Harness is designed to generate deterministic golden traces and preflight predictions",
+      "remaining": "Confirm actual run traces/golden equality and cross-path sequence with saved artifacts"
+    },
+    {
+      "requirement": "WP2 \u00a75 Docker application PSS LR/RF",
+      "status": "FAIL",
+      "evidence": {
+        "images": null
+      },
+      "remaining": "Missing Docker app PSS"
+    },
+    {
+      "requirement": "WP2 \u00a75 separately attributable Docker runtime/helper PSS",
+      "status": "UNVERIFIED",
+      "evidence": {
+        "images": null
+      },
+      "remaining": "Shim/helper PSS is not readable under current host permissions; report it as unavailable, not zero. Document whether separately attributable helper overhead can be measured."
+    },
+    {
+      "requirement": "WP2 \u00a75.1 Wasmtime JIT/AOT pilot deployment choice",
+      "status": "UNVERIFIED",
+      "evidence": "AOT/JIT pilot previously completed, selected configuration decision not available in this audit",
+      "remaining": "Freeze and document measured deployment choice before WP4"
+    },
+    {
+      "requirement": "WP3 \u00a76.2 warm tenant admission",
+      "status": "UNVERIFIED",
+      "evidence": "Wasmtime 60\u00d71000 batch mean 0.0082907 ms, 95% relative half-width 4.95%; Docker 60 warm-start mean 237.33 ms, 95% relative half-width 1.47%",
+      "remaining": "The 2.5% limit is not a universal supervisor gate, but uncertainty and warm admission comparability must be documented; do not equate Docker start with new container creation"
+    }
+  ],
+  "description": "No arbitrary all-CI 2.5% gate imposed; trusted primitives required by supervisor \u00a76.2",
+  "wp4_start_authorized": false,
+  "wp4_started": false,
+  "data_preservation": "Read only; all original data unchanged"
+}

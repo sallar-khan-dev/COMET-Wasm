@@ -1,0 +1,30 @@
+{
+  "model": "mlp_width_64",
+  "levels": [
+    1,
+    5,
+    10,
+    20,
+    50,
+    100,
+    200
+  ],
+  "cpu": 0,
+  "minimum_reps": 20,
+  "maximum_reps": 40,
+  "precision_target_pct": 2.5,
+  "confidence_level": 0.95,
+  "precision_methods": [
+    "student_t",
+    "bootstrap"
+  ],
+  "wasm_sha256": "b50751a87d91ec2938483c152bbd2916dcb2c990342e5b2199e2192189eaba7c",
+  "golden_sha256": "cba23671fed11b4117dfd43ef4bfe585e15269c02392563f2f4d8c6339af6a4f",
+  "gateway_sha256": "5a52893f170531545cd83dd857fc40dfe60e44684c3581632b376f65004e4e16",
+  "runner_sha256": "94dc95d8d5ee6ebf1bdcddb71fd44ed31858e7744d90775335e737ec1efe01a8",
+  "precision_source_sha256": "93c25e0e0fea3df79d164fb51ed79782af0aabb0fff008c267328034676585c8",
+  "docker_image_id": "sha256:1cfe1f3c6f8ba57a31028b2ef9dd1bd1e2acf9d79ec0775a0211175cff6caeca",
+  "memory_snapshots": 3,
+  "warmup_predictions_per_tenant": 2,
+  "application_pss_includes_common_ingress": true
+}

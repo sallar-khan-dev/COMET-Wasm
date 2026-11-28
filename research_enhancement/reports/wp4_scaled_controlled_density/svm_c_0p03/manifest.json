@@ -1,0 +1,30 @@
+{
+  "model": "svm_c_0p03",
+  "levels": [
+    1,
+    5,
+    10,
+    20,
+    50,
+    100,
+    200
+  ],
+  "cpu": 0,
+  "minimum_reps": 20,
+  "maximum_reps": 40,
+  "precision_target_pct": 2.5,
+  "confidence_level": 0.95,
+  "precision_methods": [
+    "student_t",
+    "bootstrap"
+  ],
+  "wasm_sha256": "e79cbbd6b657b5ee5db2452f2a741810a4638210b8012ff6950664435a91d324",
+  "golden_sha256": "fc74ecd12ba173158a6a279c07062362f24c4d53c8357cf5d6414dbacc023c19",
+  "gateway_sha256": "5a52893f170531545cd83dd857fc40dfe60e44684c3581632b376f65004e4e16",
+  "runner_sha256": "94dc95d8d5ee6ebf1bdcddb71fd44ed31858e7744d90775335e737ec1efe01a8",
+  "precision_source_sha256": "93c25e0e0fea3df79d164fb51ed79782af0aabb0fff008c267328034676585c8",
+  "docker_image_id": "sha256:08aa8da0d92a85c107063b6af03196fe2db94fb4535843f09018cf0a1d656963",
+  "memory_snapshots": 3,
+  "warmup_predictions_per_tenant": 2,
+  "application_pss_includes_common_ingress": true
+}

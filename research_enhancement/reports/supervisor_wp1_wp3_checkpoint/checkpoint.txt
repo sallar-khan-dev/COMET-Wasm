@@ -1,0 +1,20 @@
+COMET-Wasm SUPERVISOR WP1-WP3 STOP/GO CHECKPOINT
+Generated UTC: 2026-11-24T02:43:40.963062+00:00
+Decision: NO_GO (insufficient evidence for supervisor acceptance)
+
+WP1 - Fix the serving experiment
+  Collection: 1027 repetitions, 20 conditions
+  Precision: 8/20 accepted; 12 unresolved
+  Outstanding: resource/thread fairness, complete path attribution, precision limitations and losses.
+
+WP2 - Memory density
+  Reported: seven-model density matrix completed (98/98).
+  Outstanding: PSS base/model/tenant increment and Docker helper separation acceptance.
+
+WP3 - Compute and admission timing
+  Reported: symmetric cold deployment readiness results accepted.
+  Outstanding: symmetric warm admission and complete batched timing decomposition acceptance.
+
+SUPERVISOR STOP/GO: NO_GO
+No WP4/WP5/WP6 experiments initiated; no prior records altered.
+This inventory cannot substitute for missing supervisor-mandated experiments.

@@ -1,0 +1,166 @@
+{
+  "timestamp_utc": "2026-11-24T02:43:40.963062+00:00",
+  "supervisor_gate": "WP1-WP3 STOP/GO",
+  "wp1": {
+    "run": "research_enhancement/automated_supervisor_workplan/20261123_184837_1364620",
+    "state": "DATA COLLECTED; ACCEPTANCE REVIEW REQUIRED",
+    "records": 1027,
+    "conditions": 20,
+    "precision_accepted": 8,
+    "precision_not_accepted": 12,
+    "conditions_detail": {
+      "lr_wasmtime_100": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p50_ms",
+          "p95_ms",
+          "p99_ms"
+        ]
+      },
+      "lr_wasmtime_300": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p99_ms"
+        ]
+      },
+      "lr_wasmtime_600": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p50_ms",
+          "p99_ms"
+        ]
+      },
+      "lr_wasmtime_1200": {
+        "n": 20,
+        "decision": "PRECISION_ACCEPTED",
+        "failed_metrics": []
+      },
+      "lr_wasmtime_2400": {
+        "n": 20,
+        "decision": "PRECISION_ACCEPTED",
+        "failed_metrics": []
+      },
+      "lr_docker_100": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p50_ms"
+        ]
+      },
+      "lr_docker_300": {
+        "n": 45,
+        "decision": "PRECISION_ACCEPTED",
+        "failed_metrics": []
+      },
+      "lr_docker_600": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p99_ms"
+        ]
+      },
+      "lr_docker_1200": {
+        "n": 54,
+        "decision": "PRECISION_ACCEPTED",
+        "failed_metrics": []
+      },
+      "lr_docker_2400": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p99_ms"
+        ]
+      },
+      "rf_wasmtime_100": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p50_ms"
+        ]
+      },
+      "rf_wasmtime_300": {
+        "n": 41,
+        "decision": "PRECISION_ACCEPTED",
+        "failed_metrics": []
+      },
+      "rf_wasmtime_600": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p99_ms"
+        ]
+      },
+      "rf_wasmtime_1200": {
+        "n": 20,
+        "decision": "PRECISION_ACCEPTED",
+        "failed_metrics": []
+      },
+      "rf_wasmtime_2400": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p99_ms"
+        ]
+      },
+      "rf_docker_100": {
+        "n": 58,
+        "decision": "PRECISION_ACCEPTED",
+        "failed_metrics": []
+      },
+      "rf_docker_300": {
+        "n": 49,
+        "decision": "PRECISION_ACCEPTED",
+        "failed_metrics": []
+      },
+      "rf_docker_600": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p50_ms",
+          "p99_ms"
+        ]
+      },
+      "rf_docker_1200": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p99_ms"
+        ]
+      },
+      "rf_docker_2400": {
+        "n": 60,
+        "decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+        "failed_metrics": [
+          "p99_ms"
+        ]
+      }
+    },
+    "noop": [
+      "lr_wasmtime_noop_calibration",
+      "lr_docker_noop_calibration",
+      "rf_wasmtime_noop_calibration",
+      "rf_docker_noop_calibration"
+    ],
+    "resource_parity": "NOT CERTIFIED: Wasmtime blocking-thread growth observed; requires supervisor 4.2 acceptance",
+    "serving_path": "Common gateway implemented for Wasmtime/Docker; native attribution evidence not independently certified",
+    "capacity_losses": "5 run records previously identified with unsuccessful requests (verify raw records)",
+    "verdict": "NOT ACCEPTED"
+  },
+  "wp2": {
+    "density_matrix": "Previously reported 98/98 conditions across seven models",
+    "component_pss_attribution": "UNRESOLVED: app/base/helper decomposition",
+    "jit_aot_sensitivity": "Previously reported pilot; final freezing and evidence acceptance not certified",
+    "verdict": "NOT ACCEPTED"
+  },
+  "wp3": {
+    "cold_deployment": "Previously reported symmetric 60+60 run cold readiness, timing precision accepted",
+    "warm_admission": "UNRESOLVED: Wasmtime Store/Instance admission vs pre-created Docker container start",
+    "batched_kernel_cost": "NOT CERTIFIED: complete native/Wasm/copy/service decomposition",
+    "verdict": "NOT ACCEPTED"
+  },
+  "decision": "NO_GO",
+  "reason": "Do not advance unless every required gate is affirmatively supported by evidence."
+}

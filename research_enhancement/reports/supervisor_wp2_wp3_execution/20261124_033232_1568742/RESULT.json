@@ -1,0 +1,29 @@
+{
+  "supervisor_plan": "WP2 \u00a75 and WP3 \u00a76.1 only",
+  "generated_utc": "2026-11-24T03:32:32.982336+00:00",
+  "prior_wp1_records": "UNMODIFIED",
+  "prior_wp2_records": "UNMODIFIED",
+  "prior_wp3_records": "UNMODIFIED",
+  "WP2": {
+    "cells_read": 98,
+    "expected_cells": 98,
+    "missing": [],
+    "status": "APPLICATION_PSS_CURVES_ONLY",
+    "base_model_helper_decomposition": "NOT ESTABLISHED BY TOTAL APPLICATION PSS DATA",
+    "report": "/home/sallar/wasiMultitenant/research_enhancement/reports/supervisor_wp2_wp3_execution/20261124_033232_1568742/wp2_application_pss_measured.csv"
+  },
+  "WP3": {
+    "status": "LR_RF_BATCHED_KERNEL_MEASURED",
+    "models": [
+      "lr",
+      "rf"
+    ],
+    "full_seven_model_decomposition": "NOT COMPLETE",
+    "complete_backend_service": "EXISTING WP1 SERVICE DATA, NOT RE-MEASURED",
+    "files": [
+      "/home/sallar/wasiMultitenant/research_enhancement/reports/supervisor_wp2_wp3_execution/20261124_033232_1568742/wp3_kernel_lr.json",
+      "/home/sallar/wasiMultitenant/research_enhancement/reports/supervisor_wp2_wp3_execution/20261124_033232_1568742/wp3_kernel_rf.json"
+    ]
+  },
+  "STOP_GO": "NO_GO: cannot infer complete WP1/WP2/WP3 acceptance from these measurements alone"
+}

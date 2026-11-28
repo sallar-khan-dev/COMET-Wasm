@@ -1,0 +1,2273 @@
+{
+  "WP1_conditions": 20,
+  "WP1_repetitions": 1027,
+  "WP1_noop": {
+    "lr_wasmtime": [
+      {
+        "file": "/home/sallar/wasiMultitenant/research_enhancement/automated_supervisor_workplan/20261123_184837_1364620/lr_wasmtime/noop_4800.summary.json",
+        "offered": 14900,
+        "success": 14900,
+        "failed": 0,
+        "timed_out": 0,
+        "dropped": 0
+      }
+    ],
+    "rf_wasmtime": [
+      {
+        "file": "/home/sallar/wasiMultitenant/research_enhancement/automated_supervisor_workplan/20261123_184837_1364620/rf_wasmtime/noop_4800.summary.json",
+        "offered": 14900,
+        "success": 14900,
+        "failed": 0,
+        "timed_out": 0,
+        "dropped": 0
+      }
+    ],
+    "lr_docker": [
+      {
+        "file": "/home/sallar/wasiMultitenant/research_enhancement/automated_supervisor_workplan/20261123_184837_1364620/lr_docker/noop_4800.summary.json",
+        "offered": 14900,
+        "success": 14900,
+        "failed": 0,
+        "timed_out": 0,
+        "dropped": 0
+      }
+    ],
+    "rf_docker": [
+      {
+        "file": "/home/sallar/wasiMultitenant/research_enhancement/automated_supervisor_workplan/20261123_184837_1364620/rf_docker/noop_4800.summary.json",
+        "offered": 14900,
+        "success": 14900,
+        "failed": 0,
+        "timed_out": 0,
+        "dropped": 0
+      }
+    ]
+  },
+  "WP1_baseline_resources": {
+    "lr_wasmtime": {
+      "gateway": {
+        "pid": 1399473,
+        "VmRSS": "14148 kB",
+        "Threads": "4",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "5",
+        "nonvoluntary_ctxt_switches": "1",
+        "utime_ticks": 0,
+        "stime_ticks": 0,
+        "pss_kib": 11881
+      }
+    },
+    "rf_wasmtime": {
+      "gateway": {
+        "pid": 1424545,
+        "VmRSS": "15536 kB",
+        "Threads": "4",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "10",
+        "nonvoluntary_ctxt_switches": "1",
+        "utime_ticks": 2,
+        "stime_ticks": 1,
+        "pss_kib": 13350
+      }
+    },
+    "lr_docker": {
+      "gateway": {
+        "pid": 1401549,
+        "VmRSS": "5560 kB",
+        "Threads": "2",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "3",
+        "nonvoluntary_ctxt_switches": "1",
+        "utime_ticks": 0,
+        "stime_ticks": 0,
+        "pss_kib": 3312
+      },
+      "docker_backend": {
+        "pid": 1401220,
+        "VmRSS": "3568 kB",
+        "Threads": "2",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "14",
+        "nonvoluntary_ctxt_switches": "101",
+        "utime_ticks": 2,
+        "stime_ticks": 1,
+        "pss_kib": null
+      }
+    },
+    "rf_docker": {
+      "gateway": {
+        "pid": 1445977,
+        "VmRSS": "5476 kB",
+        "Threads": "2",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "3",
+        "nonvoluntary_ctxt_switches": "1",
+        "utime_ticks": 0,
+        "stime_ticks": 0,
+        "pss_kib": 3243
+      },
+      "docker_backend": {
+        "pid": 1445653,
+        "VmRSS": "3612 kB",
+        "Threads": "2",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "15",
+        "nonvoluntary_ctxt_switches": "108",
+        "utime_ticks": 2,
+        "stime_ticks": 2,
+        "pss_kib": null
+      }
+    }
+  },
+  "WP1_condition_metrics": [
+    {
+      "model": "lr",
+      "backend": "docker",
+      "offered_rps": 100,
+      "repetitions": 60,
+      "lost_requests": 0,
+      "offered_requests": 90000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.66390455,
+        "p50": 1.660513,
+        "p95": 1.959158,
+        "p99": 2.135667
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 2.1764406333333333,
+        "p50": 2.175561,
+        "p95": 2.430119,
+        "p99": 2.640259
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 2.32266165,
+        "p50": 2.299225,
+        "p95": 2.713311,
+        "p99": 2.837831
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 100.0,
+        "p50": 100.0,
+        "p95": 100.0,
+        "p99": 100.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 1.4123333333333334,
+        "p50": 1.49,
+        "p95": 1.63,
+        "p99": 1.63
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 0.917,
+        "p50": 0.88,
+        "p95": 1.08,
+        "p99": 1.08
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "docker_backend_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.66390455,
+          "student_t_half_width_pct": 2.58407,
+          "bootstrap_half_width_pct": 2.56464,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 2.1764406333333333,
+          "student_t_half_width_pct": 1.91599,
+          "bootstrap_half_width_pct": 1.92235,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 2.32266165,
+          "student_t_half_width_pct": 2.04058,
+          "bootstrap_half_width_pct": 2.01378,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 100.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "lr",
+      "backend": "docker",
+      "offered_rps": 300,
+      "repetitions": 45,
+      "lost_requests": 0,
+      "offered_requests": 202500,
+      "latency_p50_ms": {
+        "n": 45,
+        "mean": 1.3500168888888888,
+        "p50": 1.375619,
+        "p95": 1.495885,
+        "p99": 1.517822
+      },
+      "latency_p95_ms": {
+        "n": 45,
+        "mean": 2.032925088888889,
+        "p50": 2.059102,
+        "p95": 2.174,
+        "p99": 2.200073
+      },
+      "latency_p99_ms": {
+        "n": 45,
+        "mean": 2.1717927555555554,
+        "p50": 2.214435,
+        "p95": 2.307082,
+        "p99": 2.311236
+      },
+      "successful_rps": {
+        "n": 45,
+        "mean": 300.0,
+        "p50": 300.0,
+        "p95": 300.0,
+        "p99": 300.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 45,
+        "mean": 2.2551111111111113,
+        "p50": 2.24,
+        "p95": 2.37,
+        "p99": 2.44
+      },
+      "gateway_cpu_pct": {
+        "n": 45,
+        "mean": 2.599555555555556,
+        "p50": 2.64,
+        "p95": 2.64,
+        "p99": 2.71
+      },
+      "gateway_max_threads": {
+        "n": 45,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "docker_backend_max_threads": {
+        "n": 45,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "precision_decision": "PRECISION_ACCEPTED",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 45,
+          "mean": 1.3500168888888888,
+          "student_t_half_width_pct": 2.48256,
+          "bootstrap_half_width_pct": 2.44044,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 45,
+          "mean": 2.032925088888889,
+          "student_t_half_width_pct": 1.58318,
+          "bootstrap_half_width_pct": 1.54812,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 45,
+          "mean": 2.1717927555555554,
+          "student_t_half_width_pct": 1.51009,
+          "bootstrap_half_width_pct": 1.52216,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 45,
+          "mean": 300.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "lr",
+      "backend": "docker",
+      "offered_rps": 600,
+      "repetitions": 60,
+      "lost_requests": 0,
+      "offered_requests": 540000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.4015925666666667,
+        "p50": 1.414237,
+        "p95": 1.578948,
+        "p99": 1.616483
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 1.97881205,
+        "p50": 1.96216,
+        "p95": 2.227624,
+        "p99": 2.235873
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 2.26217245,
+        "p50": 2.164696,
+        "p95": 2.520175,
+        "p99": 5.723058
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 600.0,
+        "p50": 600.0,
+        "p95": 600.0,
+        "p99": 600.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 4.156166666666667,
+        "p50": 4.2,
+        "p95": 4.81,
+        "p99": 5.22
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 5.152166666666667,
+        "p50": 5.15,
+        "p95": 5.76,
+        "p99": 7.12
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "docker_backend_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.4015925666666667,
+          "student_t_half_width_pct": 1.90345,
+          "bootstrap_half_width_pct": 1.98003,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 1.97881205,
+          "student_t_half_width_pct": 1.82247,
+          "bootstrap_half_width_pct": 1.753,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 2.26217245,
+          "student_t_half_width_pct": 6.26324,
+          "bootstrap_half_width_pct": 6.87077,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 600.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "lr",
+      "backend": "docker",
+      "offered_rps": 1200,
+      "repetitions": 54,
+      "lost_requests": 0,
+      "offered_requests": 972000,
+      "latency_p50_ms": {
+        "n": 54,
+        "mean": 1.3106117777777777,
+        "p50": 1.315705,
+        "p95": 1.377712,
+        "p99": 1.393458
+      },
+      "latency_p95_ms": {
+        "n": 54,
+        "mean": 2.080097851851852,
+        "p50": 2.085154,
+        "p95": 2.172825,
+        "p99": 2.190382
+      },
+      "latency_p99_ms": {
+        "n": 54,
+        "mean": 2.4057834444444444,
+        "p50": 2.395206,
+        "p95": 2.841681,
+        "p99": 3.310091
+      },
+      "successful_rps": {
+        "n": 54,
+        "mean": 1200.0,
+        "p50": 1200.0,
+        "p95": 1200.0,
+        "p99": 1200.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 54,
+        "mean": 7.745185185185186,
+        "p50": 7.86,
+        "p95": 8.34,
+        "p99": 8.88
+      },
+      "gateway_cpu_pct": {
+        "n": 54,
+        "mean": 9.988518518518518,
+        "p50": 9.76,
+        "p95": 11.32,
+        "p99": 11.93
+      },
+      "gateway_max_threads": {
+        "n": 54,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "docker_backend_max_threads": {
+        "n": 54,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "precision_decision": "PRECISION_ACCEPTED",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 54,
+          "mean": 1.3106117777777777,
+          "student_t_half_width_pct": 0.97065,
+          "bootstrap_half_width_pct": 0.94506,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 54,
+          "mean": 2.080097851851852,
+          "student_t_half_width_pct": 0.69255,
+          "bootstrap_half_width_pct": 0.71375,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 54,
+          "mean": 2.4057834444444444,
+          "student_t_half_width_pct": 2.33958,
+          "bootstrap_half_width_pct": 2.44338,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 54,
+          "mean": 1200.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "lr",
+      "backend": "docker",
+      "offered_rps": 2400,
+      "repetitions": 60,
+      "lost_requests": 14,
+      "offered_requests": 2160000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.3837360333333333,
+        "p50": 1.385257,
+        "p95": 1.420413,
+        "p99": 1.4377
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 2.2846498,
+        "p50": 2.285739,
+        "p95": 2.368851,
+        "p99": 2.405205
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 3.611783583333333,
+        "p50": 2.621846,
+        "p95": 8.138676,
+        "p99": 9.426535
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 2399.9844444444443,
+        "p50": 2400.0,
+        "p95": 2400.0,
+        "p99": 2400.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 13.909,
+        "p50": 14.13,
+        "p95": 14.47,
+        "p99": 14.47
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 16.166,
+        "p50": 16.53,
+        "p95": 17.0,
+        "p99": 17.2
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "docker_backend_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.3837360333333333,
+          "student_t_half_width_pct": 0.52977,
+          "bootstrap_half_width_pct": 0.52174,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 2.2846498,
+          "student_t_half_width_pct": 0.54066,
+          "bootstrap_half_width_pct": 0.54249,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 3.611783583333333,
+          "student_t_half_width_pct": 13.03097,
+          "bootstrap_half_width_pct": 12.73069,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 2399.9844444444443,
+          "student_t_half_width_pct": 0.0013,
+          "bootstrap_half_width_pct": 0.0013,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "lr",
+      "backend": "wasmtime",
+      "offered_rps": 100,
+      "repetitions": 60,
+      "lost_requests": 0,
+      "offered_requests": 90000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.3273556333333334,
+        "p50": 1.315334,
+        "p95": 1.717237,
+        "p99": 1.780004
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 1.85052115,
+        "p50": 1.841448,
+        "p95": 2.23717,
+        "p99": 2.29368
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 2.2706071833333334,
+        "p50": 1.945406,
+        "p95": 2.423607,
+        "p99": 19.584323
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 100.0,
+        "p50": 100.0,
+        "p95": 100.0,
+        "p99": 100.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 1.7891666666666666,
+        "p50": 1.83,
+        "p95": 1.97,
+        "p99": 1.97
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 0.575,
+        "p50": 0.54,
+        "p95": 0.68,
+        "p99": 0.75
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 10.766666666666667,
+        "p50": 4.0,
+        "p95": 18.0,
+        "p99": 18.0
+      },
+      "docker_backend_max_threads": null,
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.3273556333333334,
+          "student_t_half_width_pct": 3.60242,
+          "bootstrap_half_width_pct": 3.63781,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 1.85052115,
+          "student_t_half_width_pct": 2.58342,
+          "bootstrap_half_width_pct": 2.60063,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 2.2706071833333334,
+          "student_t_half_width_pct": 26.06253,
+          "bootstrap_half_width_pct": 29.04414,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 100.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "lr",
+      "backend": "wasmtime",
+      "offered_rps": 300,
+      "repetitions": 60,
+      "lost_requests": 0,
+      "offered_requests": 270000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.2204488833333333,
+        "p50": 1.232914,
+        "p95": 1.34677,
+        "p99": 1.359643
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 1.9144225666666668,
+        "p50": 1.924576,
+        "p95": 2.038813,
+        "p99": 2.117844
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 6.406631483333333,
+        "p50": 2.047397,
+        "p95": 2.174955,
+        "p99": 262.493094
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 300.0,
+        "p50": 300.0,
+        "p95": 300.0,
+        "p99": 300.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 2.203333333333333,
+        "p50": 2.17,
+        "p95": 2.37,
+        "p99": 2.44
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 1.5583333333333333,
+        "p50": 1.56,
+        "p95": 1.63,
+        "p99": 2.51
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 18.0,
+        "p50": 18.0,
+        "p95": 18.0,
+        "p99": 18.0
+      },
+      "docker_backend_max_threads": null,
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.2204488833333333,
+          "student_t_half_width_pct": 2.06271,
+          "bootstrap_half_width_pct": 1.98687,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 1.9144225666666668,
+          "student_t_half_width_pct": 1.34942,
+          "bootstrap_half_width_pct": 1.38556,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 6.406631483333333,
+          "student_t_half_width_pct": 135.57122,
+          "bootstrap_half_width_pct": 136.4944,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 300.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "lr",
+      "backend": "wasmtime",
+      "offered_rps": 600,
+      "repetitions": 60,
+      "lost_requests": 0,
+      "offered_requests": 540000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.1860978666666666,
+        "p50": 1.212927,
+        "p95": 1.33868,
+        "p99": 1.362552
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 1.9699895333333333,
+        "p50": 2.002017,
+        "p95": 2.125336,
+        "p99": 2.137562
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 2.069921716666667,
+        "p50": 2.076568,
+        "p95": 2.185606,
+        "p99": 3.433664
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 600.0,
+        "p50": 600.0,
+        "p95": 600.0,
+        "p99": 600.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 4.131166666666666,
+        "p50": 4.14,
+        "p95": 4.27,
+        "p99": 4.54
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 3.0018333333333334,
+        "p50": 2.98,
+        "p95": 3.12,
+        "p99": 4.14
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 18.0,
+        "p50": 18.0,
+        "p95": 18.0,
+        "p99": 18.0
+      },
+      "docker_backend_max_threads": null,
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.1860978666666666,
+          "student_t_half_width_pct": 2.51719,
+          "bootstrap_half_width_pct": 2.39408,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 1.9699895333333333,
+          "student_t_half_width_pct": 1.57663,
+          "bootstrap_half_width_pct": 1.55245,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 2.069921716666667,
+          "student_t_half_width_pct": 2.64574,
+          "bootstrap_half_width_pct": 2.73978,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 600.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "lr",
+      "backend": "wasmtime",
+      "offered_rps": 1200,
+      "repetitions": 20,
+      "lost_requests": 0,
+      "offered_requests": 360000,
+      "latency_p50_ms": {
+        "n": 20,
+        "mean": 1.13472555,
+        "p50": 1.141491,
+        "p95": 1.201847,
+        "p99": 1.201847
+      },
+      "latency_p95_ms": {
+        "n": 20,
+        "mean": 1.8517664,
+        "p50": 1.857468,
+        "p95": 1.923559,
+        "p99": 1.923559
+      },
+      "latency_p99_ms": {
+        "n": 20,
+        "mean": 2.06771205,
+        "p50": 2.059177,
+        "p95": 2.137413,
+        "p99": 2.137413
+      },
+      "successful_rps": {
+        "n": 20,
+        "mean": 1200.0,
+        "p50": 1200.0,
+        "p95": 1200.0,
+        "p99": 1200.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 20,
+        "mean": 7.771,
+        "p50": 7.8,
+        "p95": 7.86,
+        "p99": 7.86
+      },
+      "gateway_cpu_pct": {
+        "n": 20,
+        "mean": 5.764,
+        "p50": 5.76,
+        "p95": 5.9,
+        "p99": 5.9
+      },
+      "gateway_max_threads": {
+        "n": 20,
+        "mean": 21.0,
+        "p50": 23.0,
+        "p95": 23.0,
+        "p99": 23.0
+      },
+      "docker_backend_max_threads": null,
+      "precision_decision": "PRECISION_ACCEPTED",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 20,
+          "mean": 1.13472555,
+          "student_t_half_width_pct": 1.7735,
+          "bootstrap_half_width_pct": 1.71772,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 20,
+          "mean": 1.8517664,
+          "student_t_half_width_pct": 1.12047,
+          "bootstrap_half_width_pct": 1.05953,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 20,
+          "mean": 2.06771205,
+          "student_t_half_width_pct": 1.04201,
+          "bootstrap_half_width_pct": 0.93034,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 20,
+          "mean": 1200.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "lr",
+      "backend": "wasmtime",
+      "offered_rps": 2400,
+      "repetitions": 20,
+      "lost_requests": 0,
+      "offered_requests": 720000,
+      "latency_p50_ms": {
+        "n": 20,
+        "mean": 1.16016855,
+        "p50": 1.150508,
+        "p95": 1.260676,
+        "p99": 1.260676
+      },
+      "latency_p95_ms": {
+        "n": 20,
+        "mean": 1.87452985,
+        "p50": 1.867611,
+        "p95": 1.962989,
+        "p99": 1.962989
+      },
+      "latency_p99_ms": {
+        "n": 20,
+        "mean": 2.05327155,
+        "p50": 2.032261,
+        "p95": 2.31163,
+        "p99": 2.31163
+      },
+      "successful_rps": {
+        "n": 20,
+        "mean": 2400.0,
+        "p50": 2400.0,
+        "p95": 2400.0,
+        "p99": 2400.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 20,
+        "mean": 13.475999999999999,
+        "p50": 14.0,
+        "p95": 14.33,
+        "p99": 14.33
+      },
+      "gateway_cpu_pct": {
+        "n": 20,
+        "mean": 10.4915,
+        "p50": 10.53,
+        "p95": 10.73,
+        "p99": 10.73
+      },
+      "gateway_max_threads": {
+        "n": 20,
+        "mean": 26.65,
+        "p50": 23.0,
+        "p95": 33.0,
+        "p99": 33.0
+      },
+      "docker_backend_max_threads": null,
+      "precision_decision": "PRECISION_ACCEPTED",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 20,
+          "mean": 1.16016855,
+          "student_t_half_width_pct": 1.39649,
+          "bootstrap_half_width_pct": 1.30584,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 20,
+          "mean": 1.87452985,
+          "student_t_half_width_pct": 0.90775,
+          "bootstrap_half_width_pct": 0.89043,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 20,
+          "mean": 2.05327155,
+          "student_t_half_width_pct": 1.88836,
+          "bootstrap_half_width_pct": 1.81029,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 20,
+          "mean": 2400.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "rf",
+      "backend": "docker",
+      "offered_rps": 100,
+      "repetitions": 58,
+      "lost_requests": 0,
+      "offered_requests": 87000,
+      "latency_p50_ms": {
+        "n": 58,
+        "mean": 1.6877078620689656,
+        "p50": 1.720383,
+        "p95": 1.883115,
+        "p99": 1.966484
+      },
+      "latency_p95_ms": {
+        "n": 58,
+        "mean": 2.206146879310345,
+        "p50": 2.2455,
+        "p95": 2.38606,
+        "p99": 2.503125
+      },
+      "latency_p99_ms": {
+        "n": 58,
+        "mean": 2.354858396551724,
+        "p50": 2.373063,
+        "p95": 2.590566,
+        "p99": 2.697487
+      },
+      "successful_rps": {
+        "n": 58,
+        "mean": 100.0,
+        "p50": 100.0,
+        "p95": 100.0,
+        "p99": 100.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 58,
+        "mean": 1.446551724137931,
+        "p50": 1.49,
+        "p95": 1.63,
+        "p99": 1.69
+      },
+      "gateway_cpu_pct": {
+        "n": 58,
+        "mean": 1.08,
+        "p50": 1.02,
+        "p95": 1.29,
+        "p99": 1.56
+      },
+      "gateway_max_threads": {
+        "n": 58,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "docker_backend_max_threads": {
+        "n": 58,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "precision_decision": "PRECISION_ACCEPTED",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 58,
+          "mean": 1.6877078620689656,
+          "student_t_half_width_pct": 2.47632,
+          "bootstrap_half_width_pct": 2.46234,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 58,
+          "mean": 2.206146879310345,
+          "student_t_half_width_pct": 1.8267,
+          "bootstrap_half_width_pct": 1.8283,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 58,
+          "mean": 2.354858396551724,
+          "student_t_half_width_pct": 1.94084,
+          "bootstrap_half_width_pct": 1.99325,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 58,
+          "mean": 100.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "rf",
+      "backend": "docker",
+      "offered_rps": 300,
+      "repetitions": 49,
+      "lost_requests": 0,
+      "offered_requests": 220500,
+      "latency_p50_ms": {
+        "n": 49,
+        "mean": 1.3902113265306122,
+        "p50": 1.443312,
+        "p95": 1.519084,
+        "p99": 1.525803
+      },
+      "latency_p95_ms": {
+        "n": 49,
+        "mean": 2.087461306122449,
+        "p50": 2.136791,
+        "p95": 2.214173,
+        "p99": 2.244027
+      },
+      "latency_p99_ms": {
+        "n": 49,
+        "mean": 2.2422464285714288,
+        "p50": 2.273035,
+        "p95": 2.361652,
+        "p99": 3.014154
+      },
+      "successful_rps": {
+        "n": 49,
+        "mean": 300.0,
+        "p50": 300.0,
+        "p95": 300.0,
+        "p99": 300.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 49,
+        "mean": 2.3657142857142857,
+        "p50": 2.37,
+        "p95": 2.44,
+        "p99": 2.44
+      },
+      "gateway_cpu_pct": {
+        "n": 49,
+        "mean": 2.9079591836734693,
+        "p50": 2.85,
+        "p95": 3.12,
+        "p99": 3.25
+      },
+      "gateway_max_threads": {
+        "n": 49,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "docker_backend_max_threads": {
+        "n": 49,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "precision_decision": "PRECISION_ACCEPTED",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 49,
+          "mean": 1.3902113265306122,
+          "student_t_half_width_pct": 2.36839,
+          "bootstrap_half_width_pct": 2.28331,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 49,
+          "mean": 2.087461306122449,
+          "student_t_half_width_pct": 1.52737,
+          "bootstrap_half_width_pct": 1.41805,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 49,
+          "mean": 2.2422464285714288,
+          "student_t_half_width_pct": 2.29329,
+          "bootstrap_half_width_pct": 2.29776,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 49,
+          "mean": 300.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "rf",
+      "backend": "docker",
+      "offered_rps": 600,
+      "repetitions": 60,
+      "lost_requests": 0,
+      "offered_requests": 540000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.3314052666666667,
+        "p50": 1.365225,
+        "p95": 1.493431,
+        "p99": 1.519517
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 2.1472052,
+        "p50": 2.16689,
+        "p95": 2.352144,
+        "p99": 2.376875
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 2.482408583333333,
+        "p50": 2.347334,
+        "p95": 4.35398,
+        "p99": 5.137529
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 600.0,
+        "p50": 600.0,
+        "p95": 600.0,
+        "p99": 600.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 4.474166666666667,
+        "p50": 4.41,
+        "p95": 5.22,
+        "p99": 5.76
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 5.659833333333333,
+        "p50": 5.69,
+        "p95": 6.17,
+        "p99": 6.44
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "docker_backend_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.3314052666666667,
+          "student_t_half_width_pct": 2.554,
+          "bootstrap_half_width_pct": 2.52948,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 2.1472052,
+          "student_t_half_width_pct": 1.81214,
+          "bootstrap_half_width_pct": 1.8038,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 2.482408583333333,
+          "student_t_half_width_pct": 6.86541,
+          "bootstrap_half_width_pct": 6.50956,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 600.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "rf",
+      "backend": "docker",
+      "offered_rps": 1200,
+      "repetitions": 60,
+      "lost_requests": 37,
+      "offered_requests": 1080000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.3497112833333333,
+        "p50": 1.348425,
+        "p95": 1.428112,
+        "p99": 1.436056
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 2.1011405,
+        "p50": 2.093952,
+        "p95": 2.207145,
+        "p99": 2.239197
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 2.5534398666666664,
+        "p50": 2.28068,
+        "p95": 4.669793,
+        "p99": 5.899092
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 1199.9588888888889,
+        "p50": 1200.0,
+        "p95": 1200.0,
+        "p99": 1200.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 8.270333333333333,
+        "p50": 8.41,
+        "p95": 8.95,
+        "p99": 9.07
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 10.560833333333333,
+        "p50": 10.58,
+        "p95": 10.98,
+        "p99": 11.86
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "docker_backend_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.3497112833333333,
+          "student_t_half_width_pct": 1.09214,
+          "bootstrap_half_width_pct": 1.07509,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 2.1011405,
+          "student_t_half_width_pct": 0.85103,
+          "bootstrap_half_width_pct": 0.80683,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 2.5534398666666664,
+          "student_t_half_width_pct": 7.90091,
+          "bootstrap_half_width_pct": 7.91259,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 1199.9588888888889,
+          "student_t_half_width_pct": 0.00686,
+          "bootstrap_half_width_pct": 0.00685,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "rf",
+      "backend": "docker",
+      "offered_rps": 2400,
+      "repetitions": 60,
+      "lost_requests": 21,
+      "offered_requests": 2160000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.3977895666666666,
+        "p50": 1.39552,
+        "p95": 1.441572,
+        "p99": 1.451589
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 2.302594516666667,
+        "p50": 2.306128,
+        "p95": 2.369697,
+        "p99": 2.379024
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 2.9520111333333334,
+        "p50": 2.647563,
+        "p95": 4.920054,
+        "p99": 7.961943
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 2399.9766666666665,
+        "p50": 2400.0,
+        "p95": 2400.0,
+        "p99": 2400.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 14.904333333333334,
+        "p50": 15.13,
+        "p95": 15.6,
+        "p99": 15.8
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 16.868166666666667,
+        "p50": 17.0,
+        "p95": 17.67,
+        "p99": 17.73
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "docker_backend_max_threads": {
+        "n": 60,
+        "mean": 2.0,
+        "p50": 2.0,
+        "p95": 2.0,
+        "p99": 2.0
+      },
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.3977895666666666,
+          "student_t_half_width_pct": 0.5853,
+          "bootstrap_half_width_pct": 0.62513,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 2.302594516666667,
+          "student_t_half_width_pct": 0.5175,
+          "bootstrap_half_width_pct": 0.51762,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 2.9520111333333334,
+          "student_t_half_width_pct": 7.96026,
+          "bootstrap_half_width_pct": 8.32351,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 2399.9766666666665,
+          "student_t_half_width_pct": 0.0014,
+          "bootstrap_half_width_pct": 0.00157,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "rf",
+      "backend": "wasmtime",
+      "offered_rps": 100,
+      "repetitions": 60,
+      "lost_requests": 0,
+      "offered_requests": 90000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.4108035333333333,
+        "p50": 1.413773,
+        "p95": 1.733052,
+        "p99": 1.792212
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 1.9248804,
+        "p50": 1.947506,
+        "p95": 2.240413,
+        "p99": 2.291157
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 2.03761795,
+        "p50": 2.074544,
+        "p95": 2.345367,
+        "p99": 2.400517
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 100.0,
+        "p50": 100.0,
+        "p95": 100.0,
+        "p99": 100.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 1.752,
+        "p50": 1.9,
+        "p95": 1.97,
+        "p99": 2.03
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 0.7231666666666667,
+        "p50": 0.75,
+        "p95": 0.88,
+        "p99": 0.95
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 4.0,
+        "p50": 4.0,
+        "p95": 4.0,
+        "p99": 4.0
+      },
+      "docker_backend_max_threads": null,
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.4108035333333333,
+          "student_t_half_width_pct": 3.22515,
+          "bootstrap_half_width_pct": 2.93486,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 1.9248804,
+          "student_t_half_width_pct": 2.36309,
+          "bootstrap_half_width_pct": 2.269,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 2.03761795,
+          "student_t_half_width_pct": 2.28365,
+          "bootstrap_half_width_pct": 2.35556,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 100.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "rf",
+      "backend": "wasmtime",
+      "offered_rps": 300,
+      "repetitions": 41,
+      "lost_requests": 0,
+      "offered_requests": 184500,
+      "latency_p50_ms": {
+        "n": 41,
+        "mean": 1.244681024390244,
+        "p50": 1.262753,
+        "p95": 1.362299,
+        "p99": 1.373376
+      },
+      "latency_p95_ms": {
+        "n": 41,
+        "mean": 1.9368536829268292,
+        "p50": 1.948909,
+        "p95": 2.062109,
+        "p99": 2.078169
+      },
+      "latency_p99_ms": {
+        "n": 41,
+        "mean": 2.073023195121951,
+        "p50": 2.089459,
+        "p95": 2.185124,
+        "p99": 2.708897
+      },
+      "successful_rps": {
+        "n": 41,
+        "mean": 300.0,
+        "p50": 300.0,
+        "p95": 300.0,
+        "p99": 300.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 41,
+        "mean": 2.3746341463414633,
+        "p50": 2.37,
+        "p95": 2.58,
+        "p99": 2.58
+      },
+      "gateway_cpu_pct": {
+        "n": 41,
+        "mean": 1.8626829268292682,
+        "p50": 1.83,
+        "p95": 2.03,
+        "p99": 2.03
+      },
+      "gateway_max_threads": {
+        "n": 41,
+        "mean": 5.512195121951219,
+        "p50": 6.0,
+        "p95": 6.0,
+        "p99": 6.0
+      },
+      "docker_backend_max_threads": null,
+      "precision_decision": "PRECISION_ACCEPTED",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 41,
+          "mean": 1.244681024390244,
+          "student_t_half_width_pct": 2.43481,
+          "bootstrap_half_width_pct": 2.3025,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 41,
+          "mean": 1.9368536829268292,
+          "student_t_half_width_pct": 1.63534,
+          "bootstrap_half_width_pct": 1.63534,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 41,
+          "mean": 2.073023195121951,
+          "student_t_half_width_pct": 2.12196,
+          "bootstrap_half_width_pct": 2.03896,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 41,
+          "mean": 300.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "rf",
+      "backend": "wasmtime",
+      "offered_rps": 600,
+      "repetitions": 60,
+      "lost_requests": 0,
+      "offered_requests": 540000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.1937261166666666,
+        "p50": 1.199436,
+        "p95": 1.360111,
+        "p99": 1.362226
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 1.9421188166666667,
+        "p50": 1.946724,
+        "p95": 2.094521,
+        "p99": 2.129086
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 2.2412981,
+        "p50": 2.05721,
+        "p95": 3.137257,
+        "p99": 9.594449
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 600.0,
+        "p50": 600.0,
+        "p95": 600.0,
+        "p99": 600.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 4.591833333333334,
+        "p50": 4.54,
+        "p95": 4.68,
+        "p99": 5.36
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 3.4884999999999997,
+        "p50": 3.46,
+        "p95": 3.59,
+        "p99": 3.73
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 8.866666666666667,
+        "p50": 10.0,
+        "p95": 10.0,
+        "p99": 10.0
+      },
+      "docker_backend_max_threads": null,
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.1937261166666666,
+          "student_t_half_width_pct": 2.43284,
+          "bootstrap_half_width_pct": 2.34191,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 1.9421188166666667,
+          "student_t_half_width_pct": 1.49831,
+          "bootstrap_half_width_pct": 1.49596,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 2.2412981,
+          "student_t_half_width_pct": 12.33898,
+          "bootstrap_half_width_pct": 14.11966,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 600.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "rf",
+      "backend": "wasmtime",
+      "offered_rps": 1200,
+      "repetitions": 20,
+      "lost_requests": 0,
+      "offered_requests": 360000,
+      "latency_p50_ms": {
+        "n": 20,
+        "mean": 1.190048,
+        "p50": 1.194779,
+        "p95": 1.263381,
+        "p99": 1.263381
+      },
+      "latency_p95_ms": {
+        "n": 20,
+        "mean": 1.9556214,
+        "p50": 1.952355,
+        "p95": 2.060566,
+        "p99": 2.060566
+      },
+      "latency_p99_ms": {
+        "n": 20,
+        "mean": 2.056905,
+        "p50": 2.056221,
+        "p95": 2.196145,
+        "p99": 2.196145
+      },
+      "successful_rps": {
+        "n": 20,
+        "mean": 1200.0,
+        "p50": 1200.0,
+        "p95": 1200.0,
+        "p99": 1200.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 20,
+        "mean": 8.4445,
+        "p50": 8.41,
+        "p95": 8.87,
+        "p99": 8.87
+      },
+      "gateway_cpu_pct": {
+        "n": 20,
+        "mean": 7.0255,
+        "p50": 7.07,
+        "p95": 7.39,
+        "p99": 7.39
+      },
+      "gateway_max_threads": {
+        "n": 20,
+        "mean": 18.0,
+        "p50": 18.0,
+        "p95": 18.0,
+        "p99": 18.0
+      },
+      "docker_backend_max_threads": null,
+      "precision_decision": "PRECISION_ACCEPTED",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 20,
+          "mean": 1.190048,
+          "student_t_half_width_pct": 2.10311,
+          "bootstrap_half_width_pct": 1.92125,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 20,
+          "mean": 1.9556214,
+          "student_t_half_width_pct": 1.51972,
+          "bootstrap_half_width_pct": 1.3556,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 20,
+          "mean": 2.056905,
+          "student_t_half_width_pct": 1.61838,
+          "bootstrap_half_width_pct": 1.56312,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 20,
+          "mean": 1200.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    },
+    {
+      "model": "rf",
+      "backend": "wasmtime",
+      "offered_rps": 2400,
+      "repetitions": 60,
+      "lost_requests": 0,
+      "offered_requests": 2160000,
+      "latency_p50_ms": {
+        "n": 60,
+        "mean": 1.2298357500000001,
+        "p50": 1.229239,
+        "p95": 1.269132,
+        "p99": 1.271166
+      },
+      "latency_p95_ms": {
+        "n": 60,
+        "mean": 1.9651692166666668,
+        "p50": 1.962835,
+        "p95": 2.025945,
+        "p99": 2.030729
+      },
+      "latency_p99_ms": {
+        "n": 60,
+        "mean": 2.3159541666666668,
+        "p50": 2.203532,
+        "p95": 3.020071,
+        "p99": 5.907825
+      },
+      "successful_rps": {
+        "n": 60,
+        "mean": 2400.0,
+        "p50": 2400.0,
+        "p95": 2400.0,
+        "p99": 2400.0
+      },
+      "loadgen_cpu_pct": {
+        "n": 60,
+        "mean": 14.960666666666667,
+        "p50": 15.07,
+        "p95": 15.33,
+        "p99": 15.4
+      },
+      "gateway_cpu_pct": {
+        "n": 60,
+        "mean": 13.133666666666667,
+        "p50": 13.33,
+        "p95": 13.73,
+        "p99": 14.07
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "mean": 30.75,
+        "p50": 33.0,
+        "p95": 33.0,
+        "p99": 33.0
+      },
+      "docker_backend_max_threads": null,
+      "precision_decision": "MAX_REPETITIONS_PRECISION_NOT_MET",
+      "precision_metrics": {
+        "p50_ms": {
+          "n": 60,
+          "mean": 1.2298357500000001,
+          "student_t_half_width_pct": 0.48956,
+          "bootstrap_half_width_pct": 0.48376,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p95_ms": {
+          "n": 60,
+          "mean": 1.9651692166666668,
+          "student_t_half_width_pct": 0.4045,
+          "bootstrap_half_width_pct": 0.4168,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        },
+        "p99_ms": {
+          "n": 60,
+          "mean": 2.3159541666666668,
+          "student_t_half_width_pct": 5.67305,
+          "bootstrap_half_width_pct": 6.23967,
+          "accepted": false,
+          "t_method": "scipy_exact_t"
+        },
+        "achieved_success_rps_nominal": {
+          "n": 60,
+          "mean": 2400.0,
+          "student_t_half_width_pct": 0.0,
+          "bootstrap_half_width_pct": 0.0,
+          "accepted": true,
+          "t_method": "scipy_exact_t"
+        }
+      },
+      "server_thread_parity": "NOT_ESTABLISHED_BY_THREAD_COUNT_ALONE"
+    }
+  ],
+  "WP3_batched_kernels": {
+    "lr": {
+      "source": "/home/sallar/wasiMultitenant/research_enhancement/reports/supervisor_wp2_wp3_execution/20261124_033232_1568742/wp3_kernel_lr.json",
+      "native_kernel_ns": {
+        "n": 60,
+        "mean": 13.973108333333334,
+        "p50": 13.85,
+        "p95": 15.586,
+        "p99": 16.9735
+      },
+      "input_copy_ns": {
+        "n": 60,
+        "mean": 8.002441666666666,
+        "p50": 7.866,
+        "p95": 9.91,
+        "p99": 10.442
+      },
+      "copy_plus_guest_call_ns": {
+        "n": 60,
+        "mean": 61.70786666666667,
+        "p50": 61.22,
+        "p95": 66.7505,
+        "p99": 71.212
+      },
+      "guest_call_plus_host_overhead_estimated_ns": {
+        "n": 60,
+        "mean": 53.705425,
+        "p50": 53.2485,
+        "p95": 58.630500000000005,
+        "p99": 63.248000000000005
+      },
+      "interpretation": "Derived paired difference; NOT independently timed pure guest compute"
+    },
+    "rf": {
+      "source": "/home/sallar/wasiMultitenant/research_enhancement/reports/supervisor_wp2_wp3_execution/20261124_033232_1568742/wp3_kernel_rf.json",
+      "native_kernel_ns": {
+        "n": 60,
+        "mean": 1142.9597666666666,
+        "p50": 1138.232,
+        "p95": 1178.0495,
+        "p99": 1200.156
+      },
+      "input_copy_ns": {
+        "n": 60,
+        "mean": 9.841283333333333,
+        "p50": 9.8125,
+        "p95": 10.5275,
+        "p99": 11.5155
+      },
+      "copy_plus_guest_call_ns": {
+        "n": 60,
+        "mean": 2110.0155583333335,
+        "p50": 2111.661,
+        "p95": 2134.395,
+        "p99": 2137.5565
+      },
+      "guest_call_plus_host_overhead_estimated_ns": {
+        "n": 60,
+        "mean": 2100.174275,
+        "p50": 2101.8945,
+        "p95": 2124.562,
+        "p99": 2127.9425
+      },
+      "interpretation": "Derived paired difference; NOT independently timed pure guest compute"
+    }
+  },
+  "WP3_response_component_evidence": {
+    "lr_wasmtime": {
+      "sampled_request_records": 663,
+      "recorded_response_components_ns": {
+        "request_total_ns": {
+          "n": 660,
+          "mean": 23957.70909090909,
+          "p50": 18050.0,
+          "p95": 44704.0,
+          "p99": 81899.0
+        },
+        "execution_time_ns": {
+          "n": 660,
+          "mean": 756.4287878787878,
+          "p50": 426.0,
+          "p95": 2581.0,
+          "p99": 4278.0
+        },
+        "inference_time_ns": {
+          "n": 660,
+          "mean": 1793.9863636363636,
+          "p50": 1340.0,
+          "p95": 4572.0,
+          "p99": 7251.0
+        },
+        "adapter_roundtrip_ns": null
+      },
+      "full_service_decomposition_accepted": false,
+      "unavailable_components": [
+        "adapter_roundtrip_ns"
+      ]
+    },
+    "lr_docker": {
+      "sampled_request_records": 840,
+      "recorded_response_components_ns": {
+        "request_total_ns": {
+          "n": 837,
+          "mean": 417151.6857825568,
+          "p50": 395515.0,
+          "p95": 863056.0,
+          "p99": 1055223.0
+        },
+        "execution_time_ns": {
+          "n": 837,
+          "mean": 404.0346475507766,
+          "p50": 262.0,
+          "p95": 1228.0,
+          "p99": 1827.0
+        },
+        "inference_time_ns": {
+          "n": 837,
+          "mean": 656.3859020310633,
+          "p50": 520.0,
+          "p95": 1503.0,
+          "p99": 2097.0
+        },
+        "adapter_roundtrip_ns": {
+          "n": 837,
+          "mean": 409853.80406212667,
+          "p50": 389493.0,
+          "p95": 853399.0,
+          "p99": 1042145.0
+        }
+      },
+      "full_service_decomposition_accepted": false,
+      "unavailable_components": []
+    },
+    "rf_wasmtime": {
+      "sampled_request_records": 726,
+      "recorded_response_components_ns": {
+        "request_total_ns": {
+          "n": 723,
+          "mean": 35611.47164591978,
+          "p50": 25915.0,
+          "p95": 78588.0,
+          "p99": 204481.0
+        },
+        "execution_time_ns": {
+          "n": 723,
+          "mean": 7821.4094052558785,
+          "p50": 7520.0,
+          "p95": 14980.0,
+          "p99": 27001.0
+        },
+        "inference_time_ns": {
+          "n": 723,
+          "mean": 9087.355463347165,
+          "p50": 8469.0,
+          "p95": 17972.0,
+          "p99": 33912.0
+        },
+        "adapter_roundtrip_ns": null
+      },
+      "full_service_decomposition_accepted": false,
+      "unavailable_components": [
+        "adapter_roundtrip_ns"
+      ]
+    },
+    "rf_docker": {
+      "sampled_request_records": 864,
+      "recorded_response_components_ns": {
+        "request_total_ns": {
+          "n": 861,
+          "mean": 462037.93147502904,
+          "p50": 407305.0,
+          "p95": 963728.0,
+          "p99": 1242933.0
+        },
+        "execution_time_ns": {
+          "n": 861,
+          "mean": 5638.700348432056,
+          "p50": 5008.0,
+          "p95": 10240.0,
+          "p99": 17462.0
+        },
+        "inference_time_ns": {
+          "n": 861,
+          "mean": 5919.204413472706,
+          "p50": 5286.0,
+          "p95": 10723.0,
+          "p99": 17708.0
+        },
+        "adapter_roundtrip_ns": {
+          "n": 861,
+          "mean": 450184.9593495935,
+          "p50": 397638.0,
+          "p95": 943368.0,
+          "p99": 1231311.0
+        }
+      },
+      "full_service_decomposition_accepted": false,
+      "unavailable_components": []
+    }
+  },
+  "caveats": [
+    "Server CPU affinity cannot prove equivalent Tokio/thread worker capacity.",
+    "Request losses and outlier variance are reported rather than discarded.",
+    "Full HTTP latency is not identical to server processing time.",
+    "Input copy plus guest-call minus input-copy is not pure guest compute.",
+    "Docker helper PSS is not measured where host permission prevents reading.",
+    "Missing per-request response fields require backend response capture for true WP3 service decomposition."
+  ],
+  "supervisor_gate": "NOT_AUTOMATICALLY_APPROVED"
+}

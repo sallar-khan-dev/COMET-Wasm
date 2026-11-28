@@ -1,0 +1,118 @@
+{
+  "model": "mlp_width_64",
+  "precision_by_density": {
+    "1": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 11.72003580729167,
+        "student_t_pct": 0.599437579842917,
+        "bootstrap_pct": 0.5454505686181602,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 5.829817708333333,
+        "student_t_pct": 0.5789209830646753,
+        "bootstrap_pct": 0.5349520079065431,
+        "accepted": true
+      }
+    },
+    "5": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 11.821809895833335,
+        "student_t_pct": 0.47615339809559376,
+        "bootstrap_pct": 0.4332901483068368,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 7.854964192708333,
+        "student_t_pct": 0.4534258024873334,
+        "bootstrap_pct": 0.40690030645926384,
+        "accepted": true
+      }
+    },
+    "10": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 11.875732421875,
+        "student_t_pct": 0.511375730228125,
+        "bootstrap_pct": 0.45122970759751935,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 9.54765625,
+        "student_t_pct": 0.34341892803014407,
+        "bootstrap_pct": 0.30694475697570317,
+        "accepted": true
+      }
+    },
+    "20": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 11.975927734375,
+        "student_t_pct": 0.5457786707131022,
+        "bootstrap_pct": 0.5120015466138198,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 12.553678385416667,
+        "student_t_pct": 0.3028319104312434,
+        "bootstrap_pct": 0.2764998094121952,
+        "accepted": true
+      }
+    },
+    "50": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 12.493408203125,
+        "student_t_pct": 0.5191239918530909,
+        "bootstrap_pct": 0.4798966251734373,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 21.186865234375002,
+        "student_t_pct": 0.15142487753078654,
+        "bootstrap_pct": 0.13471396712505468,
+        "accepted": true
+      }
+    },
+    "100": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 13.275309244791668,
+        "student_t_pct": 0.4475215110606031,
+        "bootstrap_pct": 0.40546935823010194,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 35.51209309895833,
+        "student_t_pct": 0.08677162898739472,
+        "bootstrap_pct": 0.07904025138150368,
+        "accepted": true
+      }
+    },
+    "200": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 14.776806640625,
+        "student_t_pct": 0.48177249572487113,
+        "bootstrap_pct": 0.43599038206295787,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 64.10094401041667,
+        "student_t_pct": 0.06400712128087137,
+        "bootstrap_pct": 0.05811299215258131,
+        "accepted": true
+      }
+    }
+  },
+  "all_accepted": true
+}

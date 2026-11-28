@@ -1,0 +1,1774 @@
+{
+  "evidence_scope": "WP1 4.1-4.5 common serving path, Linux parity, no-op headroom, losses, variability",
+  "timestamp_utc": "2026-11-24T04:00:29.314405+00:00",
+  "original_runs": 1027,
+  "condition_count": 20,
+  "highest_offered_inference_rps": 2400.0,
+  "total_lost_requests": 72,
+  "baseline": {
+    "lr_wasmtime": {
+      "gateway": {
+        "pid": 1399473,
+        "VmRSS": "14148 kB",
+        "Threads": "4",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "5",
+        "nonvoluntary_ctxt_switches": "1",
+        "pss_kib": 11881
+      }
+    },
+    "lr_docker": {
+      "gateway": {
+        "pid": 1401549,
+        "VmRSS": "5560 kB",
+        "Threads": "2",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "3",
+        "nonvoluntary_ctxt_switches": "1",
+        "pss_kib": 3312
+      },
+      "docker_backend": {
+        "pid": 1401220,
+        "VmRSS": "3568 kB",
+        "Threads": "2",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "14",
+        "nonvoluntary_ctxt_switches": "101",
+        "pss_kib": null
+      }
+    },
+    "rf_wasmtime": {
+      "gateway": {
+        "pid": 1424545,
+        "VmRSS": "15536 kB",
+        "Threads": "4",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "10",
+        "nonvoluntary_ctxt_switches": "1",
+        "pss_kib": 13350
+      }
+    },
+    "rf_docker": {
+      "gateway": {
+        "pid": 1445977,
+        "VmRSS": "5476 kB",
+        "Threads": "2",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "3",
+        "nonvoluntary_ctxt_switches": "1",
+        "pss_kib": 3243
+      },
+      "docker_backend": {
+        "pid": 1445653,
+        "VmRSS": "3612 kB",
+        "Threads": "2",
+        "Cpus_allowed_list": "0",
+        "voluntary_ctxt_switches": "15",
+        "nonvoluntary_ctxt_switches": "108",
+        "pss_kib": null
+      }
+    }
+  },
+  "resource_traces": {
+    "lr_wasmtime": {
+      "files": 220,
+      "threads": {
+        "gateway": {
+          "n": 13219,
+          "min": 3.0,
+          "median": 18.0,
+          "mean": 16.965655495877147,
+          "max": 33.0
+        },
+        "loadgen": {
+          "n": 13219,
+          "min": 1.0,
+          "median": 2.0,
+          "mean": 1.9826764505635828,
+          "max": 2.0
+        }
+      },
+      "cpu_affinities": {
+        "gateway": {
+          "0": 13219
+        },
+        "loadgen": {
+          "1": 13107,
+          "0-127": 112
+        }
+      },
+      "context_switch_counter_samples": {
+        "gateway.voluntary_ctxt_switches": {
+          "n": 13219,
+          "min": 5.0,
+          "median": 206.0,
+          "mean": 232.5776533777139,
+          "max": 613.0
+        },
+        "gateway.nonvoluntary_ctxt_switches": {
+          "n": 13219,
+          "min": 1.0,
+          "median": 1.0,
+          "mean": 1.0,
+          "max": 1.0
+        },
+        "loadgen.voluntary_ctxt_switches": {
+          "n": 13219,
+          "min": 0.0,
+          "median": 2123.0,
+          "mean": 3293.035857477873,
+          "max": 14994.0
+        },
+        "loadgen.nonvoluntary_ctxt_switches": {
+          "n": 13219,
+          "min": 0.0,
+          "median": 2.0,
+          "mean": 2.004463272562221,
+          "max": 119.0
+        }
+      }
+    },
+    "lr_docker": {
+      "files": 279,
+      "threads": {
+        "gateway": {
+          "n": 16798,
+          "min": 2.0,
+          "median": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "n": 16798,
+          "min": 2.0,
+          "median": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "loadgen": {
+          "n": 16797,
+          "min": 1.0,
+          "median": 2.0,
+          "mean": 1.9817824611537775,
+          "max": 2.0
+        }
+      },
+      "cpu_affinities": {
+        "gateway": {
+          "0": 16798
+        },
+        "docker_backend": {
+          "0": 16798
+        },
+        "loadgen": {
+          "0-127": 249,
+          "1": 16548
+        }
+      },
+      "context_switch_counter_samples": {
+        "gateway.voluntary_ctxt_switches": {
+          "n": 16798,
+          "min": 18.0,
+          "median": 376.0,
+          "mean": 521.9701750208358,
+          "max": 1636.0
+        },
+        "gateway.nonvoluntary_ctxt_switches": {
+          "n": 16798,
+          "min": 1.0,
+          "median": 44.5,
+          "mean": 81.71996666269794,
+          "max": 272.0
+        },
+        "docker_backend.voluntary_ctxt_switches": {
+          "n": 16798,
+          "min": 14.0,
+          "median": 46.0,
+          "mean": 70.7531253720681,
+          "max": 196.0
+        },
+        "docker_backend.nonvoluntary_ctxt_switches": {
+          "n": 16798,
+          "min": 101.0,
+          "median": 101.0,
+          "mean": 101.0,
+          "max": 101.0
+        },
+        "loadgen.voluntary_ctxt_switches": {
+          "n": 16797,
+          "min": 0.0,
+          "median": 3167.0,
+          "mean": 4373.7620408406265,
+          "max": 14773.0
+        },
+        "loadgen.nonvoluntary_ctxt_switches": {
+          "n": 16797,
+          "min": 0.0,
+          "median": 2.0,
+          "mean": 2.0997201881288325,
+          "max": 198.0
+        }
+      }
+    },
+    "rf_wasmtime": {
+      "files": 241,
+      "threads": {
+        "gateway": {
+          "n": 14528,
+          "min": 4.0,
+          "median": 8.0,
+          "mean": 13.276362885462555,
+          "max": 33.0
+        },
+        "loadgen": {
+          "n": 14526,
+          "min": 1.0,
+          "median": 2.0,
+          "mean": 1.9828583230070218,
+          "max": 2.0
+        }
+      },
+      "cpu_affinities": {
+        "gateway": {
+          "0": 14528
+        },
+        "loadgen": {
+          "0-127": 171,
+          "1": 14355
+        }
+      },
+      "context_switch_counter_samples": {
+        "gateway.voluntary_ctxt_switches": {
+          "n": 14528,
+          "min": 20.0,
+          "median": 257.0,
+          "mean": 439.7564014317181,
+          "max": 1682.0
+        },
+        "gateway.nonvoluntary_ctxt_switches": {
+          "n": 14528,
+          "min": 1.0,
+          "median": 1.0,
+          "mean": 1.6168089207048457,
+          "max": 5.0
+        },
+        "loadgen.voluntary_ctxt_switches": {
+          "n": 14526,
+          "min": 0.0,
+          "median": 2740.0,
+          "mean": 3997.448299600716,
+          "max": 14859.0
+        },
+        "loadgen.nonvoluntary_ctxt_switches": {
+          "n": 14526,
+          "min": 0.0,
+          "median": 2.0,
+          "mean": 2.5273991463582544,
+          "max": 55.0
+        }
+      }
+    },
+    "rf_docker": {
+      "files": 287,
+      "threads": {
+        "gateway": {
+          "n": 17312,
+          "min": 2.0,
+          "median": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "docker_backend": {
+          "n": 17312,
+          "min": 2.0,
+          "median": 2.0,
+          "mean": 2.0,
+          "max": 2.0
+        },
+        "loadgen": {
+          "n": 17303,
+          "min": 1.0,
+          "median": 2.0,
+          "mean": 1.9820840316708086,
+          "max": 2.0
+        }
+      },
+      "cpu_affinities": {
+        "gateway": {
+          "0": 17312
+        },
+        "docker_backend": {
+          "0": 17312
+        },
+        "loadgen": {
+          "0-127": 249,
+          "1": 17054
+        }
+      },
+      "context_switch_counter_samples": {
+        "gateway.voluntary_ctxt_switches": {
+          "n": 17312,
+          "min": 17.0,
+          "median": 428.5,
+          "mean": 594.4974584103512,
+          "max": 2092.0
+        },
+        "gateway.nonvoluntary_ctxt_switches": {
+          "n": 17312,
+          "min": 1.0,
+          "median": 47.0,
+          "mean": 91.53760397412199,
+          "max": 350.0
+        },
+        "docker_backend.voluntary_ctxt_switches": {
+          "n": 17312,
+          "min": 15.0,
+          "median": 50.0,
+          "mean": 79.29424676524954,
+          "max": 266.0
+        },
+        "docker_backend.nonvoluntary_ctxt_switches": {
+          "n": 17312,
+          "min": 108.0,
+          "median": 108.0,
+          "mean": 108.0,
+          "max": 108.0
+        },
+        "loadgen.voluntary_ctxt_switches": {
+          "n": 17303,
+          "min": 0.0,
+          "median": 3229.0,
+          "mean": 4412.8866670519565,
+          "max": 14752.0
+        },
+        "loadgen.nonvoluntary_ctxt_switches": {
+          "n": 17303,
+          "min": 0.0,
+          "median": 2.0,
+          "mean": 2.5492111194590534,
+          "max": 142.0
+        }
+      }
+    }
+  },
+  "fairness": [
+    {
+      "model": "lr",
+      "wasmtime_gateway_threads_max": 33.0,
+      "docker_gateway_threads_max": 2.0,
+      "docker_backend_threads_max": 2.0,
+      "wasmtime_gateway_CPU_sets": {
+        "0": 13219
+      },
+      "docker_gateway_CPU_sets": {
+        "0": 16798
+      },
+      "docker_backend_CPU_sets": {
+        "0": 16798
+      },
+      "verdict": "REQUIRES_VALIDATION: equal CPU affinity alone is insufficient to match effective serving concurrency"
+    },
+    {
+      "model": "rf",
+      "wasmtime_gateway_threads_max": 33.0,
+      "docker_gateway_threads_max": 2.0,
+      "docker_backend_threads_max": 2.0,
+      "wasmtime_gateway_CPU_sets": {
+        "0": 14528
+      },
+      "docker_gateway_CPU_sets": {
+        "0": 17312
+      },
+      "docker_backend_CPU_sets": {
+        "0": 17312
+      },
+      "verdict": "REQUIRES_VALIDATION: equal CPU affinity alone is insufficient to match effective serving concurrency"
+    }
+  ],
+  "noop_summaries": {
+    "lr_wasmtime": [
+      {
+        "file": "lr_wasmtime/noop_4800.summary.json",
+        "offered": 14900,
+        "success": 14900,
+        "zero_loss": true
+      }
+    ],
+    "lr_docker": [
+      {
+        "file": "lr_docker/noop_4800.summary.json",
+        "offered": 14900,
+        "success": 14900,
+        "zero_loss": true
+      }
+    ],
+    "rf_wasmtime": [
+      {
+        "file": "rf_wasmtime/noop_4800.summary.json",
+        "offered": 14900,
+        "success": 14900,
+        "zero_loss": true
+      }
+    ],
+    "rf_docker": [
+      {
+        "file": "rf_docker/noop_4800.summary.json",
+        "offered": 14900,
+        "success": 14900,
+        "zero_loss": true
+      }
+    ]
+  },
+  "noop_summary_files_available_for_all": true,
+  "conditions": [
+    {
+      "model": "lr",
+      "backend": "docker",
+      "offered_rps": 100,
+      "repetitions": 60,
+      "offered": 90000,
+      "success": 90000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 0.75,
+        "median": 0.88,
+        "mean": 0.917,
+        "max": 1.08
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 0.68,
+        "median": 1.49,
+        "mean": 1.4123333333333334,
+        "max": 1.63
+      },
+      "backend_cpu_pct": {
+        "n": 60,
+        "min": 0.27,
+        "median": 0.34,
+        "mean": 0.36983333333333335,
+        "max": 0.54
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "docker_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "p50_ms": {
+        "n": 60,
+        "min": 1.148198,
+        "median": 1.6616335,
+        "mean": 1.66390455,
+        "max": 2.135667
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 1.663191,
+        "median": 2.17788,
+        "mean": 2.1764406333333333,
+        "max": 2.640259
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 1.775657,
+        "median": 2.2993565,
+        "mean": 2.32266165,
+        "max": 2.837831
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.260934,
+        "median": 1.66258,
+        "mean": 1.6684848,
+        "max": 2.092263
+      }
+    },
+    {
+      "model": "lr",
+      "backend": "docker",
+      "offered_rps": 1200,
+      "repetitions": 54,
+      "offered": 972000,
+      "success": 972000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 54,
+        "min": 8.68,
+        "median": 9.76,
+        "mean": 9.988518518518518,
+        "max": 11.93
+      },
+      "client_cpu_pct": {
+        "n": 54,
+        "min": 4.88,
+        "median": 7.86,
+        "mean": 7.745185185185186,
+        "max": 8.88
+      },
+      "backend_cpu_pct": {
+        "n": 54,
+        "min": 3.73,
+        "median": 4.2,
+        "mean": 4.335555555555556,
+        "max": 5.63
+      },
+      "gateway_max_threads": {
+        "n": 54,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "docker_max_threads": {
+        "n": 54,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "p50_ms": {
+        "n": 54,
+        "min": 1.189662,
+        "median": 1.3162815,
+        "mean": 1.3106117777777777,
+        "max": 1.393458
+      },
+      "p95_ms": {
+        "n": 54,
+        "min": 1.971605,
+        "median": 2.087812,
+        "mean": 2.080097851851852,
+        "max": 2.190382
+      },
+      "p99_ms": {
+        "n": 54,
+        "min": 2.12182,
+        "median": 2.3968425,
+        "mean": 2.4057834444444444,
+        "max": 3.310091
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 54,
+        "min": 1.782055,
+        "median": 1.922936,
+        "mean": 1.9199063703703703,
+        "max": 2.057227
+      }
+    },
+    {
+      "model": "lr",
+      "backend": "docker",
+      "offered_rps": 2400,
+      "repetitions": 60,
+      "offered": 2160000,
+      "success": 2159986,
+      "lost_requests": 14,
+      "loss_fraction": 6.481481481481481e-06,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 9.2,
+        "median": 16.53,
+        "mean": 16.166,
+        "max": 17.2
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 10.2,
+        "median": 14.13,
+        "mean": 13.909,
+        "max": 14.47
+      },
+      "backend_cpu_pct": {
+        "n": 60,
+        "min": 4.07,
+        "median": 8.100000000000001,
+        "mean": 7.884166666666666,
+        "max": 8.47
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "docker_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "p50_ms": {
+        "n": 60,
+        "min": 1.279933,
+        "median": 1.3860765,
+        "mean": 1.3837360333333333,
+        "max": 1.4377
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 2.082897,
+        "median": 2.2864240000000002,
+        "mean": 2.2846498,
+        "max": 2.405205
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 2.483688,
+        "median": 2.6255740000000003,
+        "mean": 3.611783583333333,
+        "max": 9.426535
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.920159,
+        "median": 1.9826465,
+        "mean": 2.0942765666666667,
+        "max": 4.645477
+      }
+    },
+    {
+      "model": "lr",
+      "backend": "docker",
+      "offered_rps": 300,
+      "repetitions": 45,
+      "offered": 202500,
+      "success": 202500,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 45,
+        "min": 2.1,
+        "median": 2.64,
+        "mean": 2.599555555555556,
+        "max": 2.71
+      },
+      "client_cpu_pct": {
+        "n": 45,
+        "min": 2.17,
+        "median": 2.24,
+        "mean": 2.2551111111111113,
+        "max": 2.44
+      },
+      "backend_cpu_pct": {
+        "n": 45,
+        "min": 0.88,
+        "median": 1.02,
+        "mean": 1.0282222222222221,
+        "max": 1.15
+      },
+      "gateway_max_threads": {
+        "n": 45,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "docker_max_threads": {
+        "n": 45,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "p50_ms": {
+        "n": 45,
+        "min": 1.150659,
+        "median": 1.375619,
+        "mean": 1.3500168888888888,
+        "max": 1.517822
+      },
+      "p95_ms": {
+        "n": 45,
+        "min": 1.853112,
+        "median": 2.059102,
+        "mean": 2.032925088888889,
+        "max": 2.200073
+      },
+      "p99_ms": {
+        "n": 45,
+        "min": 1.982025,
+        "median": 2.214435,
+        "mean": 2.1717927555555554,
+        "max": 2.311236
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 45,
+        "min": 1.717646,
+        "median": 1.91448,
+        "mean": 1.8932023555555555,
+        "max": 2.048334
+      }
+    },
+    {
+      "model": "lr",
+      "backend": "docker",
+      "offered_rps": 600,
+      "repetitions": 60,
+      "offered": 540000,
+      "success": 540000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 3.8,
+        "median": 5.15,
+        "mean": 5.152166666666667,
+        "max": 7.12
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 2.98,
+        "median": 4.2,
+        "mean": 4.156166666666667,
+        "max": 5.22
+      },
+      "backend_cpu_pct": {
+        "n": 60,
+        "min": 1.56,
+        "median": 2.03,
+        "mean": 2.0875,
+        "max": 3.12
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "docker_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "p50_ms": {
+        "n": 60,
+        "min": 1.074473,
+        "median": 1.4144255000000001,
+        "mean": 1.4015925666666667,
+        "max": 1.616483
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 1.675604,
+        "median": 1.9640909999999998,
+        "mean": 1.97881205,
+        "max": 2.235873
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 1.773059,
+        "median": 2.17423,
+        "mean": 2.26217245,
+        "max": 5.723058
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.448062,
+        "median": 1.8393350000000002,
+        "mean": 1.8426592,
+        "max": 2.74556
+      }
+    },
+    {
+      "model": "lr",
+      "backend": "wasmtime",
+      "offered_rps": 100,
+      "repetitions": 60,
+      "offered": 90000,
+      "success": 90000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 0.47,
+        "median": 0.575,
+        "mean": 0.575,
+        "max": 0.75
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 0.68,
+        "median": 1.83,
+        "mean": 1.7891666666666666,
+        "max": 1.97
+      },
+      "backend_cpu_pct": null,
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 4.0,
+        "median": 4.0,
+        "mean": 10.766666666666667,
+        "max": 18.0
+      },
+      "docker_max_threads": null,
+      "p50_ms": {
+        "n": 60,
+        "min": 0.846612,
+        "median": 1.316544,
+        "mean": 1.3273556333333334,
+        "max": 1.780004
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 1.384758,
+        "median": 1.844067,
+        "mean": 1.85052115,
+        "max": 2.29368
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 1.462882,
+        "median": 1.9496305,
+        "mean": 2.2706071833333334,
+        "max": 19.584323
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.179197,
+        "median": 1.655388,
+        "mean": 1.6611636,
+        "max": 2.136001
+      }
+    },
+    {
+      "model": "lr",
+      "backend": "wasmtime",
+      "offered_rps": 1200,
+      "repetitions": 20,
+      "offered": 360000,
+      "success": 360000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 20,
+        "min": 5.63,
+        "median": 5.76,
+        "mean": 5.764,
+        "max": 5.9
+      },
+      "client_cpu_pct": {
+        "n": 20,
+        "min": 7.66,
+        "median": 7.8,
+        "mean": 7.771,
+        "max": 7.86
+      },
+      "backend_cpu_pct": null,
+      "gateway_max_threads": {
+        "n": 20,
+        "min": 18.0,
+        "median": 23.0,
+        "mean": 21.0,
+        "max": 23.0
+      },
+      "docker_max_threads": null,
+      "p50_ms": {
+        "n": 20,
+        "min": 1.059052,
+        "median": 1.1422535,
+        "mean": 1.13472555,
+        "max": 1.201847
+      },
+      "p95_ms": {
+        "n": 20,
+        "min": 1.762622,
+        "median": 1.8637895,
+        "mean": 1.8517664,
+        "max": 1.923559
+      },
+      "p99_ms": {
+        "n": 20,
+        "min": 1.959679,
+        "median": 2.0662865,
+        "mean": 2.06771205,
+        "max": 2.137413
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 20,
+        "min": 1.832655,
+        "median": 1.9243614999999998,
+        "mean": 1.9278296,
+        "max": 2.025016
+      }
+    },
+    {
+      "model": "lr",
+      "backend": "wasmtime",
+      "offered_rps": 2400,
+      "repetitions": 20,
+      "offered": 720000,
+      "success": 720000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 20,
+        "min": 9.93,
+        "median": 10.53,
+        "mean": 10.4915,
+        "max": 10.73
+      },
+      "client_cpu_pct": {
+        "n": 20,
+        "min": 7.39,
+        "median": 14.0,
+        "mean": 13.475999999999999,
+        "max": 14.33
+      },
+      "backend_cpu_pct": null,
+      "gateway_max_threads": {
+        "n": 20,
+        "min": 20.0,
+        "median": 28.0,
+        "mean": 26.65,
+        "max": 33.0
+      },
+      "docker_max_threads": null,
+      "p50_ms": {
+        "n": 20,
+        "min": 1.120606,
+        "median": 1.155046,
+        "mean": 1.16016855,
+        "max": 1.260676
+      },
+      "p95_ms": {
+        "n": 20,
+        "min": 1.832461,
+        "median": 1.8700215,
+        "mean": 1.87452985,
+        "max": 1.962989
+      },
+      "p99_ms": {
+        "n": 20,
+        "min": 1.941769,
+        "median": 2.0329245,
+        "mean": 2.05327155,
+        "max": 2.31163
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 20,
+        "min": 1.820458,
+        "median": 1.8672374999999999,
+        "mean": 1.8855953,
+        "max": 2.030838
+      }
+    },
+    {
+      "model": "lr",
+      "backend": "wasmtime",
+      "offered_rps": 300,
+      "repetitions": 60,
+      "offered": 270000,
+      "success": 270000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 1.36,
+        "median": 1.56,
+        "mean": 1.5583333333333333,
+        "max": 2.51
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 1.56,
+        "median": 2.17,
+        "mean": 2.203333333333333,
+        "max": 2.44
+      },
+      "backend_cpu_pct": null,
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 18.0,
+        "median": 18.0,
+        "mean": 18.0,
+        "max": 18.0
+      },
+      "docker_max_threads": null,
+      "p50_ms": {
+        "n": 60,
+        "min": 1.044604,
+        "median": 1.2371155,
+        "mean": 1.2204488833333333,
+        "max": 1.359643
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 1.728449,
+        "median": 1.9255675,
+        "mean": 1.9144225666666668,
+        "max": 2.117844
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 1.851416,
+        "median": 2.049183,
+        "mean": 6.406631483333333,
+        "max": 262.493094
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.737678,
+        "median": 1.9299475,
+        "mean": 1.9119456166666666,
+        "max": 2.06029
+      }
+    },
+    {
+      "model": "lr",
+      "backend": "wasmtime",
+      "offered_rps": 600,
+      "repetitions": 60,
+      "offered": 540000,
+      "success": 540000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 2.51,
+        "median": 2.98,
+        "mean": 3.0018333333333334,
+        "max": 4.14
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 2.64,
+        "median": 4.14,
+        "mean": 4.131166666666666,
+        "max": 4.54
+      },
+      "backend_cpu_pct": null,
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 18.0,
+        "median": 18.0,
+        "mean": 18.0,
+        "max": 18.0
+      },
+      "docker_max_threads": null,
+      "p50_ms": {
+        "n": 60,
+        "min": 0.994873,
+        "median": 1.2173455,
+        "mean": 1.1860978666666666,
+        "max": 1.362552
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 1.666857,
+        "median": 2.002214,
+        "mean": 1.9699895333333333,
+        "max": 2.137562
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 1.837623,
+        "median": 2.0772295,
+        "mean": 2.069921716666667,
+        "max": 3.433664
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.726324,
+        "median": 1.957813,
+        "mean": 1.92514475,
+        "max": 2.071163
+      }
+    },
+    {
+      "model": "rf",
+      "backend": "docker",
+      "offered_rps": 100,
+      "repetitions": 58,
+      "offered": 87000,
+      "success": 87000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 58,
+        "min": 0.88,
+        "median": 1.05,
+        "mean": 1.08,
+        "max": 1.56
+      },
+      "client_cpu_pct": {
+        "n": 58,
+        "min": 0.68,
+        "median": 1.49,
+        "mean": 1.446551724137931,
+        "max": 1.69
+      },
+      "backend_cpu_pct": {
+        "n": 58,
+        "min": 0.34,
+        "median": 0.47,
+        "mean": 0.48172413793103447,
+        "max": 0.68
+      },
+      "gateway_max_threads": {
+        "n": 58,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "docker_max_threads": {
+        "n": 58,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "p50_ms": {
+        "n": 58,
+        "min": 1.091407,
+        "median": 1.724895,
+        "mean": 1.6877078620689656,
+        "max": 1.966484
+      },
+      "p95_ms": {
+        "n": 58,
+        "min": 1.609156,
+        "median": 2.247523,
+        "mean": 2.206146879310345,
+        "max": 2.503125
+      },
+      "p99_ms": {
+        "n": 58,
+        "min": 1.726849,
+        "median": 2.3768855,
+        "mean": 2.354858396551724,
+        "max": 2.697487
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 58,
+        "min": 1.118557,
+        "median": 1.699131,
+        "mean": 1.6598185344827587,
+        "max": 2.01439
+      }
+    },
+    {
+      "model": "rf",
+      "backend": "docker",
+      "offered_rps": 1200,
+      "repetitions": 60,
+      "offered": 1080000,
+      "success": 1079963,
+      "lost_requests": 37,
+      "loss_fraction": 3.425925925925926e-05,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 7.73,
+        "median": 10.58,
+        "mean": 10.560833333333333,
+        "max": 11.86
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 4.87,
+        "median": 8.440000000000001,
+        "mean": 8.270333333333333,
+        "max": 9.07
+      },
+      "backend_cpu_pct": {
+        "n": 60,
+        "min": 3.53,
+        "median": 5.01,
+        "mean": 4.993666666666667,
+        "max": 5.76
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "docker_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "p50_ms": {
+        "n": 60,
+        "min": 1.241384,
+        "median": 1.3493469999999999,
+        "mean": 1.3497112833333333,
+        "max": 1.436056
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 1.906101,
+        "median": 2.095187,
+        "mean": 2.1011405,
+        "max": 2.239197
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 2.144208,
+        "median": 2.2808469999999996,
+        "mean": 2.5534398666666664,
+        "max": 5.899092
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.76508,
+        "median": 1.8755815,
+        "mean": 1.8814252333333332,
+        "max": 2.059526
+      }
+    },
+    {
+      "model": "rf",
+      "backend": "docker",
+      "offered_rps": 2400,
+      "repetitions": 60,
+      "offered": 2160000,
+      "success": 2159979,
+      "lost_requests": 21,
+      "loss_fraction": 9.722222222222223e-06,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 10.4,
+        "median": 17.0,
+        "mean": 16.868166666666667,
+        "max": 17.73
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 12.6,
+        "median": 15.13,
+        "mean": 14.904333333333334,
+        "max": 15.8
+      },
+      "backend_cpu_pct": {
+        "n": 60,
+        "min": 4.93,
+        "median": 8.87,
+        "mean": 8.737166666666667,
+        "max": 9.93
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "docker_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "p50_ms": {
+        "n": 60,
+        "min": 1.268812,
+        "median": 1.399069,
+        "mean": 1.3977895666666666,
+        "max": 1.451589
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 2.06836,
+        "median": 2.3068445000000004,
+        "mean": 2.302594516666667,
+        "max": 2.379024
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 2.360453,
+        "median": 2.648639,
+        "mean": 2.9520111333333334,
+        "max": 7.961943
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.916638,
+        "median": 1.9839609999999999,
+        "mean": 1.9800930666666667,
+        "max": 2.083718
+      }
+    },
+    {
+      "model": "rf",
+      "backend": "docker",
+      "offered_rps": 300,
+      "repetitions": 49,
+      "offered": 220500,
+      "success": 220500,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 49,
+        "min": 2.64,
+        "median": 2.85,
+        "mean": 2.9079591836734693,
+        "max": 3.25
+      },
+      "client_cpu_pct": {
+        "n": 49,
+        "min": 2.31,
+        "median": 2.37,
+        "mean": 2.3657142857142857,
+        "max": 2.44
+      },
+      "backend_cpu_pct": {
+        "n": 49,
+        "min": 1.15,
+        "median": 1.29,
+        "mean": 1.2824489795918368,
+        "max": 1.56
+      },
+      "gateway_max_threads": {
+        "n": 49,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "docker_max_threads": {
+        "n": 49,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "p50_ms": {
+        "n": 49,
+        "min": 1.196329,
+        "median": 1.443312,
+        "mean": 1.3902113265306122,
+        "max": 1.525803
+      },
+      "p95_ms": {
+        "n": 49,
+        "min": 1.90429,
+        "median": 2.136791,
+        "mean": 2.087461306122449,
+        "max": 2.244027
+      },
+      "p99_ms": {
+        "n": 49,
+        "min": 2.017417,
+        "median": 2.273035,
+        "mean": 2.2422464285714288,
+        "max": 3.014154
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 49,
+        "min": 1.717533,
+        "median": 1.96545,
+        "mean": 1.9218330408163264,
+        "max": 2.061847
+      }
+    },
+    {
+      "model": "rf",
+      "backend": "docker",
+      "offered_rps": 600,
+      "repetitions": 60,
+      "offered": 540000,
+      "success": 540000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 3.53,
+        "median": 5.69,
+        "mean": 5.659833333333333,
+        "max": 6.44
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 2.78,
+        "median": 4.4399999999999995,
+        "mean": 4.474166666666667,
+        "max": 5.76
+      },
+      "backend_cpu_pct": {
+        "n": 60,
+        "min": 1.63,
+        "median": 2.58,
+        "mean": 2.5336666666666665,
+        "max": 2.98
+      },
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "docker_max_threads": {
+        "n": 60,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 2.0,
+        "max": 2.0
+      },
+      "p50_ms": {
+        "n": 60,
+        "min": 1.052773,
+        "median": 1.3676564999999998,
+        "mean": 1.3314052666666667,
+        "max": 1.519517
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 1.844031,
+        "median": 2.171116,
+        "mean": 2.1472052,
+        "max": 2.376875
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 1.945528,
+        "median": 2.3498685,
+        "mean": 2.482408583333333,
+        "max": 5.137529
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.643215,
+        "median": 1.9400979999999999,
+        "mean": 1.9021724,
+        "max": 2.491447
+      }
+    },
+    {
+      "model": "rf",
+      "backend": "wasmtime",
+      "offered_rps": 100,
+      "repetitions": 60,
+      "offered": 90000,
+      "success": 90000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 0.54,
+        "median": 0.75,
+        "mean": 0.7231666666666667,
+        "max": 0.95
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 0.81,
+        "median": 1.9,
+        "mean": 1.752,
+        "max": 2.03
+      },
+      "backend_cpu_pct": null,
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 4.0,
+        "median": 4.0,
+        "mean": 4.0,
+        "max": 4.0
+      },
+      "docker_max_threads": null,
+      "p50_ms": {
+        "n": 60,
+        "min": 0.982415,
+        "median": 1.4151915,
+        "mean": 1.4108035333333333,
+        "max": 1.792212
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 1.506773,
+        "median": 1.9505620000000001,
+        "mean": 1.9248804,
+        "max": 2.291157
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 1.637575,
+        "median": 2.0778155,
+        "mean": 2.03761795,
+        "max": 2.400517
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.296958,
+        "median": 1.732318,
+        "mean": 1.7142967666666666,
+        "max": 2.084797
+      }
+    },
+    {
+      "model": "rf",
+      "backend": "wasmtime",
+      "offered_rps": 1200,
+      "repetitions": 20,
+      "offered": 360000,
+      "success": 360000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 20,
+        "min": 5.69,
+        "median": 7.07,
+        "mean": 7.0255,
+        "max": 7.39
+      },
+      "client_cpu_pct": {
+        "n": 20,
+        "min": 8.14,
+        "median": 8.41,
+        "mean": 8.4445,
+        "max": 8.87
+      },
+      "backend_cpu_pct": null,
+      "gateway_max_threads": {
+        "n": 20,
+        "min": 18.0,
+        "median": 18.0,
+        "mean": 18.0,
+        "max": 18.0
+      },
+      "docker_max_threads": null,
+      "p50_ms": {
+        "n": 20,
+        "min": 1.087268,
+        "median": 1.1972575,
+        "mean": 1.190048,
+        "max": 1.263381
+      },
+      "p95_ms": {
+        "n": 20,
+        "min": 1.852423,
+        "median": 1.9568780000000001,
+        "mean": 1.9556214,
+        "max": 2.060566
+      },
+      "p99_ms": {
+        "n": 20,
+        "min": 1.933767,
+        "median": 2.0670005,
+        "mean": 2.056905,
+        "max": 2.196145
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 20,
+        "min": 1.791469,
+        "median": 1.9207945,
+        "mean": 1.9024993000000001,
+        "max": 2.031923
+      }
+    },
+    {
+      "model": "rf",
+      "backend": "wasmtime",
+      "offered_rps": 2400,
+      "repetitions": 60,
+      "offered": 2160000,
+      "success": 2160000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 7.27,
+        "median": 13.33,
+        "mean": 13.133666666666667,
+        "max": 14.07
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 13.07,
+        "median": 15.07,
+        "mean": 14.960666666666667,
+        "max": 15.4
+      },
+      "backend_cpu_pct": null,
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 18.0,
+        "median": 33.0,
+        "mean": 30.75,
+        "max": 33.0
+      },
+      "docker_max_threads": null,
+      "p50_ms": {
+        "n": 60,
+        "min": 1.189304,
+        "median": 1.229398,
+        "mean": 1.2298357500000001,
+        "max": 1.271166
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 1.892975,
+        "median": 1.962986,
+        "mean": 1.9651692166666668,
+        "max": 2.030729
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 2.107454,
+        "median": 2.2039545,
+        "mean": 2.3159541666666668,
+        "max": 5.907825
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.93348,
+        "median": 2.0133695,
+        "mean": 2.0302894,
+        "max": 3.120886
+      }
+    },
+    {
+      "model": "rf",
+      "backend": "wasmtime",
+      "offered_rps": 300,
+      "repetitions": 41,
+      "offered": 184500,
+      "success": 184500,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 41,
+        "min": 1.42,
+        "median": 1.83,
+        "mean": 1.8626829268292682,
+        "max": 2.03
+      },
+      "client_cpu_pct": {
+        "n": 41,
+        "min": 1.9,
+        "median": 2.37,
+        "mean": 2.3746341463414633,
+        "max": 2.58
+      },
+      "backend_cpu_pct": null,
+      "gateway_max_threads": {
+        "n": 41,
+        "min": 4.0,
+        "median": 6.0,
+        "mean": 5.512195121951219,
+        "max": 6.0
+      },
+      "docker_max_threads": null,
+      "p50_ms": {
+        "n": 41,
+        "min": 1.063951,
+        "median": 1.262753,
+        "mean": 1.244681024390244,
+        "max": 1.373376
+      },
+      "p95_ms": {
+        "n": 41,
+        "min": 1.750705,
+        "median": 1.948909,
+        "mean": 1.9368536829268292,
+        "max": 2.078169
+      },
+      "p99_ms": {
+        "n": 41,
+        "min": 1.872367,
+        "median": 2.089459,
+        "mean": 2.073023195121951,
+        "max": 2.708897
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 41,
+        "min": 1.741636,
+        "median": 1.943636,
+        "mean": 1.9245652682926828,
+        "max": 2.055012
+      }
+    },
+    {
+      "model": "rf",
+      "backend": "wasmtime",
+      "offered_rps": 600,
+      "repetitions": 60,
+      "offered": 540000,
+      "success": 540000,
+      "lost_requests": 0,
+      "loss_fraction": 0.0,
+      "gateway_cpu_pct": {
+        "n": 60,
+        "min": 3.39,
+        "median": 3.46,
+        "mean": 3.4884999999999997,
+        "max": 3.73
+      },
+      "client_cpu_pct": {
+        "n": 60,
+        "min": 4.47,
+        "median": 4.54,
+        "mean": 4.591833333333334,
+        "max": 5.36
+      },
+      "backend_cpu_pct": null,
+      "gateway_max_threads": {
+        "n": 60,
+        "min": 6.0,
+        "median": 10.0,
+        "mean": 8.866666666666667,
+        "max": 10.0
+      },
+      "docker_max_threads": null,
+      "p50_ms": {
+        "n": 60,
+        "min": 1.01403,
+        "median": 1.200355,
+        "mean": 1.1937261166666666,
+        "max": 1.362226
+      },
+      "p95_ms": {
+        "n": 60,
+        "min": 1.762201,
+        "median": 1.9470075,
+        "mean": 1.9421188166666667,
+        "max": 2.129086
+      },
+      "p99_ms": {
+        "n": 60,
+        "min": 1.861344,
+        "median": 2.057362,
+        "mean": 2.2412981,
+        "max": 9.594449
+      },
+      "p99_scheduling_delay_ms": {
+        "n": 60,
+        "min": 1.736119,
+        "median": 1.9276849999999999,
+        "mean": 1.9254228333333334,
+        "max": 2.551108
+      }
+    }
+  ],
+  "decision": "INCONCLUSIVE",
+  "required_resolution": [
+    "Confirm native backend is included through the same gateway for the supervisor's WP1 comparison; the current adaptive LR/RF runs only show Wasmtime/Docker.",
+    "Validate effective worker-parity/queueing: Wasmtime spawn_blocking and the worker mutex can cause extra threads; Docker runs a separate backend process.",
+    "Explain and retain the 72 lost requests and tail variability; do not silently discard them.",
+    "Use no-op throughput and recorded loadgen CPU to confirm headroom without inventing a fixed threshold; traces do not by themselves demonstrate equivalent total compute."
+  ],
+  "interpretation": "Existing evidence is substantial but does not prove supervisor WP1 serving fairness until effective resource/configuration parity is established.",
+  "data_integrity": "Read only. No earlier results modified. No WP4 started."
+}

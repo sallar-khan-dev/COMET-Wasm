@@ -1,0 +1,84 @@
+{
+  "timestamp_utc": "2026-11-24T03:38:53.777792+00:00",
+  "decision": "NO_GO",
+  "reason": "The supervisor requires trustworthy serving path, density memory attribution, and compute/startup primitives. Existing evidence is incomplete.",
+  "WP1": {
+    "status": "OPEN",
+    "evidence": {
+      "completed_runs": 1027,
+      "conditions": 20,
+      "precision_accepted": 8,
+      "precision_unresolved": 12,
+      "no_op_evidence_fields": [
+        "lr_wasmtime_noop_calibration",
+        "lr_docker_noop_calibration",
+        "rf_wasmtime_noop_calibration",
+        "rf_docker_noop_calibration"
+      ],
+      "source": "/home/sallar/wasiMultitenant/research_enhancement/automated_supervisor_workplan/20261123_184837_1364620"
+    },
+    "unresolved": [
+      "\u00a74.2 serving CPU/thread/resource parity must be demonstrated and accepted (observed Tokio blocking threads increase)",
+      "\u00a74.1 common-gateway native path attribution not independently established",
+      "\u00a74.3/4.5 explain non-accepted latency confidence intervals and request losses; supervisor plan does not prescribe a universal 2.5% WP1 gate"
+    ]
+  },
+  "WP2": {
+    "status": "OPEN",
+    "evidence": {
+      "measured_density_pss_cells": 98,
+      "expected_cells": 98,
+      "run": "/home/sallar/wasiMultitenant/research_enhancement/reports/supervisor_wp2_wp3_execution/20261124_033232_1568742",
+      "application_pss_csv": "/home/sallar/wasiMultitenant/research_enhancement/reports/supervisor_wp2_wp3_execution/20261124_033232_1568742/wp2_application_pss_measured.csv",
+      "jit_aot_pilot": "previously reported, not independently rechecked in this final audit"
+    },
+    "unresolved": [
+      "\u00a75 measure/report base and model-resident PSS, not merely total app PSS and delta from N=1",
+      "\u00a75 separately attribute Docker application PSS vs Docker runtime/deployment helper PSS where measurable",
+      "\u00a75 freeze Wasmtime JIT/AOT selection on actual measured deployment configuration"
+    ]
+  },
+  "WP3": {
+    "status": "OPEN",
+    "evidence": {
+      "kernel_runs": {
+        "lr": {
+          "exists": true,
+          "native_batched": true,
+          "copy_batched": true,
+          "copy_plus_guest_batched": true,
+          "full_service": false
+        },
+        "rf": {
+          "exists": true,
+          "native_batched": true,
+          "copy_batched": true,
+          "copy_plus_guest_batched": true,
+          "full_service": false
+        }
+      },
+      "batched_run": "/home/sallar/wasiMultitenant/research_enhancement/reports/supervisor_wp2_wp3_execution/20261124_033232_1568742",
+      "symmetric_cold_start": "reported accepted (60 trials per backend), underlying report not revalidated here",
+      "warm_admission": {
+        "wasmtime_warm_admission_60x1000": {
+          "mean_ms": 0.008290701516666665,
+          "student_t_95_relative_half_width_pct": 4.945850788527493,
+          "accepted_2_5_pct": false
+        },
+        "docker_warm_start_60": {
+          "mean_ms": 237.3321684,
+          "student_t_95_relative_half_width_pct": 1.4729845056780477,
+          "accepted_2_5_pct": true
+        }
+      }
+    },
+    "unresolved": [
+      "\u00a76.1 LR/RF batched kernel data are available, but full service cost and guest-call decomposition must be linked and validated",
+      "\u00a76.1 decomposition needed for scheduler-relevant models, without incorrectly labeling subtraction as pure guest compute",
+      "\u00a76.2 Wasmtime warm-admission precision 4.95% remains above exploratory 2.5% criterion; explain uncertainty or repeat justified batching (supervisor specifies no universal 2.5% limit)"
+    ]
+  },
+  "decision_authority": "\u00a76.2 supervisor plan STOP/GO; no automatically fabricated approval",
+  "WP4_started": false,
+  "preservation": "Read-only evidence review; prior results never changed"
+}

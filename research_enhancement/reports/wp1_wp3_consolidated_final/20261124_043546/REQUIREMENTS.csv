@@ -1,0 +1,17 @@
+requirement,status,evidence,remaining
+WP1 §4.5 LR/RF pilot coverage,PASS,"60 repetitions, 20/20 conditions",
+WP1 §4.3 observed 0 request loss in controlled pilot,PASS,0 lost requests across 828000 requests,
+WP1 §4.3 measured no-op headroom,PASS,"4800 RPS offered, 14900/14900 successes in all four configurations",
+WP1 §4.2 server CPU pinning consistent within setup,PASS,"{'lr_wasmtime': {'gateway': '0'}, 'lr_docker': {'gateway': '0', 'docker_backend': '0'}, 'rf_wasmtime': {'gateway': '0'}, 'rf_docker': {'gateway': '0', 'docker_backend': '0'}}",Some baseline CPU pinning missing or unequal
+WP1 §4.2 effective Wasmtime/native/Docker worker equivalence,UNVERIFIED,Gateway thread counts are not equivalent to serving worker capacity. Wasmtime uses bounded blocking task pool and single mutex worker; Docker has separate backend.,Need comparable configured inference capacity and actual Linux thread/context-switch counts under load; native-process resource comparison is not present in this pilot
+WP1 §4.1 common gateway including native-process path,UNVERIFIED,Corrected LR/RF run measured Wasmtime and Docker through common ingress,Native-process measurements through the same gateway are not demonstrated by this pilot
+WP1 §4.4 varied input/validation,UNVERIFIED,Harness is designed to generate deterministic golden traces and preflight predictions,Confirm actual run traces/golden equality and cross-path sequence with saved artifacts
+WP2 §5 Wasmtime staged base/Engine/Module/two-instance PSS,PASS,"All seven model stages measured, 20 fresh-process repetitions each (140), as reported by experiment output",
+WP2 §5 98 density application PSS cells,PASS,"98/98 application PSS conditions readable, seven models × two backends × seven tenant densities",
+WP2 §5 Docker application PSS LR/RF,FAIL,{'images': None},Missing Docker app PSS
+WP2 §5 separately attributable Docker runtime/helper PSS,UNVERIFIED,{'images': None},"Shim/helper PSS is not readable under current host permissions; report it as unavailable, not zero. Document whether separately attributable helper overhead can be measured."
+WP2 §5.1 Wasmtime JIT/AOT pilot deployment choice,UNVERIFIED,"AOT/JIT pilot previously completed, selected configuration decision not available in this audit",Freeze and document measured deployment choice before WP4
+WP3 §6.1 LR/RF full service span decomposition,PASS,"13366428 valid paired request timing records: {'lr_wasmtime': {'records': 1980000, 'valid_pairs': 1980000}, 'lr_docker': {'records': 3964500, 'valid_pairs': 3964486, 'missing_required_response_fields': 14}, 'rf_wasmtime': {'records': 3334500, 'valid_pairs': 3334500}, 'rf_docker': {'records': 4087500, 'valid_pairs': 4087442, 'missing_required_response_fields': 58}}",
+WP3 §6.1 LR/RF batched native/Wasm/host-copy timing,PASS,"LR/RF batched native, Wasmtime and copy timing runner completed successfully 2026-11-24",Validate quantitative measurement and native black_box anti-elimination before publication
+WP3 §6.2 symmetric cold HTTP deployment readiness,PASS,Previously reported 60 trials each backend and accepted cold-start precision,
+WP3 §6.2 warm tenant admission,UNVERIFIED,"Wasmtime 60×1000 batch mean 0.0082907 ms, 95% relative half-width 4.95%; Docker 60 warm-start mean 237.33 ms, 95% relative half-width 1.47%","The 2.5% limit is not a universal supervisor gate, but uncertainty and warm admission comparability must be documented; do not equate Docker start with new container creation"

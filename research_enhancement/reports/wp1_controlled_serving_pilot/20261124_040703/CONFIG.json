@@ -1,0 +1,11 @@
+{
+  "source_file": "/home/sallar/wasiMultitenant/serving/common_ingress/src/main.rs",
+  "source_sha256_before": "749b683997628ab68c4fdd540a47e60e864fdc313c26121db4b6857c9c191fa5",
+  "target_sha256": "22fd37a4687e5bb4cb5812f171f3f9a4551b7c35386eb4412cc4ee0a5ff8d151",
+  "old_ingress_binary_sha256": "0187dd40c70a95f46b409cf653862fb7e0c042994371591dc384cdc43778f740",
+  "effective_tokio_worker_threads": 1,
+  "max_tokio_blocking_threads": 1,
+  "effective_wasm_inference_workers": 1,
+  "NOTE": "Single CPU lane and bounded Tokio blocking pool. Thread count != active inference capacity. Validate from Linux samples.",
+  "new_ingress_binary_sha256": "b9b5c2177d8a5711f08e98adac6fc6f9ebf4c93d3c993f2572191b5eb45c1211"
+}

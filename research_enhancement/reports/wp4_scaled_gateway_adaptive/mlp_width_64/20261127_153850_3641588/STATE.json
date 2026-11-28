@@ -1,0 +1,197 @@
+{
+  "scope": "WP4 \u00a77: SCALED mlp_width_64 matched common-gateway serving",
+  "precision": {
+    "student_t_ci95_relative_halfwidth_target_pct": 2.5,
+    "min": 20,
+    "max": 60,
+    "metrics": [
+      "P50_ms",
+      "P95_ms",
+      "P99_ms"
+    ],
+    "condition": "model x backend x offered RPS"
+  },
+  "rates": [
+    100,
+    600,
+    2400
+  ],
+  "seconds_per_repetition": 15,
+  "server_cpu": 0,
+  "client_cpu": 1,
+  "results": [
+    {
+      "model": "mlp_width_64",
+      "backend": "wasmtime",
+      "rate": 100,
+      "runs": 60,
+      "precision": {
+        "P50_ms": {
+          "n": 60,
+          "mean_ms": 1.4517658333333334,
+          "ci95_relative_halfwidth_pct": 2.9626022637500102,
+          "precision_ok": false
+        },
+        "P95_ms": {
+          "n": 60,
+          "mean_ms": 1.9583926833333334,
+          "ci95_relative_halfwidth_pct": 2.1915724418518145,
+          "precision_ok": true
+        },
+        "P99_ms": {
+          "n": 60,
+          "mean_ms": 2.0489947666666666,
+          "ci95_relative_halfwidth_pct": 2.365899260089073,
+          "precision_ok": true
+        }
+      },
+      "all_precision_ok": false,
+      "lost_requests": 0
+    },
+    {
+      "model": "mlp_width_64",
+      "backend": "wasmtime",
+      "rate": 600,
+      "runs": 60,
+      "precision": {
+        "P50_ms": {
+          "n": 60,
+          "mean_ms": 1.6914106666666666,
+          "ci95_relative_halfwidth_pct": 5.421609720133339,
+          "precision_ok": false
+        },
+        "P95_ms": {
+          "n": 60,
+          "mean_ms": 2.4673957166666667,
+          "ci95_relative_halfwidth_pct": 3.2951252329001925,
+          "precision_ok": false
+        },
+        "P99_ms": {
+          "n": 60,
+          "mean_ms": 2.7017900166666666,
+          "ci95_relative_halfwidth_pct": 5.087704098415868,
+          "precision_ok": false
+        }
+      },
+      "all_precision_ok": false,
+      "lost_requests": 0
+    },
+    {
+      "model": "mlp_width_64",
+      "backend": "wasmtime",
+      "rate": 2400,
+      "runs": 20,
+      "precision": {
+        "P50_ms": {
+          "n": 20,
+          "mean_ms": 1.34027345,
+          "ci95_relative_halfwidth_pct": 1.3077814547961624,
+          "precision_ok": true
+        },
+        "P95_ms": {
+          "n": 20,
+          "mean_ms": 2.27965735,
+          "ci95_relative_halfwidth_pct": 0.834808631950763,
+          "precision_ok": true
+        },
+        "P99_ms": {
+          "n": 20,
+          "mean_ms": 2.54785445,
+          "ci95_relative_halfwidth_pct": 0.5930824377323815,
+          "precision_ok": true
+        }
+      },
+      "all_precision_ok": true,
+      "lost_requests": 0
+    },
+    {
+      "model": "mlp_width_64",
+      "backend": "docker",
+      "rate": 100,
+      "runs": 20,
+      "precision": {
+        "P50_ms": {
+          "n": 20,
+          "mean_ms": 3.4221575,
+          "ci95_relative_halfwidth_pct": 1.490460009194146,
+          "precision_ok": true
+        },
+        "P95_ms": {
+          "n": 20,
+          "mean_ms": 3.906119,
+          "ci95_relative_halfwidth_pct": 1.115609883387817,
+          "precision_ok": true
+        },
+        "P99_ms": {
+          "n": 20,
+          "mean_ms": 3.9841765,
+          "ci95_relative_halfwidth_pct": 1.144439794587987,
+          "precision_ok": true
+        }
+      },
+      "all_precision_ok": true,
+      "lost_requests": 0
+    },
+    {
+      "model": "mlp_width_64",
+      "backend": "docker",
+      "rate": 600,
+      "runs": 25,
+      "precision": {
+        "P50_ms": {
+          "n": 25,
+          "mean_ms": 2.30560036,
+          "ci95_relative_halfwidth_pct": 2.4807952804959514,
+          "precision_ok": true
+        },
+        "P95_ms": {
+          "n": 25,
+          "mean_ms": 3.4998784,
+          "ci95_relative_halfwidth_pct": 1.640167610466925,
+          "precision_ok": true
+        },
+        "P99_ms": {
+          "n": 25,
+          "mean_ms": 3.86057632,
+          "ci95_relative_halfwidth_pct": 1.5794930745366935,
+          "precision_ok": true
+        }
+      },
+      "all_precision_ok": true,
+      "lost_requests": 0
+    },
+    {
+      "model": "mlp_width_64",
+      "backend": "docker",
+      "rate": 2400,
+      "runs": 20,
+      "precision": {
+        "P50_ms": {
+          "n": 20,
+          "mean_ms": 1.7034102,
+          "ci95_relative_halfwidth_pct": 1.6086029495831144,
+          "precision_ok": true
+        },
+        "P95_ms": {
+          "n": 20,
+          "mean_ms": 2.8337644,
+          "ci95_relative_halfwidth_pct": 1.922070045672006,
+          "precision_ok": true
+        },
+        "P99_ms": {
+          "n": 20,
+          "mean_ms": 3.27802205,
+          "ci95_relative_halfwidth_pct": 1.484257907127738,
+          "precision_ok": true
+        }
+      },
+      "all_precision_ok": true,
+      "lost_requests": 0
+    }
+  ],
+  "status": "BASELINE_COMPLETE",
+  "not_yet_done": [
+    "WP4 scaled density remeasurement",
+    "WP4 crossover boundary analysis"
+  ]
+}

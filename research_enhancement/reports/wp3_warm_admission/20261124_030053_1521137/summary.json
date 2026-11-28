@@ -1,0 +1,14 @@
+{
+  "wasmtime_warm_admission": {
+    "n": 60,
+    "mean_ms": 0.012977533333333333,
+    "student_t_95_relative_half_width_pct": 29.451361517712183,
+    "precision_2_5_pct_accepted": false
+  },
+  "docker_warm_start": {
+    "n": 60,
+    "mean_ms": 238.2437387,
+    "student_t_95_relative_half_width_pct": 1.393661486916611,
+    "precision_2_5_pct_accepted": true
+  }
+}

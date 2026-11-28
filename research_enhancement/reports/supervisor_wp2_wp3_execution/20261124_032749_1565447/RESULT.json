@@ -1,0 +1,16 @@
+{
+  "supervisor_plan": "WP2 \u00a75 and WP3 \u00a76.1 only",
+  "generated_utc": "2026-11-24T03:27:49.698145+00:00",
+  "prior_wp1_records": "UNMODIFIED",
+  "prior_wp2_records": "UNMODIFIED",
+  "prior_wp3_records": "UNMODIFIED",
+  "WP2": {
+    "cells_read": 98,
+    "expected_cells": 98,
+    "missing": [],
+    "status": "APPLICATION_PSS_CURVES_ONLY",
+    "base_model_helper_decomposition": "NOT ESTABLISHED BY TOTAL APPLICATION PSS DATA",
+    "report": "/home/sallar/wasiMultitenant/research_enhancement/reports/supervisor_wp2_wp3_execution/20261124_032749_1565447/wp2_application_pss_measured.csv"
+  },
+  "blocked": "Offline Rust build failed; see /home/sallar/wasiMultitenant/research_enhancement/reports/supervisor_wp2_wp3_execution/20261124_032749_1565447/wp3_build.log"
+}

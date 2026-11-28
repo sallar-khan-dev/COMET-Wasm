@@ -1,0 +1,118 @@
+{
+  "model": "mlp_width_128",
+  "precision_by_density": {
+    "1": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 11.775960286458334,
+        "student_t_pct": 0.6052780695841373,
+        "bootstrap_pct": 0.5500283338977034,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 5.765413411458334,
+        "student_t_pct": 0.5398076313627822,
+        "bootstrap_pct": 0.4972976368261107,
+        "accepted": true
+      }
+    },
+    "5": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 11.846142578125,
+        "student_t_pct": 0.5465860728524184,
+        "bootstrap_pct": 0.5010187860576741,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 7.892626953125,
+        "student_t_pct": 0.4114038177893672,
+        "bootstrap_pct": 0.3718270735766238,
+        "accepted": true
+      }
+    },
+    "10": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 11.837239583333334,
+        "student_t_pct": 0.5166252569952132,
+        "bootstrap_pct": 0.4720963727862703,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 9.577571614583333,
+        "student_t_pct": 0.3562362990120788,
+        "bootstrap_pct": 0.3178838839927397,
+        "accepted": true
+      }
+    },
+    "20": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 12.015266927083335,
+        "student_t_pct": 0.6273803595102948,
+        "bootstrap_pct": 0.5712675659493552,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 12.539876302083332,
+        "student_t_pct": 0.2879465122420596,
+        "bootstrap_pct": 0.25921214874423926,
+        "accepted": true
+      }
+    },
+    "50": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 12.470149739583333,
+        "student_t_pct": 0.4397948751127821,
+        "bootstrap_pct": 0.3941769799234027,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 21.217041015624996,
+        "student_t_pct": 0.15049561454784785,
+        "bootstrap_pct": 0.13597894252343745,
+        "accepted": true
+      }
+    },
+    "100": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 13.249479166666669,
+        "student_t_pct": 0.5599287691750452,
+        "bootstrap_pct": 0.5119891578874983,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 35.44020182291667,
+        "student_t_pct": 0.10432123777817073,
+        "bootstrap_pct": 0.09628654396022202,
+        "accepted": true
+      }
+    },
+    "200": {
+      "wasmtime": {
+        "n": 20,
+        "mean_pss_mib": 14.753873697916664,
+        "student_t_pct": 0.4561990700603337,
+        "bootstrap_pct": 0.41756942805009156,
+        "accepted": true
+      },
+      "docker": {
+        "n": 20,
+        "mean_pss_mib": 64.10183919270833,
+        "student_t_pct": 0.06944827509858799,
+        "bootstrap_pct": 0.061522180104338464,
+        "accepted": true
+      }
+    }
+  },
+  "all_accepted": true
+}
