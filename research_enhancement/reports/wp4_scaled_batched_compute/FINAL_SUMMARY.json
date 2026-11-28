@@ -1,0 +1,214 @@
+{
+  "conditions": 18,
+  "models": [
+    {
+      "model": "rf_trees_100",
+      "status": "PRECISION_LIMIT_REACHED",
+      "cpu": "0",
+      "batch_per_input": 2000,
+      "repetitions": 60,
+      "native_kernel": {
+        "n": 60,
+        "mean_ns": 692.1373879833333,
+        "student_t_pct": 2.2520198096524706,
+        "bootstrap_pct": 2.5608834358345973,
+        "accepted": false
+      },
+      "wasmtime_typed_guest_call": {
+        "n": 60,
+        "mean_ns": 1550.5379455500001,
+        "student_t_pct": 0.6065390283714339,
+        "bootstrap_pct": 0.6659700545146511,
+        "accepted": true
+      },
+      "wasmtime_to_native_ratio": 2.2402170038347027,
+      "scope": "Native kernel versus Wasmtime typed guest call with input copy excluded from timing. Wasmtime measurements include host-call overhead."
+    },
+    {
+      "model": "rf_trees_200",
+      "status": "PRECISION_PASS",
+      "cpu": "0",
+      "batch_per_input": 2000,
+      "repetitions": 20,
+      "native_kernel": {
+        "n": 20,
+        "mean_ns": 1551.72674265,
+        "student_t_pct": 0.45499488664620297,
+        "bootstrap_pct": 0.45396711427231407,
+        "accepted": true
+      },
+      "wasmtime_typed_guest_call": {
+        "n": 20,
+        "mean_ns": 3416.1348689000006,
+        "student_t_pct": 0.31825174341970486,
+        "bootstrap_pct": 0.32387822007484707,
+        "accepted": true
+      },
+      "wasmtime_to_native_ratio": 2.2015054422958586,
+      "scope": "Native kernel versus Wasmtime typed guest call with input copy excluded from timing. Wasmtime measurements include host-call overhead."
+    },
+    {
+      "model": "rf_trees_400",
+      "status": "PRECISION_PASS",
+      "cpu": "0",
+      "batch_per_input": 2000,
+      "repetitions": 20,
+      "native_kernel": {
+        "n": 20,
+        "mean_ns": 3068.9722489999995,
+        "student_t_pct": 0.3436611769239351,
+        "bootstrap_pct": 0.34558207860810014,
+        "accepted": true
+      },
+      "wasmtime_typed_guest_call": {
+        "n": 20,
+        "mean_ns": 7188.63294085,
+        "student_t_pct": 0.22878387022138238,
+        "bootstrap_pct": 0.20883686879030702,
+        "accepted": true
+      },
+      "wasmtime_to_native_ratio": 2.3423584045741563,
+      "scope": "Native kernel versus Wasmtime typed guest call with input copy excluded from timing. Wasmtime measurements include host-call overhead."
+    },
+    {
+      "model": "svm_c_0p03",
+      "status": "PRECISION_PASS",
+      "cpu": "0",
+      "batch_per_input": 2000,
+      "repetitions": 20,
+      "native_kernel": {
+        "n": 20,
+        "mean_ns": 8158.1318739,
+        "student_t_pct": 0.15954087478941228,
+        "bootstrap_pct": 0.14843899183577253,
+        "accepted": true
+      },
+      "wasmtime_typed_guest_call": {
+        "n": 20,
+        "mean_ns": 12749.20941095,
+        "student_t_pct": 0.16218602774067062,
+        "bootstrap_pct": 0.14917163487930893,
+        "accepted": true
+      },
+      "wasmtime_to_native_ratio": 1.562760887910878,
+      "scope": "Native kernel versus Wasmtime typed guest call with input copy excluded from timing. Wasmtime measurements include host-call overhead."
+    },
+    {
+      "model": "svm_c_0p1",
+      "status": "PRECISION_PASS",
+      "cpu": "0",
+      "batch_per_input": 2000,
+      "repetitions": 20,
+      "native_kernel": {
+        "n": 20,
+        "mean_ns": 5314.824925450001,
+        "student_t_pct": 0.30774397264224307,
+        "bootstrap_pct": 0.28748288954608714,
+        "accepted": true
+      },
+      "wasmtime_typed_guest_call": {
+        "n": 20,
+        "mean_ns": 8342.261444099999,
+        "student_t_pct": 0.12663374322826623,
+        "bootstrap_pct": 0.12248395954704541,
+        "accepted": true
+      },
+      "wasmtime_to_native_ratio": 1.5696211184968936,
+      "scope": "Native kernel versus Wasmtime typed guest call with input copy excluded from timing. Wasmtime measurements include host-call overhead."
+    },
+    {
+      "model": "svm_c_0p3",
+      "status": "PRECISION_PASS",
+      "cpu": "0",
+      "batch_per_input": 2000,
+      "repetitions": 20,
+      "native_kernel": {
+        "n": 20,
+        "mean_ns": 3669.8530612000004,
+        "student_t_pct": 0.27197978524817773,
+        "bootstrap_pct": 0.26064884224878576,
+        "accepted": true
+      },
+      "wasmtime_typed_guest_call": {
+        "n": 20,
+        "mean_ns": 5785.01593495,
+        "student_t_pct": 0.3064269497856772,
+        "bootstrap_pct": 0.2823355422639921,
+        "accepted": true
+      },
+      "wasmtime_to_native_ratio": 1.5763617339650011,
+      "scope": "Native kernel versus Wasmtime typed guest call with input copy excluded from timing. Wasmtime measurements include host-call overhead."
+    },
+    {
+      "model": "mlp_width_64",
+      "status": "PRECISION_PASS",
+      "cpu": "0",
+      "batch_per_input": 2000,
+      "repetitions": 20,
+      "native_kernel": {
+        "n": 20,
+        "mean_ns": 1747.9985623500002,
+        "student_t_pct": 0.4426159337529769,
+        "bootstrap_pct": 0.4391822578034107,
+        "accepted": true
+      },
+      "wasmtime_typed_guest_call": {
+        "n": 20,
+        "mean_ns": 2028.3517544999995,
+        "student_t_pct": 0.6239619655588013,
+        "bootstrap_pct": 0.5892617268421954,
+        "accepted": true
+      },
+      "wasmtime_to_native_ratio": 1.160385253276807,
+      "scope": "Native kernel versus Wasmtime typed guest call with input copy excluded from timing. Wasmtime measurements include host-call overhead."
+    },
+    {
+      "model": "mlp_width_128",
+      "status": "PRECISION_PASS",
+      "cpu": "0",
+      "batch_per_input": 2000,
+      "repetitions": 20,
+      "native_kernel": {
+        "n": 20,
+        "mean_ns": 3541.3783066000005,
+        "student_t_pct": 0.2742829789340569,
+        "bootstrap_pct": 0.2686044655204329,
+        "accepted": true
+      },
+      "wasmtime_typed_guest_call": {
+        "n": 20,
+        "mean_ns": 4197.66299775,
+        "student_t_pct": 0.3897742487783764,
+        "bootstrap_pct": 0.35835777909192795,
+        "accepted": true
+      },
+      "wasmtime_to_native_ratio": 1.185319001341058,
+      "scope": "Native kernel versus Wasmtime typed guest call with input copy excluded from timing. Wasmtime measurements include host-call overhead."
+    },
+    {
+      "model": "mlp_width_256",
+      "status": "PRECISION_PASS",
+      "cpu": "0",
+      "batch_per_input": 2000,
+      "repetitions": 20,
+      "native_kernel": {
+        "n": 20,
+        "mean_ns": 7112.800181500001,
+        "student_t_pct": 0.1936752656151623,
+        "bootstrap_pct": 0.1843228273739505,
+        "accepted": true
+      },
+      "wasmtime_typed_guest_call": {
+        "n": 20,
+        "mean_ns": 8723.6691369,
+        "student_t_pct": 0.18759419238797942,
+        "bootstrap_pct": 0.1809739331552435,
+        "accepted": true
+      },
+      "wasmtime_to_native_ratio": 1.2264746533425444,
+      "scope": "Native kernel versus Wasmtime typed guest call with input copy excluded from timing. Wasmtime measurements include host-call overhead."
+    }
+  ],
+  "precision_passed_models": 8,
+  "all_precision_passed": false
+}

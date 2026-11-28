@@ -1,0 +1,23 @@
+{
+  "model": "mlp_width_64",
+  "status": "PRECISION_PASS",
+  "cpu": "0",
+  "batch_per_input": 2000,
+  "repetitions": 20,
+  "native_kernel": {
+    "n": 20,
+    "mean_ns": 1747.9985623500002,
+    "student_t_pct": 0.4426159337529769,
+    "bootstrap_pct": 0.4391822578034107,
+    "accepted": true
+  },
+  "wasmtime_typed_guest_call": {
+    "n": 20,
+    "mean_ns": 2028.3517544999995,
+    "student_t_pct": 0.6239619655588013,
+    "bootstrap_pct": 0.5892617268421954,
+    "accepted": true
+  },
+  "wasmtime_to_native_ratio": 1.160385253276807,
+  "scope": "Native kernel versus Wasmtime typed guest call with input copy excluded from timing. Wasmtime measurements include host-call overhead."
+}
