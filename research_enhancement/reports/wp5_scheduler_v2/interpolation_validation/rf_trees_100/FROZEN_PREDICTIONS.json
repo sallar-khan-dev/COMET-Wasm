@@ -1,0 +1,272 @@
+{
+  "method": "piecewise linear interpolation in tenants and offered RPS",
+  "extrapolation": false,
+  "status": "predictions_frozen_before_live_validation",
+  "source": "research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/FINAL_SUMMARY.json",
+  "predictions": [
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 5,
+      "offered_rps": 300,
+      "predicted_p95_ms": 1.8968943631996895,
+      "predicted_error_rate": 0.0,
+      "predicted_completion_rate": 1.0,
+      "p95_anchors_precision_ok": false,
+      "all_anchors_precision_ok": false,
+      "source_anchors": [
+        {
+          "tenants": 1,
+          "offered_rps": 100,
+          "precision_ok": false
+        },
+        {
+          "tenants": 1,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 100,
+          "precision_ok": true
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 600,
+          "precision_ok": true
+        }
+      ]
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 5,
+      "offered_rps": 300,
+      "predicted_p95_ms": 2.2106912326703045,
+      "predicted_error_rate": 0.0,
+      "predicted_completion_rate": 1.0,
+      "p95_anchors_precision_ok": true,
+      "all_anchors_precision_ok": false,
+      "source_anchors": [
+        {
+          "tenants": 1,
+          "offered_rps": 100,
+          "precision_ok": false
+        },
+        {
+          "tenants": 1,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 100,
+          "precision_ok": true
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 600,
+          "precision_ok": true
+        }
+      ]
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 10,
+      "offered_rps": 1200,
+      "predicted_p95_ms": 1.8846693864069088,
+      "predicted_error_rate": 0.0,
+      "predicted_completion_rate": 1.0,
+      "p95_anchors_precision_ok": true,
+      "all_anchors_precision_ok": false,
+      "source_anchors": [
+        {
+          "tenants": 1,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 1,
+          "offered_rps": 2400,
+          "precision_ok": false
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 2400,
+          "precision_ok": true
+        }
+      ]
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 10,
+      "offered_rps": 1200,
+      "predicted_p95_ms": 2.228112066913102,
+      "predicted_error_rate": 2.7615334632877618e-06,
+      "predicted_completion_rate": 0.9999972384665367,
+      "p95_anchors_precision_ok": true,
+      "all_anchors_precision_ok": false,
+      "source_anchors": [
+        {
+          "tenants": 1,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 1,
+          "offered_rps": 2400,
+          "precision_ok": false
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 2400,
+          "precision_ok": false
+        }
+      ]
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 50,
+      "offered_rps": 300,
+      "predicted_p95_ms": 1.9274980969003306,
+      "predicted_error_rate": 0.0,
+      "predicted_completion_rate": 1.0,
+      "p95_anchors_precision_ok": true,
+      "all_anchors_precision_ok": true,
+      "source_anchors": [
+        {
+          "tenants": 20,
+          "offered_rps": 100,
+          "precision_ok": true
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 200,
+          "offered_rps": 100,
+          "precision_ok": true
+        },
+        {
+          "tenants": 200,
+          "offered_rps": 600,
+          "precision_ok": true
+        }
+      ]
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 50,
+      "offered_rps": 300,
+      "predicted_p95_ms": 2.2826821578415046,
+      "predicted_error_rate": 0.0,
+      "predicted_completion_rate": 1.0,
+      "p95_anchors_precision_ok": false,
+      "all_anchors_precision_ok": false,
+      "source_anchors": [
+        {
+          "tenants": 20,
+          "offered_rps": 100,
+          "precision_ok": true
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 200,
+          "offered_rps": 100,
+          "precision_ok": false
+        },
+        {
+          "tenants": 200,
+          "offered_rps": 600,
+          "precision_ok": true
+        }
+      ]
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 100,
+      "offered_rps": 1200,
+      "predicted_p95_ms": 1.8899346455115322,
+      "predicted_error_rate": 0.0,
+      "predicted_completion_rate": 1.0,
+      "p95_anchors_precision_ok": true,
+      "all_anchors_precision_ok": false,
+      "source_anchors": [
+        {
+          "tenants": 20,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 2400,
+          "precision_ok": true
+        },
+        {
+          "tenants": 200,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 200,
+          "offered_rps": 2400,
+          "precision_ok": false
+        }
+      ]
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 100,
+      "offered_rps": 1200,
+      "predicted_p95_ms": 2.3077781754845192,
+      "predicted_error_rate": 0.0,
+      "predicted_completion_rate": 1.0,
+      "p95_anchors_precision_ok": true,
+      "all_anchors_precision_ok": false,
+      "source_anchors": [
+        {
+          "tenants": 20,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 20,
+          "offered_rps": 2400,
+          "precision_ok": false
+        },
+        {
+          "tenants": 200,
+          "offered_rps": 600,
+          "precision_ok": true
+        },
+        {
+          "tenants": 200,
+          "offered_rps": 2400,
+          "precision_ok": false
+        }
+      ]
+    }
+  ]
+}
