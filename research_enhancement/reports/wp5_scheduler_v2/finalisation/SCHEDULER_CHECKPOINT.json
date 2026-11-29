@@ -1,6 +1,6 @@
 {
   "timestamp": "2026-11-29T21:31:55.722172+00:00",
-  "status": "WP5_DEVELOPMENT_CHECKPOINT",
+  "status": "WP5_IMPLEMENTATION_FROZEN",
   "scheduler_logic_checkpointed": true,
   "formal_supervisor_acceptance": false,
   "development_model": "rf_trees_100",
@@ -21,7 +21,6 @@
     "RF100 correction lacks independent corrected validation.",
     "Precision failures are retained.",
     "Updated ingress differs from earlier benchmark binary.",
-    "Live functional integration of latest binary remains unverified.",
     "Trusted admission access remains incomplete.",
     "Mixed resource accounting remains WP6 work.",
     "Compute explanation is not an independent selection weight."
@@ -39,6 +38,10 @@
     "serving/common_ingress/Cargo.lock": "30a603b537c08e2eeda1d1c865716e3294bcd5fbc25203034c4e2ecfcfaa6ad2",
     "serving/common_ingress/target/release/comet_common_ingress": "6e531b41b1f42c29410c964c7e786265fc9aca054f4e2b9cd0782ea4141c5bd1",
     "research_enhancement/reports/wp5_scheduler_v2/profiles_v2_partial.json": "ed1b38904489fc85494f05ade8769927fed415be3d0d5e692993c547fcb64c30",
-    "research_enhancement/reports/wp5_scheduler_v2/finalisation/PROFILE_SCHEMA.json": "6a41bebe413e75f64be3b56c4d9e329fc1ce02f657692adeead44a350e358c9e"
-  }
+    "research_enhancement/reports/wp5_scheduler_v2/finalisation/PROFILE_SCHEMA.json": "6a41bebe413e75f64be3b56c4d9e329fc1ce02f657692adeead44a350e358c9e",
+    "research_enhancement/reports/wp5_scheduler_v2/finalisation/final_live_integration.log": "535d03852a30159fcdc8390f9c7c95c300304ea9cd0d0eb61f8b56c98a593960"
+  },
+  "scheduler_logic_frozen": true,
+  "freeze_utc": "2026-11-29T21:33:02.798506+00:00",
+  "latest_live_functional_integration": "PASS"
 }

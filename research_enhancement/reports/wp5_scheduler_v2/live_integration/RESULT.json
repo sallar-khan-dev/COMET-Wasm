@@ -3,7 +3,7 @@
   "scope": "functional_scheduler_ingress_integration",
   "performance_experiment": false,
   "original_gateway_sha256": "5a52893f170531545cd83dd857fc40dfe60e44684c3581632b376f65004e4e16",
-  "updated_gateway_sha256": "3eb9a6089292f76c9d3ef2f5d2e30d2ff34a45e65952d1925d14513aee97972b",
+  "updated_gateway_sha256": "6e531b41b1f42c29410c964c7e786265fc9aca054f4e2b9cd0782ea4141c5bd1",
   "results": [
     {
       "backend": "docker",
@@ -369,140 +369,140 @@
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-1",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-2",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-3",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-4",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-5",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-6",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-7",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-8",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-9",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-10",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-11",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-12",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-13",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-14",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-15",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-16",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-17",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-18",
           "expected": 0,
           "actual": 0,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         },
         {
           "request_id": "integration-19",
           "expected": 1,
           "actual": 1,
           "served_backend": "wasmtime",
-          "worker_id": 0
+          "worker_id": 1
         }
       ]
     }
