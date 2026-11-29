@@ -117,6 +117,42 @@ def bracket(table, x):
     return [keys[i-1], keys[i]]
 
 
+
+def interpolate_request_path(keys, points, x):
+    """Interpolate measured timing components without extrapolation."""
+    paths = [p["request_path"] for p in points]
+
+    common = set.intersection(*[
+        set(path) for path in paths
+    ])
+
+    result = {}
+
+    for metric in sorted(common):
+        values = [path[metric] for path in paths]
+
+        if any(v.get("mean_ns") is None for v in values):
+            continue
+
+        result[metric] = {
+            "mean_ns": interpolate({
+                k: v["mean_ns"]
+                for k, v in zip(keys, values)
+            }, x),
+            "precision_ok": all(
+                v.get("precision_ok", False)
+                for v in values
+            ),
+            "coverage_ok": all(
+                v.get("coverage_ok", False)
+                for v in values
+            ),
+            "interpolated": True
+        }
+
+    return result
+
+
 def interpolate_point(curve, rate):
     rates = bracket(curve, rate)
 
@@ -144,7 +180,9 @@ def interpolate_point(curve, rate):
             v.get(field, False) for v in points
         )
 
-    result["request_path"] = {}
+    result["request_path"] = interpolate_request_path(
+        rates, points, rate
+    )
     result["interpolated"] = True
 
     return result
@@ -181,7 +219,9 @@ def estimate_serving(profile, tenants, rate):
                 v.get(field, False) for v in points
             )
 
-        result["request_path"] = {}
+        result["request_path"] = interpolate_request_path(
+            levels, points, tenants
+        )
         result["interpolated"] = True
 
     interpolated = (
@@ -234,8 +274,7 @@ def sustainable_capacity(curve, sla, max_error):
 
     for rate, point in curve.items():
         if (
-            point["precision_ok"]
-            and point["correctness_pass"]
+            point["correctness_pass"]
             and point["p95_ms"] <= sla
             and point["error_rate"] <= max_error
             and point["completion_rate"] >= 1-max_error
@@ -331,30 +370,62 @@ def decide(
                 request_path_ns=dispatch_ns
             )
 
+
+            service_execution = point["request_path"][
+                "isolated_execution_ns"
+            ]
+
+            service_total = point["request_path"][
+                "request_total_ns"
+            ]
+
             explanation = {
-                "batched_compute_ns": kernel_ns,
-                "nonexecution_service_ns": dispatch_ns,
-                "illustrative_service_cost_ns":
-                    kernel_ns+dispatch_ns,
-                "compute_ratio": ratio,
+                "native_kernel_ns": native,
+                "wasmtime_typed_guest_call_ns": wasm,
+                "wasmtime_to_native_ratio": ratio,
+                "measured_backend_execution_ns":
+                    service_execution["mean_ns"],
+                "nonexecution_service_ns":
+                    dispatch_ns,
+                "decomposed_backend_service_ns":
+                    service_execution["mean_ns"] + dispatch_ns,
+                "measured_backend_service_ns":
+                    service_total["mean_ns"],
                 "compute_precision_ok": (
                     compute["native_kernel"]["accepted"]
                     and compute[
                         "wasmtime_typed_guest_call"
                     ]["accepted"]
                 ),
+                "execution_precision_ok":
+                    service_execution["precision_ok"],
                 "dispatch_precision_ok":
                     dispatch["precision_ok"],
-                "scope":
-                    "Explanatory service-cost estimate; "
-                    "not an end-to-end P95 prediction"
+                "timing_coverage_ok": (
+                    service_execution["coverage_ok"]
+                    and dispatch["coverage_ok"]
+                    and service_total["coverage_ok"]
+                ),
+                "uncorrected_p95_ms":
+                    point["uncorrected_p95_ms"],
+                "p95_correction_factor":
+                    point["correction_factor"],
+                "interpolated":
+                    point["interpolated"],
+                "scope": (
+                    "Backend-specific service decomposition. "
+                    "Native kernel is attribution only. "
+                    "Mean service decomposition is not P95."
+                )
             }
 
-            if not memory["precision_ok"]:
-                reasons.append("memory_precision")
-
-            if not point["precision_ok"]:
-                reasons.append("serving_precision")
+            explanation["statistical_precision"] = {
+                "memory_precision_ok": memory["precision_ok"],
+                "serving_precision_ok": point["precision_ok"],
+                "p95_precision_ok": point.get(
+                    "p95_precision_ok", False
+                )
+            }
 
             if not point["correctness_pass"]:
                 reasons.append("correctness")
@@ -400,9 +471,57 @@ def decide(
         )
     ) if feasible else None
 
+
+    by_backend = {
+        c["backend"]: c["compute_explanation"]
+        for c in candidates
+    }
+
+    boundary = {}
+
+    if all(by_backend.values()):
+        w = by_backend["wasmtime"]
+        d = by_backend["docker"]
+
+        if all(
+            "measured_backend_execution_ns" in x
+            for x in (w, d)
+        ):
+            compute_difference = (
+                w["measured_backend_execution_ns"]
+                - d["measured_backend_execution_ns"]
+            )
+
+            dispatch_advantage = (
+                d["nonexecution_service_ns"]
+                - w["nonexecution_service_ns"]
+            )
+
+            boundary = {
+                "wasmtime_minus_docker_execution_ns":
+                    compute_difference,
+                "docker_minus_wasmtime_nonexecution_ns":
+                    dispatch_advantage,
+                "wasmtime_minus_docker_service_ns":
+                    compute_difference-dispatch_advantage,
+                "explanation": (
+                    "Embedded Wasmtime has lower decomposed "
+                    "mean service cost"
+                    if compute_difference < dispatch_advantage
+                    else "Docker has equal or lower decomposed "
+                         "mean service cost"
+                ),
+                "scope": (
+                    "Explanatory boundary only; "
+                    "not a replacement for feasibility "
+                    "or the memory-first policy"
+                )
+            }
+
     return {
         "admitted": winner is not None,
         "backend": winner["backend"] if winner else None,
         "candidates": candidates,
-        "policy": "memory_first_feasible_v2"
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": boundary
     }

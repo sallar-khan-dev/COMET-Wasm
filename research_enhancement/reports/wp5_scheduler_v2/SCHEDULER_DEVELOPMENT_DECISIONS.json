@@ -1,0 +1,692 @@
+[
+  {
+    "tenants": 1,
+    "offered_rps": 100,
+    "memory_budget_mib": 1024,
+    "sla_p95_ms": 5,
+    "max_error_rate": 0,
+    "scope": "offline_development_test",
+    "decision": {
+      "admitted": true,
+      "backend": "docker",
+      "candidates": [
+        {
+          "backend": "wasmtime",
+          "estimate": {
+            "memory_mib": 13.266080729166669,
+            "p95_ms": 1.9230973,
+            "capacity_rps": 2400.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 14862.9725
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 14256.43011111111,
+            "nonexecution_service_ns": 14862.9725,
+            "decomposed_backend_service_ns": 29119.40261111111,
+            "measured_backend_service_ns": 29119.402611111112,
+            "compute_precision_ok": false,
+            "execution_precision_ok": true,
+            "dispatch_precision_ok": true,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 1.9230973,
+            "p95_correction_factor": 1.0,
+            "interpolated": false,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": false,
+              "p95_precision_ok": false
+            }
+          }
+        },
+        {
+          "backend": "docker",
+          "estimate": {
+            "memory_mib": 5.813704427083333,
+            "p95_ms": 2.2329379333333335,
+            "capacity_rps": 600.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 309288.52595555555
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 9386.085855555555,
+            "nonexecution_service_ns": 309288.52595555555,
+            "decomposed_backend_service_ns": 318674.6118111111,
+            "measured_backend_service_ns": 318674.6118111111,
+            "compute_precision_ok": false,
+            "execution_precision_ok": false,
+            "dispatch_precision_ok": false,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 2.2329379333333335,
+            "p95_correction_factor": 1.0,
+            "interpolated": false,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": false,
+              "p95_precision_ok": true
+            }
+          }
+        }
+      ],
+      "policy": "memory_first_feasible_v2",
+      "compute_boundary": {
+        "wasmtime_minus_docker_execution_ns": 4870.344255555556,
+        "docker_minus_wasmtime_nonexecution_ns": 294425.5534555556,
+        "wasmtime_minus_docker_service_ns": -289555.20920000004,
+        "explanation": "Embedded Wasmtime has lower decomposed mean service cost",
+        "scope": "Explanatory boundary only; not a replacement for feasibility or the memory-first policy"
+      }
+    }
+  },
+  {
+    "tenants": 20,
+    "offered_rps": 600,
+    "memory_budget_mib": 1024,
+    "sla_p95_ms": 5,
+    "max_error_rate": 0,
+    "scope": "offline_development_test",
+    "decision": {
+      "admitted": true,
+      "backend": "docker",
+      "candidates": [
+        {
+          "backend": "wasmtime",
+          "estimate": {
+            "memory_mib": 13.349837239583332,
+            "p95_ms": 1.8611103023255815,
+            "capacity_rps": 2400.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 12378.54392764858
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 13613.651359173127,
+            "nonexecution_service_ns": 12378.54392764858,
+            "decomposed_backend_service_ns": 25992.195286821705,
+            "measured_backend_service_ns": 25992.195286821705,
+            "compute_precision_ok": false,
+            "execution_precision_ok": true,
+            "dispatch_precision_ok": true,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 1.8611103023255815,
+            "p95_correction_factor": 1.0,
+            "interpolated": false,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": true,
+              "p95_precision_ok": true
+            }
+          }
+        },
+        {
+          "backend": "docker",
+          "estimate": {
+            "memory_mib": 12.561800130208333,
+            "p95_ms": 2.251115695652174,
+            "capacity_rps": 2400.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 295014.40409178747
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 13464.822425120774,
+            "nonexecution_service_ns": 295014.40409178747,
+            "decomposed_backend_service_ns": 308479.22651690827,
+            "measured_backend_service_ns": 308479.2265169082,
+            "compute_precision_ok": false,
+            "execution_precision_ok": false,
+            "dispatch_precision_ok": true,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 2.251115695652174,
+            "p95_correction_factor": 1.0,
+            "interpolated": false,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": true,
+              "p95_precision_ok": true
+            }
+          }
+        }
+      ],
+      "policy": "memory_first_feasible_v2",
+      "compute_boundary": {
+        "wasmtime_minus_docker_execution_ns": 148.82893405235336,
+        "docker_minus_wasmtime_nonexecution_ns": 282635.8601641389,
+        "wasmtime_minus_docker_service_ns": -282487.0312300865,
+        "explanation": "Embedded Wasmtime has lower decomposed mean service cost",
+        "scope": "Explanatory boundary only; not a replacement for feasibility or the memory-first policy"
+      }
+    }
+  },
+  {
+    "tenants": 200,
+    "offered_rps": 2400,
+    "memory_budget_mib": 1024,
+    "sla_p95_ms": 5,
+    "max_error_rate": 0,
+    "scope": "offline_development_test",
+    "decision": {
+      "admitted": true,
+      "backend": "wasmtime",
+      "candidates": [
+        {
+          "backend": "wasmtime",
+          "estimate": {
+            "memory_mib": 15.323681640625,
+            "p95_ms": 1.95303915,
+            "capacity_rps": 2400.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 12674.59567962963
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 13144.552462037038,
+            "nonexecution_service_ns": 12674.59567962963,
+            "decomposed_backend_service_ns": 25819.14814166667,
+            "measured_backend_service_ns": 25819.14814166667,
+            "compute_precision_ok": false,
+            "execution_precision_ok": true,
+            "dispatch_precision_ok": true,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 1.95303915,
+            "p95_correction_factor": 1.0,
+            "interpolated": false,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": false,
+              "p95_precision_ok": true
+            }
+          }
+        },
+        {
+          "backend": "docker",
+          "estimate": {
+            "memory_mib": 64.09186197916667,
+            "p95_ms": 2.43429255,
+            "capacity_rps": 2400.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 374859.20485277777
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 4617.991680092592,
+            "nonexecution_service_ns": 374859.20485277777,
+            "decomposed_backend_service_ns": 379477.19653287035,
+            "measured_backend_service_ns": 379477.19653287035,
+            "compute_precision_ok": false,
+            "execution_precision_ok": true,
+            "dispatch_precision_ok": true,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 2.43429255,
+            "p95_correction_factor": 1.0,
+            "interpolated": false,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": false,
+              "p95_precision_ok": true
+            }
+          }
+        }
+      ],
+      "policy": "memory_first_feasible_v2",
+      "compute_boundary": {
+        "wasmtime_minus_docker_execution_ns": 8526.560781944445,
+        "docker_minus_wasmtime_nonexecution_ns": 362184.6091731481,
+        "wasmtime_minus_docker_service_ns": -353658.0483912037,
+        "explanation": "Embedded Wasmtime has lower decomposed mean service cost",
+        "scope": "Explanatory boundary only; not a replacement for feasibility or the memory-first policy"
+      }
+    }
+  },
+  {
+    "tenants": 5,
+    "offered_rps": 300,
+    "memory_budget_mib": 1024,
+    "sla_p95_ms": 5,
+    "max_error_rate": 0,
+    "scope": "offline_development_test",
+    "decision": {
+      "admitted": true,
+      "backend": "docker",
+      "candidates": [
+        {
+          "backend": "wasmtime",
+          "estimate": {
+            "memory_mib": 13.277376302083331,
+            "p95_ms": 1.9962769207937991,
+            "capacity_rps": 2400.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 14386.93168932017
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 13963.850279300501,
+            "nonexecution_service_ns": 14386.93168932017,
+            "decomposed_backend_service_ns": 28350.78196862067,
+            "measured_backend_service_ns": 28350.78196862067,
+            "compute_precision_ok": false,
+            "execution_precision_ok": true,
+            "dispatch_precision_ok": false,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 1.8968943631996895,
+            "p95_correction_factor": 1.0523922467809281,
+            "interpolated": true,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": false,
+              "p95_precision_ok": false
+            }
+          }
+        },
+        {
+          "backend": "docker",
+          "estimate": {
+            "memory_mib": 7.940771484374999,
+            "p95_ms": 2.3265143132888015,
+            "capacity_rps": 600.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 276866.1356099487
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 9922.728506005073,
+            "nonexecution_service_ns": 276866.1356099487,
+            "decomposed_backend_service_ns": 286788.8641159538,
+            "measured_backend_service_ns": 286788.86411595374,
+            "compute_precision_ok": false,
+            "execution_precision_ok": false,
+            "dispatch_precision_ok": false,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 2.2106912326703045,
+            "p95_correction_factor": 1.0523922467809281,
+            "interpolated": true,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": false,
+              "p95_precision_ok": true
+            }
+          }
+        }
+      ],
+      "policy": "memory_first_feasible_v2",
+      "compute_boundary": {
+        "wasmtime_minus_docker_execution_ns": 4041.1217732954283,
+        "docker_minus_wasmtime_nonexecution_ns": 262479.2039206285,
+        "wasmtime_minus_docker_service_ns": -258438.0821473331,
+        "explanation": "Embedded Wasmtime has lower decomposed mean service cost",
+        "scope": "Explanatory boundary only; not a replacement for feasibility or the memory-first policy"
+      }
+    }
+  },
+  {
+    "tenants": 10,
+    "offered_rps": 1200,
+    "memory_budget_mib": 1024,
+    "sla_p95_ms": 5,
+    "max_error_rate": 0,
+    "scope": "offline_development_test",
+    "decision": {
+      "admitted": true,
+      "backend": "wasmtime",
+      "candidates": [
+        {
+          "backend": "wasmtime",
+          "estimate": {
+            "memory_mib": 13.282568359375,
+            "p95_ms": 1.98341145,
+            "capacity_rps": 2400.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 12572.84611497707
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 13268.709629521209,
+            "nonexecution_service_ns": 12572.84611497707,
+            "decomposed_backend_service_ns": 25841.555744498277,
+            "measured_backend_service_ns": 25841.555744498277,
+            "compute_precision_ok": false,
+            "execution_precision_ok": false,
+            "dispatch_precision_ok": false,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 1.8846693864069088,
+            "p95_correction_factor": 1.0523922467809281,
+            "interpolated": true,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": false,
+              "p95_precision_ok": true
+            }
+          }
+        },
+        {
+          "backend": "docker",
+          "estimate": {
+            "memory_mib": 9.5775390625,
+            "p95_ms": 2.344847864178377,
+            "capacity_rps": 600.0,
+            "error_rate": 2.7615334632877618e-06,
+            "completion_rate": 0.9999972384665367,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 234298.03826979973
+          },
+          "feasible": false,
+          "reasons": [
+            "insufficient_capacity",
+            "error_rate",
+            "completion_rate"
+          ],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 9514.58985356536,
+            "nonexecution_service_ns": 234298.03826979973,
+            "decomposed_backend_service_ns": 243812.62812336508,
+            "measured_backend_service_ns": 243812.62812336508,
+            "compute_precision_ok": false,
+            "execution_precision_ok": false,
+            "dispatch_precision_ok": true,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 2.228112066913102,
+            "p95_correction_factor": 1.0523922467809281,
+            "interpolated": true,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": false,
+              "p95_precision_ok": true
+            }
+          }
+        }
+      ],
+      "policy": "memory_first_feasible_v2",
+      "compute_boundary": {
+        "wasmtime_minus_docker_execution_ns": 3754.119775955849,
+        "docker_minus_wasmtime_nonexecution_ns": 221725.19215482267,
+        "wasmtime_minus_docker_service_ns": -217971.0723788668,
+        "explanation": "Embedded Wasmtime has lower decomposed mean service cost",
+        "scope": "Explanatory boundary only; not a replacement for feasibility or the memory-first policy"
+      }
+    }
+  },
+  {
+    "tenants": 50,
+    "offered_rps": 300,
+    "memory_budget_mib": 1024,
+    "sla_p95_ms": 5,
+    "max_error_rate": 0,
+    "scope": "offline_development_test",
+    "decision": {
+      "admitted": true,
+      "backend": "wasmtime",
+      "candidates": [
+        {
+          "backend": "wasmtime",
+          "estimate": {
+            "memory_mib": 13.528336588541668,
+            "p95_ms": 2.0284840528629022,
+            "capacity_rps": 2400.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 15208.16846669254
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 14175.919280289414,
+            "nonexecution_service_ns": 15208.16846669254,
+            "decomposed_backend_service_ns": 29384.087746981953,
+            "measured_backend_service_ns": 29384.087746981953,
+            "compute_precision_ok": false,
+            "execution_precision_ok": false,
+            "dispatch_precision_ok": false,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 1.9274980969003306,
+            "p95_correction_factor": 1.0523922467809281,
+            "interpolated": true,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": true,
+              "p95_precision_ok": true
+            }
+          }
+        },
+        {
+          "backend": "docker",
+          "estimate": {
+            "memory_mib": 21.205729166666664,
+            "p95_ms": 2.402277004777558,
+            "capacity_rps": 2400.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 395629.87013361923
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 13044.920015570859,
+            "nonexecution_service_ns": 395629.87013361923,
+            "decomposed_backend_service_ns": 408674.7901491901,
+            "measured_backend_service_ns": 408674.79014919,
+            "compute_precision_ok": false,
+            "execution_precision_ok": false,
+            "dispatch_precision_ok": true,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 2.2826821578415046,
+            "p95_correction_factor": 1.0523922467809281,
+            "interpolated": true,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": false,
+              "p95_precision_ok": false
+            }
+          }
+        }
+      ],
+      "policy": "memory_first_feasible_v2",
+      "compute_boundary": {
+        "wasmtime_minus_docker_execution_ns": 1130.9992647185554,
+        "docker_minus_wasmtime_nonexecution_ns": 380421.7016669267,
+        "wasmtime_minus_docker_service_ns": -379290.7024022081,
+        "explanation": "Embedded Wasmtime has lower decomposed mean service cost",
+        "scope": "Explanatory boundary only; not a replacement for feasibility or the memory-first policy"
+      }
+    }
+  },
+  {
+    "tenants": 100,
+    "offered_rps": 1200,
+    "memory_budget_mib": 1024,
+    "sla_p95_ms": 5,
+    "max_error_rate": 0,
+    "scope": "offline_development_test",
+    "decision": {
+      "admitted": true,
+      "backend": "wasmtime",
+      "candidates": [
+        {
+          "backend": "wasmtime",
+          "estimate": {
+            "memory_mib": 14.110677083333334,
+            "p95_ms": 1.9889525678589983,
+            "capacity_rps": 2400.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 12458.20120377588
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 13445.014488536915,
+            "nonexecution_service_ns": 12458.20120377588,
+            "decomposed_backend_service_ns": 25903.215692312795,
+            "measured_backend_service_ns": 25903.215692312795,
+            "compute_precision_ok": false,
+            "execution_precision_ok": false,
+            "dispatch_precision_ok": true,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 1.8899346455115322,
+            "p95_correction_factor": 1.0523922467809281,
+            "interpolated": true,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": false,
+              "p95_precision_ok": true
+            }
+          }
+        },
+        {
+          "backend": "docker",
+          "estimate": {
+            "memory_mib": 35.528385416666666,
+            "p95_ms": 2.4286878591701444,
+            "capacity_rps": 2400.0,
+            "error_rate": 0.0,
+            "completion_rate": 1.0,
+            "compute_ratio": 2.2402170038347027,
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_kernel_ns": 1550.5379455500001,
+            "request_path_ns": 333783.22959744977
+          },
+          "feasible": true,
+          "reasons": [],
+          "compute_explanation": {
+            "native_kernel_ns": 692.1373879833333,
+            "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+            "wasmtime_to_native_ratio": 2.2402170038347027,
+            "measured_backend_execution_ns": 10570.517713977033,
+            "nonexecution_service_ns": 333783.22959744977,
+            "decomposed_backend_service_ns": 344353.7473114268,
+            "measured_backend_service_ns": 344353.7473114268,
+            "compute_precision_ok": false,
+            "execution_precision_ok": false,
+            "dispatch_precision_ok": true,
+            "timing_coverage_ok": true,
+            "uncorrected_p95_ms": 2.3077781754845192,
+            "p95_correction_factor": 1.0523922467809281,
+            "interpolated": true,
+            "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+            "statistical_precision": {
+              "memory_precision_ok": true,
+              "serving_precision_ok": false,
+              "p95_precision_ok": true
+            }
+          }
+        }
+      ],
+      "policy": "memory_first_feasible_v2",
+      "compute_boundary": {
+        "wasmtime_minus_docker_execution_ns": 2874.4967745598824,
+        "docker_minus_wasmtime_nonexecution_ns": 321325.0283936739,
+        "wasmtime_minus_docker_service_ns": -318450.531619114,
+        "explanation": "Embedded Wasmtime has lower decomposed mean service cost",
+        "scope": "Explanatory boundary only; not a replacement for feasibility or the memory-first policy"
+      }
+    }
+  }
+]
