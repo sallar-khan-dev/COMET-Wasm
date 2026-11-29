@@ -118,6 +118,37 @@ def bracket(table, x):
 
 
 
+
+def estimate_memory(profile, tenants):
+    """Application PSS within characterised tenant range."""
+
+    table = profile["memory_by_tenant"]
+    levels = bracket(table, tenants)
+
+    if len(levels) == 1:
+        result = dict(exact_point(table, tenants))
+        result["interpolated"] = False
+        return result
+
+    points = [
+        exact_point(table, n)
+        for n in levels
+    ]
+
+    return {
+        "mean_mib": interpolate({
+            n: point["mean_mib"]
+            for n, point in zip(levels, points)
+        }, tenants),
+        "precision_ok": all(
+            point["precision_ok"]
+            for point in points
+        ),
+        "interpolated": True,
+        "source_tenant_counts": levels
+    }
+
+
 def interpolate_request_path(keys, points, x):
     """Interpolate measured timing components without extrapolation."""
     paths = [p["request_path"] for p in points]
@@ -314,9 +345,8 @@ def decide(
         try:
             profile = profiles[model][backend]
 
-            memory = exact_point(
-                profile["memory_by_tenant"],
-                tenants
+            memory = estimate_memory(
+                profile, tenants
             )
 
             curve = estimate_capacity_curve(
