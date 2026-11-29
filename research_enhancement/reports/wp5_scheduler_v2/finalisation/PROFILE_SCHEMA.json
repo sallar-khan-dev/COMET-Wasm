@@ -1,0 +1,163 @@
+{
+  "version": "COMET-Wasm-V2",
+  "root": "profiles[model][backend]",
+  "profile_fields": [
+    "compute",
+    "interpolation",
+    "memory_by_tenant",
+    "memory_scope",
+    "serving_observations",
+    "source",
+    "tenant_conditioned_serving"
+  ],
+  "memory_anchor_fields": {
+    "mean_mib": "float",
+    "ci95_relative_pct": "float",
+    "precision_ok": "bool"
+  },
+  "serving_anchor_fields": {
+    "p95_ms": "float",
+    "p95_precision_ok": "bool",
+    "p95_ci95_halfwidth_ms": "float",
+    "completion_rate": "float",
+    "error_rate": "float",
+    "correctness_pass": "bool",
+    "precision_ok": "bool",
+    "lost_requests": "int",
+    "repetitions": "int",
+    "request_path": {
+      "isolated_execution_ns": {
+        "n": "int",
+        "mean_ns": "float",
+        "ci95_halfwidth_ns": "float",
+        "ci95_relative_pct": "float",
+        "precision_ok": "bool",
+        "records": "int",
+        "coverage_ok": "bool",
+        "applicable": "bool"
+      },
+      "gateway_outside_inference_ns": {
+        "n": "int",
+        "mean_ns": "float",
+        "ci95_halfwidth_ns": "float",
+        "ci95_relative_pct": "float",
+        "precision_ok": "bool",
+        "records": "int",
+        "coverage_ok": "bool",
+        "applicable": "bool"
+      },
+      "inference_nonexecution_ns": {
+        "n": "int",
+        "mean_ns": "float",
+        "ci95_halfwidth_ns": "float",
+        "ci95_relative_pct": "float",
+        "precision_ok": "bool",
+        "records": "int",
+        "coverage_ok": "bool",
+        "applicable": "bool"
+      },
+      "nonexecution_total_ns": {
+        "n": "int",
+        "mean_ns": "float",
+        "ci95_halfwidth_ns": "float",
+        "ci95_relative_pct": "float",
+        "precision_ok": "bool",
+        "records": "int",
+        "coverage_ok": "bool",
+        "applicable": "bool"
+      },
+      "request_total_ns": {
+        "n": "int",
+        "mean_ns": "float",
+        "ci95_halfwidth_ns": "float",
+        "ci95_relative_pct": "float",
+        "precision_ok": "bool",
+        "records": "int",
+        "coverage_ok": "bool",
+        "applicable": "bool"
+      },
+      "adapter_roundtrip_ns": {
+        "n": "int",
+        "mean_ns": "NoneType",
+        "ci95_relative_pct": "NoneType",
+        "precision_ok": "bool",
+        "records": "int",
+        "coverage_ok": "bool",
+        "applicable": "bool"
+      },
+      "scheduling_delay_ns": {
+        "n": "int",
+        "mean_ns": "float",
+        "ci95_halfwidth_ns": "float",
+        "ci95_relative_pct": "float",
+        "precision_ok": "bool",
+        "records": "int",
+        "coverage_ok": "bool",
+        "applicable": "bool"
+      },
+      "latency_from_dispatch_ns": {
+        "n": "int",
+        "mean_ns": "float",
+        "ci95_halfwidth_ns": "float",
+        "ci95_relative_pct": "float",
+        "precision_ok": "bool",
+        "records": "int",
+        "coverage_ok": "bool",
+        "applicable": "bool"
+      },
+      "latency_from_schedule_ns": {
+        "n": "int",
+        "mean_ns": "float",
+        "ci95_halfwidth_ns": "float",
+        "ci95_relative_pct": "float",
+        "precision_ok": "bool",
+        "records": "int",
+        "coverage_ok": "bool",
+        "applicable": "bool"
+      }
+    },
+    "request_path_status": "str",
+    "source": "str",
+    "request_path_scope": "str"
+  },
+  "compute_fields": {
+    "native_kernel": {
+      "n": "int",
+      "mean_ns": "float",
+      "student_t_pct": "float",
+      "bootstrap_pct": "float",
+      "accepted": "bool"
+    },
+    "wasmtime_typed_guest_call": {
+      "n": "int",
+      "mean_ns": "float",
+      "student_t_pct": "float",
+      "bootstrap_pct": "float",
+      "accepted": "bool"
+    },
+    "wasmtime_to_native_ratio": "float",
+    "scope": "str"
+  },
+  "interpolation_fields": {
+    "method": "str",
+    "extrapolation": "bool",
+    "p95_correction_factor": "float",
+    "scope": "str",
+    "validation_conditions": "int",
+    "independent_corrected_validation": "bool",
+    "source": "str"
+  },
+  "backend_scope": [
+    "wasmtime",
+    "docker"
+  ],
+  "native_scope": "attribution_only",
+  "memory_scope": "application_PSS",
+  "extrapolation": false,
+  "policy": "memory_first_feasible_v2",
+  "statistical_precision": {
+    "confidence_level": 0.95,
+    "relative_target_pct": 2.5,
+    "retain_precision_failures": true
+  }
+}

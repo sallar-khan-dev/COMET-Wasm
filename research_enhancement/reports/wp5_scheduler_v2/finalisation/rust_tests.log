@@ -1,0 +1,31 @@
+    Finished `release` profile [optimized] target(s) in 0.16s
+     Running unittests src/main.rs (target/release/deps/comet_common_ingress-26a247c5df1bb388)
+
+running 24 tests
+test docker_adapter::tests::rejects_empty_features ... ok
+test docker_adapter::tests::rejects_nonfinite_features ... ok
+test routes::tests::accepts_valid_routes ... ok
+test docker_adapter::tests::rejects_unavailable_backend ... ok
+test routes::tests::rejects_empty_route_table ... ok
+test tests::admission_prevents_existing_route_migration ... ok
+test tests::admission_caches_selected_route ... ok
+test routes::tests::rejects_invalid_url ... ok
+test tests::admission_rejects_native_backend ... ok
+test routes::tests::rejects_missing_external_url ... ok
+test routes::tests::rejects_unknown_model ... ok
+test routes::tests::rejects_wasmtime_http_url ... ok
+test tests::admitted_tenant_reaches_adapter_boundary ... ok
+test docker_adapter::tests::parses_successful_docker_prediction ... ok
+test routes::tests::rejects_unknown_backend ... ok
+test tests::health_returns_ok ... ok
+test tests::noop_returns_204 ... ok
+test tests::empty_features_are_rejected ... ok
+test tests::unknown_tenant_is_rejected ... ok
+test wasm_adapter::tests::rejects_missing_module ... ok
+test wasm_adapter::tests::rejects_zero_workers ... ok
+test wasm_adapter::tests::stable_worker_binding_after_admission ... ok
+test tests::dynamic_admission_preserves_existing_workers ... ok
+test wasm_adapter::tests::executes_real_lr_prediction ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+

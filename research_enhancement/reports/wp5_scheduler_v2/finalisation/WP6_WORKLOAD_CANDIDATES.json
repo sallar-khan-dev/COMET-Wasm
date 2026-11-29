@@ -1,0 +1,19 @@
+{
+  "development_model": "rf_trees_100",
+  "proposed_wp6_models": {
+    "light": "lr",
+    "boundary_region_candidate": "rf_trees_400",
+    "heavy": "svm_c_0p03"
+  },
+  "validated_compute_crossover": false,
+  "selection_status": "candidate",
+  "supervisor_approval_verified": false,
+  "heldout_campaign_started": false,
+  "limitations": [
+    "Prior WP1-WP4 characterisation already exists.",
+    "RF400 is near an illustrative boundary only.",
+    "No validated Docker compute advantage.",
+    "RF100 correction factor is model-specific.",
+    "WP6 sparse onboarding must precede heldout evaluation."
+  ]
+}

@@ -1,38 +1,14 @@
-"""COMET-Wasm V2: constraint-first admission-time backend selection.
+"""COMET-Wasm V2 admission-time backend selection.
 
-Profile schema:
-    profiles[model][backend] = {
-        "memory_by_tenant": {
-            physical_tenant_count: {
-                "mean_mib": float,
-                "precision_ok": bool
-            }
-        },
-        "tenant_conditioned_serving": {
-            physical_tenant_count: {
-                offered_rps: {
-                    "p95_ms": float,
-                    "completion_rate": float,
-                    "error_rate": float,
-                    "correctness_pass": bool,
-                    "precision_ok": bool,
-                    "request_path": dict
-                }
-            }
-        },
-        "compute": {
-            "native_kernel": dict,
-            "wasmtime_typed_guest_call": dict,
-            "wasmtime_to_native_ratio": float
-        }
-    }
-
-RF100 serving interpolation uses an empirical P95 correction.
-Precision limitations propagate from contributing anchors.
-No correction is assumed for other models.
-
-Native execution is attribution only.
-No extrapolation, weighted scores or migration.
+Profile schema: profiles[model][backend].
+Profile fields: compute, interpolation, memory_by_tenant, memory_scope, serving_observations, source, tenant_conditioned_serving.
+Memory anchors: memory_by_tenant.
+Serving anchors: tenant_conditioned_serving.
+Compute attribution: compute.
+Interpolation configuration: interpolation.
+Canonical schema: reports/wp5_scheduler_v2/finalisation/PROFILE_SCHEMA.json.
+Feasibility first, followed by minimum application PSS.
+No extrapolation or live migration.
 """
 
 from dataclasses import dataclass

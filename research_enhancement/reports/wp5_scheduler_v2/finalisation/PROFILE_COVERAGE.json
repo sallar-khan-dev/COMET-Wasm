@@ -1,0 +1,110 @@
+{
+  "mlp_width_128": {
+    "wasmtime": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    },
+    "docker": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    }
+  },
+  "mlp_width_256": {
+    "wasmtime": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    },
+    "docker": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    }
+  },
+  "mlp_width_64": {
+    "wasmtime": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    },
+    "docker": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    }
+  },
+  "rf_trees_100": {
+    "wasmtime": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 9,
+      "compute_available": true
+    },
+    "docker": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 9,
+      "compute_available": true
+    }
+  },
+  "rf_trees_200": {
+    "wasmtime": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    },
+    "docker": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    }
+  },
+  "rf_trees_400": {
+    "wasmtime": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    },
+    "docker": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    }
+  },
+  "svm_c_0p03": {
+    "wasmtime": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    },
+    "docker": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    }
+  },
+  "svm_c_0p1": {
+    "wasmtime": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    },
+    "docker": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    }
+  },
+  "svm_c_0p3": {
+    "wasmtime": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    },
+    "docker": {
+      "memory_anchors": 7,
+      "tenant_conditioned_anchors": 0,
+      "compute_available": true
+    }
+  }
+}

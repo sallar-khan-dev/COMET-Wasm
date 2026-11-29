@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-11-29T21:31:55.722172+00:00",
+  "status": "WP5_DEVELOPMENT_CHECKPOINT",
+  "scheduler_logic_checkpointed": true,
+  "formal_supervisor_acceptance": false,
+  "development_model": "rf_trees_100",
+  "policy": "memory_first_feasible_v2",
+  "production_backends": [
+    "wasmtime",
+    "docker"
+  ],
+  "native_attribution_only": true,
+  "new_performance_experiments": false,
+  "extrapolation": false,
+  "migration": false,
+  "statistical_precision_target_pct": 2.5,
+  "mixed_tenant_evaluation": "WP6_after_homogeneous",
+  "remaining_limitations": [
+    "RF100 only has integrated tenant-conditioned profiles.",
+    "Heldout onboarding and evaluation remain WP6 tasks.",
+    "RF100 correction lacks independent corrected validation.",
+    "Precision failures are retained.",
+    "Updated ingress differs from earlier benchmark binary.",
+    "Live functional integration of latest binary remains unverified.",
+    "Trusted admission access remains incomplete.",
+    "Mixed resource accounting remains WP6 work.",
+    "Compute explanation is not an independent selection weight."
+  ],
+  "source_commit": "134188ecd0ab977f7c6a23ad4cb5630c1660afee",
+  "sha256": {
+    "research_enhancement/scheduler_v2.py": "c133cf3d28132fe4bf7e2c1e5bd2d8a187ce04744a0f321800dbf0bc309bfbde",
+    "research_enhancement/admission_v2.py": "9ffaa0ac423c909c26899cf01ae9116feee21853eea28d58deebb3b506687a2c",
+    "research_enhancement/build_profiles_v2.py": "4932013cceff8af28694f7cbeb0790fbdf455984450087e6943cc839f9df12d4",
+    "research_enhancement/PROFILE_SCHEMA_V2.md": "888331f4e42f9ef834075067afd459c06637023fe3ca7dfc9cdab3036cb33b73",
+    "serving/common_ingress/src/main.rs": "6d94b5a10b73eb9d7bd11903a450137cbd7f9fe8c42a96d2f884dd5e5465e2e1",
+    "serving/common_ingress/src/routes.rs": "a2ad60124f97c431e70d8358aee689e280121fab8ff74e09cab925bdd90d7428",
+    "serving/common_ingress/src/wasm_adapter.rs": "b9ff6906059cb8ebb963005d98cc99ddd3564c8f0aeeec258e44c9134f2358c5",
+    "serving/worker_pool/src/lib.rs": "7dca29bc91d8471e880d404fcc5b7cc933909106b319020b50001c9f04c7cc2d",
+    "serving/common_ingress/Cargo.lock": "30a603b537c08e2eeda1d1c865716e3294bcd5fbc25203034c4e2ecfcfaa6ad2",
+    "serving/common_ingress/target/release/comet_common_ingress": "6e531b41b1f42c29410c964c7e786265fc9aca054f4e2b9cd0782ea4141c5bd1",
+    "research_enhancement/reports/wp5_scheduler_v2/profiles_v2_partial.json": "ed1b38904489fc85494f05ade8769927fed415be3d0d5e692993c547fcb64c30",
+    "research_enhancement/reports/wp5_scheduler_v2/finalisation/PROFILE_SCHEMA.json": "6a41bebe413e75f64be3b56c4d9e329fc1ce02f657692adeead44a350e358c9e"
+  }
+}
