@@ -115,10 +115,12 @@ impl WasmWorker {
     }
 }
 
-use std::sync::{Arc, Mutex};
+use std::sync::{Arc, Mutex, RwLock};
 
 pub struct WasmWorkerPool {
-    workers: Vec<Arc<Mutex<WasmWorker>>>,
+    workers: RwLock<Vec<Arc<Mutex<WasmWorker>>>>,
+    engine: Engine,
+    module: Module,
 }
 
 impl WasmWorkerPool {
@@ -141,19 +143,46 @@ impl WasmWorkerPool {
             );
         }
 
-        Ok(Self { workers })
+        Ok(Self {
+            workers: RwLock::new(workers),
+            engine: engine.clone(),
+            module: module.clone(),
+        })
     }
 
     pub fn len(&self) -> usize {
-        self.workers.len()
+        self.workers.read()
+            .expect("worker pool lock poisoned")
+            .len()
     }
 
     pub fn is_empty(&self) -> bool {
-        self.workers.is_empty()
+        self.len() == 0
+    }
+
+
+    pub fn append_worker(&self) -> Result<usize> {
+        let worker = WasmWorker::new(
+            &self.engine,
+            &self.module
+        )?;
+
+        let mut workers = self.workers.write()
+            .map_err(|_| anyhow!("worker pool lock poisoned"))?;
+
+        let index = workers.len();
+
+        workers.push(
+            Arc::new(Mutex::new(worker))
+        );
+
+        Ok(index)
     }
 
     pub fn worker(&self, index: usize) -> Option<Arc<Mutex<WasmWorker>>> {
-        self.workers.get(index).cloned()
+        self.workers.read()
+            .expect("worker pool lock poisoned")
+            .get(index).cloned()
     }
 }
 
@@ -162,12 +191,14 @@ impl WasmWorkerPool {
         &self,
         tenant_id: u64,
     ) -> Option<Arc<Mutex<WasmWorker>>> {
-        if self.workers.is_empty() {
+        let count = self.len();
+
+        if count == 0 {
             return None;
         }
 
         let index =
-            (tenant_id as usize) % self.workers.len();
+            (tenant_id as usize) % count;
 
         self.worker(index)
     }

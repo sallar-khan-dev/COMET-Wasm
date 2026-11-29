@@ -1,0 +1,420 @@
+{
+  "model": "rf_trees_100",
+  "source": "research_enhancement/reports/wp4_scaled_controlled_density/rf_trees_100/trials.csv",
+  "scope": "Measured homogeneous fleet memory components",
+  "mixed_tenant_memory_validated": false,
+  "confidence_level": 0.95,
+  "relative_precision_threshold_pct": 2.5,
+  "profiles": {
+    "wasmtime": {
+      "1": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 13.266080729166667,
+          "ci95_relative_pct": 0.3066451499698602,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 13.266080729166667,
+          "ci95_relative_pct": 0.3066451499698602,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 0.0,
+          "ci95_relative_pct": null,
+          "precision_ok": false
+        },
+        "docker_helper_pss_mib": {
+          "available": false,
+          "mean_mib": null,
+          "precision_ok": false
+        }
+      },
+      "5": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 13.277376302083333,
+          "ci95_relative_pct": 0.3303147550210214,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 13.277376302083333,
+          "ci95_relative_pct": 0.3303147550210214,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 0.0,
+          "ci95_relative_pct": null,
+          "precision_ok": false
+        },
+        "docker_helper_pss_mib": {
+          "available": false,
+          "mean_mib": null,
+          "precision_ok": false
+        }
+      },
+      "10": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 13.282568359375,
+          "ci95_relative_pct": 0.32955983714026904,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 13.282568359375,
+          "ci95_relative_pct": 0.32955983714026904,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 0.0,
+          "ci95_relative_pct": null,
+          "precision_ok": false
+        },
+        "docker_helper_pss_mib": {
+          "available": false,
+          "mean_mib": null,
+          "precision_ok": false
+        }
+      },
+      "20": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 13.349837239583334,
+          "ci95_relative_pct": 0.4102748139546226,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 13.349837239583334,
+          "ci95_relative_pct": 0.4102748139546226,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 0.0,
+          "ci95_relative_pct": null,
+          "precision_ok": false
+        },
+        "docker_helper_pss_mib": {
+          "available": false,
+          "mean_mib": null,
+          "precision_ok": false
+        }
+      },
+      "50": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 13.528336588541666,
+          "ci95_relative_pct": 0.3152985981913653,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 13.528336588541666,
+          "ci95_relative_pct": 0.3152985981913653,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 0.0,
+          "ci95_relative_pct": null,
+          "precision_ok": false
+        },
+        "docker_helper_pss_mib": {
+          "available": false,
+          "mean_mib": null,
+          "precision_ok": false
+        }
+      },
+      "100": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 14.110677083333334,
+          "ci95_relative_pct": 0.35613089142242027,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 14.110677083333334,
+          "ci95_relative_pct": 0.35613089142242027,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 0.0,
+          "ci95_relative_pct": null,
+          "precision_ok": false
+        },
+        "docker_helper_pss_mib": {
+          "available": false,
+          "mean_mib": null,
+          "precision_ok": false
+        }
+      },
+      "200": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 15.323681640625,
+          "ci95_relative_pct": 0.30439647993898916,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 15.323681640625,
+          "ci95_relative_pct": 0.30439647993898916,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 0.0,
+          "ci95_relative_pct": null,
+          "precision_ok": false
+        },
+        "docker_helper_pss_mib": {
+          "available": false,
+          "mean_mib": null,
+          "precision_ok": false
+        }
+      }
+    },
+    "docker": {
+      "1": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 5.813704427083334,
+          "ci95_relative_pct": 0.7240601457462966,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 3.1888997395833334,
+          "ci95_relative_pct": 1.1072834463463133,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 2.6248046875,
+          "ci95_relative_pct": 0.6717675656338868,
+          "precision_ok": true
+        },
+        "docker_helper_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 7.894140625,
+          "ci95_relative_pct": 4.586749196021942,
+          "precision_ok": false
+        }
+      },
+      "5": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 7.940771484375,
+          "ci95_relative_pct": 0.5283825008824717,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 3.309814453125,
+          "ci95_relative_pct": 0.9499082834883025,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 4.63095703125,
+          "ci95_relative_pct": 0.4157710136264799,
+          "precision_ok": true
+        },
+        "docker_helper_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 28.043359375,
+          "ci95_relative_pct": 3.3779515965099285,
+          "precision_ok": false
+        }
+      },
+      "10": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 9.5775390625,
+          "ci95_relative_pct": 0.3631100744024424,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 3.377001953125,
+          "ci95_relative_pct": 1.0089571614437962,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 6.200537109375,
+          "ci95_relative_pct": 0.20771932696503226,
+          "precision_ok": true
+        },
+        "docker_helper_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 50.044775390625,
+          "ci95_relative_pct": 2.2560703819756798,
+          "precision_ok": true
+        }
+      },
+      "20": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 12.561800130208333,
+          "ci95_relative_pct": 0.30620529690150405,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 3.56904296875,
+          "ci95_relative_pct": 0.9729112958976788,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 8.992757161458334,
+          "ci95_relative_pct": 0.09894989088473467,
+          "precision_ok": true
+        },
+        "docker_helper_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 92.031787109375,
+          "ci95_relative_pct": 1.9378885264295789,
+          "precision_ok": true
+        }
+      },
+      "50": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 21.205729166666668,
+          "ci95_relative_pct": 0.1554363736584394,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 4.1412109375,
+          "ci95_relative_pct": 0.7689995028557677,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 17.064518229166666,
+          "ci95_relative_pct": 0.05253208957480074,
+          "precision_ok": true
+        },
+        "docker_helper_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 230.51443684895833,
+          "ci95_relative_pct": 1.5796234400930163,
+          "precision_ok": true
+        }
+      },
+      "100": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 35.528385416666666,
+          "ci95_relative_pct": 0.0967798843660724,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 5.106770833333333,
+          "ci95_relative_pct": 0.6086927666564305,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 30.421614583333334,
+          "ci95_relative_pct": 0.039216290869732,
+          "precision_ok": true
+        },
+        "docker_helper_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 463.0254720052083,
+          "ci95_relative_pct": 0.9540229300958596,
+          "precision_ok": true
+        }
+      },
+      "200": {
+        "pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 64.09186197916667,
+          "ci95_relative_pct": 0.056279957151957494,
+          "precision_ok": true
+        },
+        "gateway_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 7.018994140625,
+          "ci95_relative_pct": 0.43662255329081956,
+          "precision_ok": true
+        },
+        "backend_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 57.07286783854167,
+          "ci95_relative_pct": 0.02320310181019883,
+          "precision_ok": true
+        },
+        "docker_helper_pss_mib": {
+          "available": true,
+          "repetitions": 20,
+          "mean_mib": 929.168115234375,
+          "ci95_relative_pct": 0.45942951522049985,
+          "precision_ok": true
+        }
+      }
+    }
+  }
+}

@@ -17,6 +17,10 @@ use wasm_adapter::WasmAdapter;
 #[derive(Clone)]
 struct AppState {
     routes: Arc<RwLock<RouteTable>>,
+    worker_bindings: Arc<RwLock<
+        std::collections::HashMap<String, usize>
+    >>,
+
     wasm_models: Arc<std::collections::HashMap<String, WasmAdapter>>,
     docker: DockerAdapter,
 }
@@ -129,6 +133,28 @@ async fn register_admitted_route(
     };
 
     let model = route.model.clone();
+
+    // Allocate an independent worker before publishing
+    // the admitted tenant route.
+    if route.backend == Backend::Wasmtime {
+
+        let adapter = state.wasm_models
+            .get(&model)
+            .ok_or(StatusCode::SERVICE_UNAVAILABLE)?;
+
+        let mut bindings = state.worker_bindings
+            .write()
+            .map_err(|_| StatusCode::INTERNAL_SERVER_ERROR)?;
+
+        let worker_index = adapter
+            .allocate_worker()
+            .map_err(|_| StatusCode::SERVICE_UNAVAILABLE)?;
+
+        bindings.insert(
+            key.clone(),
+            worker_index
+        );
+    }
 
     routes.insert(key, route);
 
@@ -258,9 +284,24 @@ async fn infer(
         )
     })?;
 
-    let result = adapter
-        .infer(request.tenant_id, request.features)
-        .await
+    let assigned_worker = state.worker_bindings
+        .read()
+        .expect("worker binding lock poisoned")
+        .get(&tenant_key)
+        .copied();
+
+    let result = match assigned_worker {
+        Some(index) => {
+            adapter.infer_on_worker(
+                index, request.features
+            ).await
+        }
+        None => {
+            adapter.infer(
+                request.tenant_id, request.features
+            ).await
+        }
+    }
         .map_err(|_| {
             (
                 StatusCode::UNPROCESSABLE_ENTITY,
@@ -332,6 +373,12 @@ async fn serve() -> anyhow::Result<()> {
     }
     let state = AppState {
         routes: Arc::new(RwLock::new(routes)),
+            worker_bindings: Arc::new(
+                RwLock::new(
+                    std::collections::HashMap::new()
+                )
+            ),
+
         wasm_models: Arc::new(wasm_models),
         docker: DockerAdapter::new(),
     };
@@ -373,6 +420,12 @@ mod tests {
 
         AppState {
             routes: Arc::new(RwLock::new(routes)),
+            worker_bindings: Arc::new(
+                RwLock::new(
+                    std::collections::HashMap::new()
+                )
+            ),
+
             wasm_models: Arc::new(std::collections::HashMap::new()),
             docker: DockerAdapter::new(),
         }
@@ -454,6 +507,104 @@ mod tests {
             model: "lr".to_string(),
             features: vec![1.0, 2.0, 3.0, 4.0],
         }
+    }
+
+
+    #[tokio::test]
+    async fn dynamic_admission_preserves_existing_workers() {
+
+        let path = concat!(
+            env!("CARGO_MANIFEST_DIR"),
+            "/../../wasm/tenant_lr_real/target/",
+            "wasm32-unknown-unknown/release/tenant_lr_real.wasm"
+        );
+
+        let mut state = test_state();
+
+        let mut models =
+            std::collections::HashMap::new();
+
+        models.insert(
+            "lr".to_string(),
+            WasmAdapter::new(path, 1).unwrap()
+        );
+
+        state.wasm_models = Arc::new(models);
+
+        let make_request = |tenant_id| InferenceRequest {
+            request_id: format!("admission-{tenant_id}"),
+            tenant_id,
+            model: "lr".to_string(),
+            features: vec![5.1, 3.5, 1.4, 0.2],
+        };
+
+        let before = infer(
+            State(state.clone()),
+            Json(make_request(0))
+        ).await.unwrap().0;
+
+        for tenant_id in [10_u64, 20_u64] {
+
+            let result = register_admitted_route(
+                State(state.clone()),
+                Json(AdmissionRoute {
+                    tenant_id,
+                    route: TenantRoute {
+                        backend: Backend::Wasmtime,
+                        model: "lr".to_string(),
+                        url: None,
+                    },
+                })
+            ).await.unwrap().0;
+
+            assert!(result.cached);
+        }
+
+        let original = infer(
+            State(state.clone()),
+            Json(make_request(0))
+        ).await.unwrap().0;
+
+        let first = infer(
+            State(state.clone()),
+            Json(make_request(10))
+        ).await.unwrap().0;
+
+        let second = infer(
+            State(state.clone()),
+            Json(make_request(20))
+        ).await.unwrap().0;
+
+        assert_eq!(before.worker_id, Some(0));
+        assert_eq!(original.worker_id, Some(0));
+        assert_eq!(first.worker_id, Some(1));
+        assert_eq!(second.worker_id, Some(2));
+
+        assert_eq!(original.prediction, 0);
+        assert_eq!(first.prediction, 0);
+        assert_eq!(second.prediction, 0);
+
+        let duplicate = register_admitted_route(
+            State(state.clone()),
+            Json(AdmissionRoute {
+                tenant_id: 10,
+                route: TenantRoute {
+                    backend: Backend::Wasmtime,
+                    model: "lr".to_string(),
+                    url: None,
+                },
+            })
+        ).await;
+
+        assert!(matches!(
+            duplicate,
+            Err(StatusCode::CONFLICT)
+        ));
+
+        assert_eq!(
+            state.wasm_models["lr"].worker_count(),
+            3
+        );
     }
 
     #[tokio::test]
