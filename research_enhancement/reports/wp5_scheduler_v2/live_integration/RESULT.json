@@ -1,0 +1,510 @@
+{
+  "status": "PASS",
+  "scope": "functional_scheduler_ingress_integration",
+  "performance_experiment": false,
+  "original_gateway_sha256": "5a52893f170531545cd83dd857fc40dfe60e44684c3581632b376f65004e4e16",
+  "updated_gateway_sha256": "3eb9a6089292f76c9d3ef2f5d2e30d2ff34a45e65952d1925d14513aee97972b",
+  "results": [
+    {
+      "backend": "docker",
+      "admission": {
+        "tenant_id": 1,
+        "model": "rf_trees_100",
+        "admitted": true,
+        "backend": "docker",
+        "route_cached": true,
+        "decision": {
+          "admitted": true,
+          "backend": "docker",
+          "candidates": [
+            {
+              "backend": "wasmtime",
+              "estimate": {
+                "memory_mib": 13.266080729166669,
+                "p95_ms": 1.9230973,
+                "capacity_rps": 2400.0,
+                "error_rate": 0.0,
+                "completion_rate": 1.0,
+                "compute_ratio": 2.2402170038347027,
+                "native_kernel_ns": 692.1373879833333,
+                "wasmtime_kernel_ns": 1550.5379455500001,
+                "request_path_ns": 14862.9725
+              },
+              "feasible": true,
+              "reasons": [],
+              "compute_explanation": {
+                "native_kernel_ns": 692.1373879833333,
+                "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+                "wasmtime_to_native_ratio": 2.2402170038347027,
+                "measured_backend_execution_ns": 14256.43011111111,
+                "nonexecution_service_ns": 14862.9725,
+                "decomposed_backend_service_ns": 29119.40261111111,
+                "measured_backend_service_ns": 29119.402611111112,
+                "compute_precision_ok": false,
+                "execution_precision_ok": true,
+                "dispatch_precision_ok": true,
+                "timing_coverage_ok": true,
+                "uncorrected_p95_ms": 1.9230973,
+                "p95_correction_factor": 1.0,
+                "interpolated": false,
+                "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+                "statistical_precision": {
+                  "memory_precision_ok": true,
+                  "serving_precision_ok": false,
+                  "p95_precision_ok": false
+                }
+              }
+            },
+            {
+              "backend": "docker",
+              "estimate": {
+                "memory_mib": 5.813704427083333,
+                "p95_ms": 2.2329379333333335,
+                "capacity_rps": 600.0,
+                "error_rate": 0.0,
+                "completion_rate": 1.0,
+                "compute_ratio": 2.2402170038347027,
+                "native_kernel_ns": 692.1373879833333,
+                "wasmtime_kernel_ns": 1550.5379455500001,
+                "request_path_ns": 309288.52595555555
+              },
+              "feasible": true,
+              "reasons": [],
+              "compute_explanation": {
+                "native_kernel_ns": 692.1373879833333,
+                "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+                "wasmtime_to_native_ratio": 2.2402170038347027,
+                "measured_backend_execution_ns": 9386.085855555555,
+                "nonexecution_service_ns": 309288.52595555555,
+                "decomposed_backend_service_ns": 318674.6118111111,
+                "measured_backend_service_ns": 318674.6118111111,
+                "compute_precision_ok": false,
+                "execution_precision_ok": false,
+                "dispatch_precision_ok": false,
+                "timing_coverage_ok": true,
+                "uncorrected_p95_ms": 2.2329379333333335,
+                "p95_correction_factor": 1.0,
+                "interpolated": false,
+                "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+                "statistical_precision": {
+                  "memory_precision_ok": true,
+                  "serving_precision_ok": false,
+                  "p95_precision_ok": true
+                }
+              }
+            }
+          ],
+          "policy": "memory_first_feasible_v2",
+          "compute_boundary": {
+            "wasmtime_minus_docker_execution_ns": 4870.344255555556,
+            "docker_minus_wasmtime_nonexecution_ns": 294425.5534555556,
+            "wasmtime_minus_docker_service_ns": -289555.20920000004,
+            "explanation": "Embedded Wasmtime has lower decomposed mean service cost",
+            "scope": "Explanatory boundary only; not a replacement for feasibility or the memory-first policy"
+          }
+        },
+        "status": "ADMITTED",
+        "route_response": {
+          "tenant_id": 1,
+          "backend": "docker",
+          "model": "rf_trees_100",
+          "cached": true
+        }
+      },
+      "predictions": [
+        {
+          "request_id": "integration-0",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-1",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-2",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-3",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-4",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-5",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-6",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-7",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-8",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-9",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-10",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-11",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-12",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-13",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-14",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-15",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-16",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-17",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-18",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "docker",
+          "worker_id": null
+        },
+        {
+          "request_id": "integration-19",
+          "expected": 1,
+          "actual": 1,
+          "served_backend": "docker",
+          "worker_id": null
+        }
+      ]
+    },
+    {
+      "backend": "wasmtime",
+      "admission": {
+        "tenant_id": 1,
+        "model": "rf_trees_100",
+        "admitted": true,
+        "backend": "wasmtime",
+        "route_cached": true,
+        "decision": {
+          "admitted": true,
+          "backend": "wasmtime",
+          "candidates": [
+            {
+              "backend": "wasmtime",
+              "estimate": {
+                "memory_mib": 13.266080729166669,
+                "p95_ms": 1.9230973,
+                "capacity_rps": 2400.0,
+                "error_rate": 0.0,
+                "completion_rate": 1.0,
+                "compute_ratio": 2.2402170038347027,
+                "native_kernel_ns": 692.1373879833333,
+                "wasmtime_kernel_ns": 1550.5379455500001,
+                "request_path_ns": 14862.9725
+              },
+              "feasible": true,
+              "reasons": [],
+              "compute_explanation": {
+                "native_kernel_ns": 692.1373879833333,
+                "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+                "wasmtime_to_native_ratio": 2.2402170038347027,
+                "measured_backend_execution_ns": 14256.43011111111,
+                "nonexecution_service_ns": 14862.9725,
+                "decomposed_backend_service_ns": 29119.40261111111,
+                "measured_backend_service_ns": 29119.402611111112,
+                "compute_precision_ok": false,
+                "execution_precision_ok": true,
+                "dispatch_precision_ok": true,
+                "timing_coverage_ok": true,
+                "uncorrected_p95_ms": 1.9230973,
+                "p95_correction_factor": 1.0,
+                "interpolated": false,
+                "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+                "statistical_precision": {
+                  "memory_precision_ok": true,
+                  "serving_precision_ok": false,
+                  "p95_precision_ok": false
+                }
+              }
+            },
+            {
+              "backend": "docker",
+              "estimate": {
+                "memory_mib": 5.813704427083333,
+                "p95_ms": 2.2329379333333335,
+                "capacity_rps": 0.0,
+                "error_rate": 0.0,
+                "completion_rate": 1.0,
+                "compute_ratio": 2.2402170038347027,
+                "native_kernel_ns": 692.1373879833333,
+                "wasmtime_kernel_ns": 1550.5379455500001,
+                "request_path_ns": 309288.52595555555
+              },
+              "feasible": false,
+              "reasons": [
+                "p95_sla",
+                "insufficient_capacity"
+              ],
+              "compute_explanation": {
+                "native_kernel_ns": 692.1373879833333,
+                "wasmtime_typed_guest_call_ns": 1550.5379455500001,
+                "wasmtime_to_native_ratio": 2.2402170038347027,
+                "measured_backend_execution_ns": 9386.085855555555,
+                "nonexecution_service_ns": 309288.52595555555,
+                "decomposed_backend_service_ns": 318674.6118111111,
+                "measured_backend_service_ns": 318674.6118111111,
+                "compute_precision_ok": false,
+                "execution_precision_ok": false,
+                "dispatch_precision_ok": false,
+                "timing_coverage_ok": true,
+                "uncorrected_p95_ms": 2.2329379333333335,
+                "p95_correction_factor": 1.0,
+                "interpolated": false,
+                "scope": "Backend-specific service decomposition. Native kernel is attribution only. Mean service decomposition is not P95.",
+                "statistical_precision": {
+                  "memory_precision_ok": true,
+                  "serving_precision_ok": false,
+                  "p95_precision_ok": true
+                }
+              }
+            }
+          ],
+          "policy": "memory_first_feasible_v2",
+          "compute_boundary": {
+            "wasmtime_minus_docker_execution_ns": 4870.344255555556,
+            "docker_minus_wasmtime_nonexecution_ns": 294425.5534555556,
+            "wasmtime_minus_docker_service_ns": -289555.20920000004,
+            "explanation": "Embedded Wasmtime has lower decomposed mean service cost",
+            "scope": "Explanatory boundary only; not a replacement for feasibility or the memory-first policy"
+          }
+        },
+        "status": "ADMITTED",
+        "route_response": {
+          "tenant_id": 1,
+          "backend": "wasmtime",
+          "model": "rf_trees_100",
+          "cached": true
+        }
+      },
+      "predictions": [
+        {
+          "request_id": "integration-0",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-1",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-2",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-3",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-4",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-5",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-6",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-7",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-8",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-9",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-10",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-11",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-12",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-13",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-14",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-15",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-16",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-17",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-18",
+          "expected": 0,
+          "actual": 0,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        },
+        {
+          "request_id": "integration-19",
+          "expected": 1,
+          "actual": 1,
+          "served_backend": "wasmtime",
+          "worker_id": 0
+        }
+      ]
+    }
+  ]
+}

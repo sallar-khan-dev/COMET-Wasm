@@ -1,0 +1,15 @@
+
+LIVE INTEGRATION: docker
+Traceback (most recent call last):
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Live_Integration.py", line 182, in <module>
+    fleet.require(
+    ~~~~~~~~~~~~~^
+        time.monotonic()<deadline,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "Docker readiness failed"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/sallar/wasiMultitenant/COMET_WP4_Scaled_Controlled_Density.py", line 50, in require
+    raise RuntimeError("SAFE STOP: " + msg)
+RuntimeError: SAFE STOP: Docker readiness failed

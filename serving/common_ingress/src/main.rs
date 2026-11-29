@@ -9,14 +9,14 @@ use axum::{
     Json, Router,
 };
 use docker_adapter::DockerAdapter;
-use routes::{load_routes, Backend, RouteTable};
+use routes::{load_routes, Backend, RouteTable, TenantRoute};
 use serde::{Deserialize, Serialize};
-use std::{net::SocketAddr, sync::Arc, time::Instant};
+use std::{net::SocketAddr, sync::{Arc, RwLock}, time::Instant};
 use wasm_adapter::WasmAdapter;
 
 #[derive(Clone)]
 struct AppState {
-    routes: Arc<RouteTable>,
+    routes: Arc<RwLock<RouteTable>>,
     wasm_models: Arc<std::collections::HashMap<String, WasmAdapter>>,
     docker: DockerAdapter,
 }
@@ -58,6 +58,88 @@ async fn health() -> &'static str {
     "ok"
 }
 
+
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+struct AdmissionRoute {
+    tenant_id: u64,
+    route: TenantRoute,
+}
+
+#[derive(Debug, Serialize)]
+struct AdmissionResponse {
+    tenant_id: u64,
+    backend: &'static str,
+    model: String,
+    cached: bool,
+}
+
+async fn register_admitted_route(
+    State(state): State<AppState>,
+    Json(request): Json<AdmissionRoute>,
+) -> Result<Json<AdmissionResponse>, StatusCode> {
+
+    let route = request.route;
+
+    if !matches!(
+        route.backend,
+        Backend::Wasmtime | Backend::Docker
+    ) {
+        return Err(StatusCode::BAD_REQUEST);
+    }
+
+    match route.backend {
+        Backend::Wasmtime => {
+            if route.url.is_some()
+                || !state.wasm_models.contains_key(&route.model)
+            {
+                return Err(StatusCode::SERVICE_UNAVAILABLE);
+            }
+        }
+
+        Backend::Docker => {
+            let url = route.url.as_deref()
+                .ok_or(StatusCode::BAD_REQUEST)?;
+
+            if !url.starts_with("http://127.0.0.1:")
+                && !url.starts_with("http://localhost:")
+            {
+                return Err(StatusCode::BAD_REQUEST);
+            }
+        }
+
+        Backend::Native => {
+            return Err(StatusCode::BAD_REQUEST);
+        }
+    }
+
+    let key = request.tenant_id.to_string();
+
+    let mut routes = state.routes.write()
+        .expect("route lock poisoned");
+
+    if routes.contains_key(&key) {
+        return Err(StatusCode::CONFLICT);
+    }
+
+    let backend = match route.backend {
+        Backend::Wasmtime => "wasmtime",
+        Backend::Docker => "docker",
+        Backend::Native => unreachable!(),
+    };
+
+    let model = route.model.clone();
+
+    routes.insert(key, route);
+
+    Ok(Json(AdmissionResponse {
+        tenant_id: request.tenant_id,
+        backend,
+        model,
+        cached: true,
+    }))
+}
+
 async fn infer(
     State(state): State<AppState>,
     Json(request): Json<InferenceRequest>,
@@ -83,7 +165,11 @@ async fn infer(
 
     let tenant_key = request.tenant_id.to_string();
 
-    let route = state.routes.get(&tenant_key).ok_or_else(|| {
+    let route = state.routes.read()
+        .expect("route lock poisoned")
+        .get(&tenant_key)
+        .cloned()
+        .ok_or_else(|| {
         (
             StatusCode::NOT_FOUND,
             Json(ErrorResponse {
@@ -211,6 +297,7 @@ fn main() -> anyhow::Result<()> {
     println!("Ingress Tokio workers: {workers}");
     tokio::runtime::Builder::new_multi_thread()
         .worker_threads(workers)
+        .max_blocking_threads(1)
         .enable_all()
         .build()?
         .block_on(serve())
@@ -244,7 +331,7 @@ async fn serve() -> anyhow::Result<()> {
         wasm_models.insert(route.model.clone(), adapter);
     }
     let state = AppState {
-        routes: Arc::new(routes),
+        routes: Arc::new(RwLock::new(routes)),
         wasm_models: Arc::new(wasm_models),
         docker: DockerAdapter::new(),
     };
@@ -253,6 +340,7 @@ async fn serve() -> anyhow::Result<()> {
         .route("/health", get(health))
         .route("/noop", get(noop))
         .route("/infer", post(infer))
+        .route("/admitted-route", post(register_admitted_route))
         .with_state(state);
 
     let addr = SocketAddr::from(([127, 0, 0, 1], 8200));
@@ -268,7 +356,7 @@ async fn serve() -> anyhow::Result<()> {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use routes::{Backend, TenantRoute};
+    use routes::Backend;
     use std::collections::HashMap;
 
     fn test_state() -> AppState {
@@ -284,10 +372,79 @@ mod tests {
         );
 
         AppState {
-            routes: Arc::new(routes),
+            routes: Arc::new(RwLock::new(routes)),
             wasm_models: Arc::new(std::collections::HashMap::new()),
             docker: DockerAdapter::new(),
         }
+    }
+
+
+    fn docker_admission(tenant_id: u64) -> AdmissionRoute {
+        AdmissionRoute {
+            tenant_id,
+            route: TenantRoute {
+                backend: Backend::Docker,
+                model: "rf_trees_100".to_string(),
+                url: Some(
+                    "http://127.0.0.1:8085/infer".to_string()
+                ),
+            },
+        }
+    }
+
+    #[tokio::test]
+    async fn admission_caches_selected_route() {
+        let state = test_state();
+
+        let result = register_admitted_route(
+            State(state.clone()),
+            Json(docker_admission(10)),
+        ).await.unwrap();
+
+        assert!(result.0.cached);
+        assert_eq!(result.0.backend, "docker");
+
+        let routes = state.routes.read().unwrap();
+        assert_eq!(routes["10"].backend, Backend::Docker);
+        assert_eq!(routes["10"].model, "rf_trees_100");
+    }
+
+    #[tokio::test]
+    async fn admission_prevents_existing_route_migration() {
+        let state = test_state();
+
+        let result = register_admitted_route(
+            State(state.clone()),
+            Json(docker_admission(0)),
+        ).await;
+
+        assert!(matches!(
+            result,
+            Err(StatusCode::CONFLICT)
+        ));
+
+        let routes = state.routes.read().unwrap();
+        assert_eq!(routes["0"].backend, Backend::Wasmtime);
+    }
+
+    #[tokio::test]
+    async fn admission_rejects_native_backend() {
+        let state = test_state();
+        let mut admission = docker_admission(11);
+
+        admission.route.backend = Backend::Native;
+
+        let result = register_admitted_route(
+            State(state.clone()),
+            Json(admission),
+        ).await;
+
+        assert!(matches!(
+            result,
+            Err(StatusCode::BAD_REQUEST)
+        ));
+
+        assert!(!state.routes.read().unwrap().contains_key("11"));
     }
 
     fn request(tenant_id: u64) -> InferenceRequest {
