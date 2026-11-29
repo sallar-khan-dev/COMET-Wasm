@@ -1,0 +1,1934 @@
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/trace_n1_rps100.json
+Requests: 1500
+Tenants: 1
+SHA-256: ac4343fef8068f2079c133f6f1b1ccd7c7379dca9c10277189f98c827669c79a
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=1
+Traceback (most recent call last):
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 736, in <module>
+    main()
+    ~~~~^^
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 705, in main
+    campaign(n, backend, image_id, samples)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 590, in campaign
+    run_condition(n, backend, rate, folder, pids)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 388, in run_condition
+    row = analyse_trial(prefix, requests, backend)
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 266, in analyse_trial
+    "goodput_rps": summary["achieved_success_rps"],
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'achieved_success_rps'
+Traceback (most recent call last):
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 736, in <module>
+    main()
+    ~~~~^^
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 614, in main
+    require(bool(os.environ.get("TMUX")),
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            "Run inside tmux")
+            ^^^^^^^^^^^^^^^^^^
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 87, in require
+    raise RuntimeError(message)
+RuntimeError: Run inside tmux
+Traceback (most recent call last):
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 736, in <module>
+    main()
+    ~~~~^^
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 705, in main
+    campaign(n, backend, image_id, samples)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 571, in campaign
+    loadgen([
+    ~~~~~~~^^
+        GEN, "noop",
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+    ], folder/"noop.log", pids,
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        folder/"noop.resources.json")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 325, in loadgen
+    require(process.returncode == 0,
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+            f"Loadgen failed: {log}")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 87, in require
+    raise RuntimeError(message)
+RuntimeError: Loadgen failed: /home/sallar/wasiMultitenant/research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/n1/wasmtime/noop.log
+Traceback (most recent call last):
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 739, in <module>
+    main()
+    ~~~~^^
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 617, in main
+    require(bool(os.environ.get("TMUX")),
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            "Run inside tmux")
+            ^^^^^^^^^^^^^^^^^^
+  File "/home/sallar/wasiMultitenant/COMET_WP5_Tenant_Profile.py", line 87, in require
+    raise RuntimeError(message)
+RuntimeError: Run inside tmux
+Reusing completed no-op calibration
+RECOVER /home/sallar/wasiMultitenant/research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/n1/wasmtime/rps100_rep01
+PRECISION N=1 wasmtime RPS=100 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=2
+PRECISION N=1 wasmtime RPS=100 runs=2 P95_CI=53.20078109277075 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=3
+PRECISION N=1 wasmtime RPS=100 runs=3 P95_CI=10.775810554259257 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=4
+PRECISION N=1 wasmtime RPS=100 runs=4 P95_CI=6.673764553569828 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=5
+PRECISION N=1 wasmtime RPS=100 runs=5 P95_CI=5.266040756017046 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=6
+PRECISION N=1 wasmtime RPS=100 runs=6 P95_CI=4.115817798117819 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=7
+PRECISION N=1 wasmtime RPS=100 runs=7 P95_CI=3.329599729456422 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=8
+PRECISION N=1 wasmtime RPS=100 runs=8 P95_CI=2.978628627568048 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=9
+PRECISION N=1 wasmtime RPS=100 runs=9 P95_CI=4.961461510589441 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=10
+PRECISION N=1 wasmtime RPS=100 runs=10 P95_CI=4.446882565811562 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=11
+PRECISION N=1 wasmtime RPS=100 runs=11 P95_CI=3.961542751993825 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=12
+PRECISION N=1 wasmtime RPS=100 runs=12 P95_CI=3.607124286738293 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=13
+PRECISION N=1 wasmtime RPS=100 runs=13 P95_CI=3.348264231826007 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=14
+PRECISION N=1 wasmtime RPS=100 runs=14 P95_CI=3.076472942318564 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=15
+PRECISION N=1 wasmtime RPS=100 runs=15 P95_CI=2.9439232659410477 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=16
+PRECISION N=1 wasmtime RPS=100 runs=16 P95_CI=2.80442297492519 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=17
+PRECISION N=1 wasmtime RPS=100 runs=17 P95_CI=2.6208096224619197 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=18
+PRECISION N=1 wasmtime RPS=100 runs=18 P95_CI=2.4745123996339804 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=19
+PRECISION N=1 wasmtime RPS=100 runs=19 P95_CI=3.4978706273106197 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=20
+PRECISION N=1 wasmtime RPS=100 runs=20 P95_CI=3.385127482901143 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=21
+PRECISION N=1 wasmtime RPS=100 runs=21 P95_CI=3.2495278952033453 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=22
+PRECISION N=1 wasmtime RPS=100 runs=22 P95_CI=3.104070625182999 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=23
+PRECISION N=1 wasmtime RPS=100 runs=23 P95_CI=3.5878696805264405 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=24
+PRECISION N=1 wasmtime RPS=100 runs=24 P95_CI=3.4558387245418123 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=25
+PRECISION N=1 wasmtime RPS=100 runs=25 P95_CI=3.3310666599283496 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=26
+PRECISION N=1 wasmtime RPS=100 runs=26 P95_CI=3.3071464336848315 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=27
+PRECISION N=1 wasmtime RPS=100 runs=27 P95_CI=3.1910296855494855 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=28
+PRECISION N=1 wasmtime RPS=100 runs=28 P95_CI=3.0748025498545037 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=29
+PRECISION N=1 wasmtime RPS=100 runs=29 P95_CI=3.5499178286538857 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=30
+PRECISION N=1 wasmtime RPS=100 runs=30 P95_CI=3.4295666076452673 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=31
+PRECISION N=1 wasmtime RPS=100 runs=31 P95_CI=3.6331696627478594 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=32
+PRECISION N=1 wasmtime RPS=100 runs=32 P95_CI=3.5138501771772432 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=33
+PRECISION N=1 wasmtime RPS=100 runs=33 P95_CI=3.7480219268896207 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=34
+PRECISION N=1 wasmtime RPS=100 runs=34 P95_CI=3.631910002379481 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=35
+PRECISION N=1 wasmtime RPS=100 runs=35 P95_CI=3.661836199087057 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=36
+PRECISION N=1 wasmtime RPS=100 runs=36 P95_CI=3.55835799596686 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=37
+PRECISION N=1 wasmtime RPS=100 runs=37 P95_CI=3.4625899776987223 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=38
+PRECISION N=1 wasmtime RPS=100 runs=38 P95_CI=3.3701222855019584 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=39
+PRECISION N=1 wasmtime RPS=100 runs=39 P95_CI=3.489993123925774 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=40
+PRECISION N=1 wasmtime RPS=100 runs=40 P95_CI=3.398351490355592 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=41
+PRECISION N=1 wasmtime RPS=100 runs=41 P95_CI=3.3187985592241875 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=42
+PRECISION N=1 wasmtime RPS=100 runs=42 P95_CI=3.2363728861923455 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=43
+PRECISION N=1 wasmtime RPS=100 runs=43 P95_CI=3.2717013520303135 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=44
+PRECISION N=1 wasmtime RPS=100 runs=44 P95_CI=3.194104484394141 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=45
+PRECISION N=1 wasmtime RPS=100 runs=45 P95_CI=3.218256377686655 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=46
+PRECISION N=1 wasmtime RPS=100 runs=46 P95_CI=3.1461507802770283 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=47
+PRECISION N=1 wasmtime RPS=100 runs=47 P95_CI=3.11422491430023 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=48
+PRECISION N=1 wasmtime RPS=100 runs=48 P95_CI=3.08192186818659 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=49
+PRECISION N=1 wasmtime RPS=100 runs=49 P95_CI=3.085481423443487 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=50
+PRECISION N=1 wasmtime RPS=100 runs=50 P95_CI=3.02464514565413 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=51
+PRECISION N=1 wasmtime RPS=100 runs=51 P95_CI=3.0297978015708478 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=52
+PRECISION N=1 wasmtime RPS=100 runs=52 P95_CI=2.9692560152723773 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=53
+PRECISION N=1 wasmtime RPS=100 runs=53 P95_CI=2.9121116685005646 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=54
+PRECISION N=1 wasmtime RPS=100 runs=54 P95_CI=2.8586226523785956 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=55
+PRECISION N=1 wasmtime RPS=100 runs=55 P95_CI=2.816580482558059 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=56
+PRECISION N=1 wasmtime RPS=100 runs=56 P95_CI=2.77815405323045 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=57
+PRECISION N=1 wasmtime RPS=100 runs=57 P95_CI=2.728044929201311 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=58
+PRECISION N=1 wasmtime RPS=100 runs=58 P95_CI=2.6793198954239017 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=59
+PRECISION N=1 wasmtime RPS=100 runs=59 P95_CI=2.6916273609326615 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=100 REP=60
+PRECISION N=1 wasmtime RPS=100 runs=60 P95_CI=2.645556144324065 accepted=False
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/trace_n1_rps600.json
+Requests: 9000
+Tenants: 1
+SHA-256: 6387bb95016527ca0b477c43f2c05e3aa07387fe7c11668126ed378391c10044
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=1
+PRECISION N=1 wasmtime RPS=600 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=2
+PRECISION N=1 wasmtime RPS=600 runs=2 P95_CI=8.102276405787247 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=3
+PRECISION N=1 wasmtime RPS=600 runs=3 P95_CI=9.51064864443162 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=4
+PRECISION N=1 wasmtime RPS=600 runs=4 P95_CI=5.988497885714955 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=5
+PRECISION N=1 wasmtime RPS=600 runs=5 P95_CI=4.592064826775927 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=6
+PRECISION N=1 wasmtime RPS=600 runs=6 P95_CI=3.8829960360409896 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=7
+PRECISION N=1 wasmtime RPS=600 runs=7 P95_CI=3.194360553211448 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=8
+PRECISION N=1 wasmtime RPS=600 runs=8 P95_CI=3.0215565145590064 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=9
+PRECISION N=1 wasmtime RPS=600 runs=9 P95_CI=2.6149911735189613 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=10
+PRECISION N=1 wasmtime RPS=600 runs=10 P95_CI=2.7678390751488364 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=11
+PRECISION N=1 wasmtime RPS=600 runs=11 P95_CI=2.604922930692193 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=12
+PRECISION N=1 wasmtime RPS=600 runs=12 P95_CI=2.3504829125584314 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=13
+PRECISION N=1 wasmtime RPS=600 runs=13 P95_CI=2.1402986371589883 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=14
+PRECISION N=1 wasmtime RPS=600 runs=14 P95_CI=1.9663579263405324 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=15
+PRECISION N=1 wasmtime RPS=600 runs=15 P95_CI=1.8849724924589106 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=16
+PRECISION N=1 wasmtime RPS=600 runs=16 P95_CI=1.7803375435705495 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=17
+PRECISION N=1 wasmtime RPS=600 runs=17 P95_CI=1.7118944829677123 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=18
+PRECISION N=1 wasmtime RPS=600 runs=18 P95_CI=1.7076490679145915 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=19
+PRECISION N=1 wasmtime RPS=600 runs=19 P95_CI=1.6087731082591927 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=20
+PRECISION N=1 wasmtime RPS=600 runs=20 P95_CI=1.959136483497816 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=21
+PRECISION N=1 wasmtime RPS=600 runs=21 P95_CI=1.868442563357883 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=22
+PRECISION N=1 wasmtime RPS=600 runs=22 P95_CI=1.818371010803453 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=23
+PRECISION N=1 wasmtime RPS=600 runs=23 P95_CI=1.7391886365979177 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=24
+PRECISION N=1 wasmtime RPS=600 runs=24 P95_CI=1.9781770454048522 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=25
+PRECISION N=1 wasmtime RPS=600 runs=25 P95_CI=2.140879634725282 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=26
+PRECISION N=1 wasmtime RPS=600 runs=26 P95_CI=2.1553071909648396 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=27
+PRECISION N=1 wasmtime RPS=600 runs=27 P95_CI=2.0720974466099573 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=28
+PRECISION N=1 wasmtime RPS=600 runs=28 P95_CI=2.1040263070293848 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=29
+PRECISION N=1 wasmtime RPS=600 runs=29 P95_CI=2.026813661298749 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=30
+PRECISION N=1 wasmtime RPS=600 runs=30 P95_CI=2.034045114107717 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=31
+PRECISION N=1 wasmtime RPS=600 runs=31 P95_CI=1.9649393024861344 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=32
+PRECISION N=1 wasmtime RPS=600 runs=32 P95_CI=1.9043475124473301 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=33
+PRECISION N=1 wasmtime RPS=600 runs=33 P95_CI=1.8587084355725805 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=34
+PRECISION N=1 wasmtime RPS=600 runs=34 P95_CI=1.8201339284190776 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=35
+PRECISION N=1 wasmtime RPS=600 runs=35 P95_CI=1.777374226240192 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=36
+PRECISION N=1 wasmtime RPS=600 runs=36 P95_CI=1.8709649347993673 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=37
+PRECISION N=1 wasmtime RPS=600 runs=37 P95_CI=1.8209563488067384 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=38
+PRECISION N=1 wasmtime RPS=600 runs=38 P95_CI=1.8615208795322031 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=39
+PRECISION N=1 wasmtime RPS=600 runs=39 P95_CI=1.8406236532820963 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=40
+PRECISION N=1 wasmtime RPS=600 runs=40 P95_CI=1.8584329053640098 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=41
+PRECISION N=1 wasmtime RPS=600 runs=41 P95_CI=1.811202128054415 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=42
+PRECISION N=1 wasmtime RPS=600 runs=42 P95_CI=1.7669278739998473 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=43
+PRECISION N=1 wasmtime RPS=600 runs=43 P95_CI=1.7244688078280734 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=44
+PRECISION N=1 wasmtime RPS=600 runs=44 P95_CI=1.689104448539148 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=45
+PRECISION N=1 wasmtime RPS=600 runs=45 P95_CI=1.6515105182216556 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=46
+PRECISION N=1 wasmtime RPS=600 runs=46 P95_CI=1.665028133658046 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=47
+PRECISION N=1 wasmtime RPS=600 runs=47 P95_CI=1.6282589046877811 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=48
+PRECISION N=1 wasmtime RPS=600 runs=48 P95_CI=1.5932516887066506 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=49
+PRECISION N=1 wasmtime RPS=600 runs=49 P95_CI=1.6165644237696448 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=600 REP=50
+PRECISION N=1 wasmtime RPS=600 runs=50 P95_CI=1.5834252429450482 accepted=True
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/trace_n1_rps2400.json
+Requests: 36000
+Tenants: 1
+SHA-256: 30fc87197fa4a7979698012852ab3db1757712a52668e327c3257b9777221006
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=1
+PRECISION N=1 wasmtime RPS=2400 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=2
+PRECISION N=1 wasmtime RPS=2400 runs=2 P95_CI=14.438486218992045 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=3
+PRECISION N=1 wasmtime RPS=2400 runs=3 P95_CI=3.1116753134433983 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=4
+PRECISION N=1 wasmtime RPS=2400 runs=4 P95_CI=1.7593257340930946 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=5
+PRECISION N=1 wasmtime RPS=2400 runs=5 P95_CI=1.19055304940727 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=6
+PRECISION N=1 wasmtime RPS=2400 runs=6 P95_CI=1.262875448695758 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=7
+PRECISION N=1 wasmtime RPS=2400 runs=7 P95_CI=1.0997567028414794 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=8
+PRECISION N=1 wasmtime RPS=2400 runs=8 P95_CI=0.948216352503593 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=9
+PRECISION N=1 wasmtime RPS=2400 runs=9 P95_CI=0.8196220455375562 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=10
+PRECISION N=1 wasmtime RPS=2400 runs=10 P95_CI=0.7264848618507835 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=11
+PRECISION N=1 wasmtime RPS=2400 runs=11 P95_CI=0.720221183631061 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=12
+PRECISION N=1 wasmtime RPS=2400 runs=12 P95_CI=1.3620350206403817 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=13
+PRECISION N=1 wasmtime RPS=2400 runs=13 P95_CI=1.2405740920037593 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=14
+PRECISION N=1 wasmtime RPS=2400 runs=14 P95_CI=1.1593587610025435 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=15
+PRECISION N=1 wasmtime RPS=2400 runs=15 P95_CI=1.0800890563889498 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=16
+PRECISION N=1 wasmtime RPS=2400 runs=16 P95_CI=1.024841257827341 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=17
+PRECISION N=1 wasmtime RPS=2400 runs=17 P95_CI=0.9705430018384444 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=18
+PRECISION N=1 wasmtime RPS=2400 runs=18 P95_CI=0.9107118834237791 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=19
+PRECISION N=1 wasmtime RPS=2400 runs=19 P95_CI=0.9024160348843671 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=20
+PRECISION N=1 wasmtime RPS=2400 runs=20 P95_CI=0.8560963390769591 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=21
+PRECISION N=1 wasmtime RPS=2400 runs=21 P95_CI=0.8207175550655682 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=22
+PRECISION N=1 wasmtime RPS=2400 runs=22 P95_CI=0.7961595574092101 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=23
+PRECISION N=1 wasmtime RPS=2400 runs=23 P95_CI=0.7646043975000847 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=24
+PRECISION N=1 wasmtime RPS=2400 runs=24 P95_CI=0.7311664343913381 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=25
+PRECISION N=1 wasmtime RPS=2400 runs=25 P95_CI=0.7245623259719263 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=26
+PRECISION N=1 wasmtime RPS=2400 runs=26 P95_CI=0.6947290827548434 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=27
+PRECISION N=1 wasmtime RPS=2400 runs=27 P95_CI=0.66744639617454 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=28
+PRECISION N=1 wasmtime RPS=2400 runs=28 P95_CI=0.6443833158444536 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=29
+PRECISION N=1 wasmtime RPS=2400 runs=29 P95_CI=0.6710717630002943 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=30
+PRECISION N=1 wasmtime RPS=2400 runs=30 P95_CI=0.6568568513200447 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=31
+PRECISION N=1 wasmtime RPS=2400 runs=31 P95_CI=0.6364154589875184 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=32
+PRECISION N=1 wasmtime RPS=2400 runs=32 P95_CI=0.8351485918539638 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=33
+PRECISION N=1 wasmtime RPS=2400 runs=33 P95_CI=0.8095728930845377 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=34
+PRECISION N=1 wasmtime RPS=2400 runs=34 P95_CI=0.7851777447794596 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=35
+PRECISION N=1 wasmtime RPS=2400 runs=35 P95_CI=0.7636952810320337 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=36
+PRECISION N=1 wasmtime RPS=2400 runs=36 P95_CI=0.7429518249338376 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=37
+PRECISION N=1 wasmtime RPS=2400 runs=37 P95_CI=0.7253287971865757 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=38
+PRECISION N=1 wasmtime RPS=2400 runs=38 P95_CI=0.7138633223218513 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=39
+PRECISION N=1 wasmtime RPS=2400 runs=39 P95_CI=0.6947473428618159 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=40
+PRECISION N=1 wasmtime RPS=2400 runs=40 P95_CI=0.6810255031778797 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=41
+PRECISION N=1 wasmtime RPS=2400 runs=41 P95_CI=0.665236285671943 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=42
+PRECISION N=1 wasmtime RPS=2400 runs=42 P95_CI=0.6580616000938075 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=43
+PRECISION N=1 wasmtime RPS=2400 runs=43 P95_CI=0.6475443215647798 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=44
+PRECISION N=1 wasmtime RPS=2400 runs=44 P95_CI=0.6359792588394837 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=45
+PRECISION N=1 wasmtime RPS=2400 runs=45 P95_CI=0.6248637000156634 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=46
+PRECISION N=1 wasmtime RPS=2400 runs=46 P95_CI=0.6215678787496232 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=47
+PRECISION N=1 wasmtime RPS=2400 runs=47 P95_CI=0.6157821200147746 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=48
+PRECISION N=1 wasmtime RPS=2400 runs=48 P95_CI=0.6028030109947976 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=49
+PRECISION N=1 wasmtime RPS=2400 runs=49 P95_CI=0.5956944879678032 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=50
+PRECISION N=1 wasmtime RPS=2400 runs=50 P95_CI=0.5873610966789766 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=51
+PRECISION N=1 wasmtime RPS=2400 runs=51 P95_CI=0.5791272312801904 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=52
+PRECISION N=1 wasmtime RPS=2400 runs=52 P95_CI=0.567626087405818 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=53
+PRECISION N=1 wasmtime RPS=2400 runs=53 P95_CI=0.5568617043389996 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=54
+PRECISION N=1 wasmtime RPS=2400 runs=54 P95_CI=0.5467114593716488 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=55
+PRECISION N=1 wasmtime RPS=2400 runs=55 P95_CI=0.5408063584080857 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=56
+PRECISION N=1 wasmtime RPS=2400 runs=56 P95_CI=0.5326481741329427 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=57
+PRECISION N=1 wasmtime RPS=2400 runs=57 P95_CI=0.5239318116042626 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=58
+PRECISION N=1 wasmtime RPS=2400 runs=58 P95_CI=0.5175086161980952 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=59
+PRECISION N=1 wasmtime RPS=2400 runs=59 P95_CI=0.5148489131948649 accepted=False
+RUN rf_trees_100 wasmtime N=1 RPS=2400 REP=60
+PRECISION N=1 wasmtime RPS=2400 runs=60 P95_CI=0.5060171346733423 accepted=False
+WP5 PROGRESS 3/18
+RUN rf_trees_100 docker N=1 RPS=100 REP=1
+PRECISION N=1 docker RPS=100 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=2
+PRECISION N=1 docker RPS=100 runs=2 P95_CI=60.55103033607097 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=3
+PRECISION N=1 docker RPS=100 runs=3 P95_CI=12.109803012879759 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=4
+PRECISION N=1 docker RPS=100 runs=4 P95_CI=6.76968916296117 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=5
+PRECISION N=1 docker RPS=100 runs=5 P95_CI=6.247373583901899 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=6
+PRECISION N=1 docker RPS=100 runs=6 P95_CI=7.037602984082586 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=7
+PRECISION N=1 docker RPS=100 runs=7 P95_CI=6.012658830727836 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=8
+PRECISION N=1 docker RPS=100 runs=8 P95_CI=5.052448330977883 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=9
+PRECISION N=1 docker RPS=100 runs=9 P95_CI=5.1089123034293 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=10
+PRECISION N=1 docker RPS=100 runs=10 P95_CI=4.608370207852209 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=11
+PRECISION N=1 docker RPS=100 runs=11 P95_CI=4.10715111737139 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=12
+PRECISION N=1 docker RPS=100 runs=12 P95_CI=3.7116562444817625 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=13
+PRECISION N=1 docker RPS=100 runs=13 P95_CI=3.4066483573759645 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=14
+PRECISION N=1 docker RPS=100 runs=14 P95_CI=3.126938804321917 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=15
+PRECISION N=1 docker RPS=100 runs=15 P95_CI=2.8965900382106797 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=16
+PRECISION N=1 docker RPS=100 runs=16 P95_CI=2.694339815751385 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=17
+PRECISION N=1 docker RPS=100 runs=17 P95_CI=2.52456660707513 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=18
+PRECISION N=1 docker RPS=100 runs=18 P95_CI=2.452019608461303 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=19
+PRECISION N=1 docker RPS=100 runs=19 P95_CI=2.3099063732811063 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=20
+PRECISION N=1 docker RPS=100 runs=20 P95_CI=2.1958836989243227 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=21
+PRECISION N=1 docker RPS=100 runs=21 P95_CI=2.082304478724092 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=22
+PRECISION N=1 docker RPS=100 runs=22 P95_CI=2.0155996070404143 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=23
+PRECISION N=1 docker RPS=100 runs=23 P95_CI=1.947881703919887 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=24
+PRECISION N=1 docker RPS=100 runs=24 P95_CI=1.8619544988629653 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=25
+PRECISION N=1 docker RPS=100 runs=25 P95_CI=1.784115463985748 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=26
+PRECISION N=1 docker RPS=100 runs=26 P95_CI=1.7492479721480978 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=27
+PRECISION N=1 docker RPS=100 runs=27 P95_CI=1.940176953553346 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=28
+PRECISION N=1 docker RPS=100 runs=28 P95_CI=1.8680980968498635 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=29
+PRECISION N=1 docker RPS=100 runs=29 P95_CI=1.8088837577782526 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=30
+PRECISION N=1 docker RPS=100 runs=30 P95_CI=1.7460729864719007 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=31
+PRECISION N=1 docker RPS=100 runs=31 P95_CI=1.6978476351859881 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=32
+PRECISION N=1 docker RPS=100 runs=32 P95_CI=1.644105979418528 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=33
+PRECISION N=1 docker RPS=100 runs=33 P95_CI=1.6059464814973012 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=34
+PRECISION N=1 docker RPS=100 runs=34 P95_CI=1.597794831812224 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=35
+PRECISION N=1 docker RPS=100 runs=35 P95_CI=1.5497484000798245 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=36
+PRECISION N=1 docker RPS=100 runs=36 P95_CI=1.545568069197773 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=37
+PRECISION N=1 docker RPS=100 runs=37 P95_CI=1.5267984163239845 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=38
+PRECISION N=1 docker RPS=100 runs=38 P95_CI=1.4848080819236937 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=39
+PRECISION N=1 docker RPS=100 runs=39 P95_CI=1.55091715891278 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=40
+PRECISION N=1 docker RPS=100 runs=40 P95_CI=1.548143971974302 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=41
+PRECISION N=1 docker RPS=100 runs=41 P95_CI=1.5235472245667787 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=42
+PRECISION N=1 docker RPS=100 runs=42 P95_CI=1.4863387127387877 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=43
+PRECISION N=1 docker RPS=100 runs=43 P95_CI=1.4610088372125176 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=44
+PRECISION N=1 docker RPS=100 runs=44 P95_CI=1.5712392460603473 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=45
+PRECISION N=1 docker RPS=100 runs=45 P95_CI=1.5583074782909874 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=46
+PRECISION N=1 docker RPS=100 runs=46 P95_CI=1.5250576699546419 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=47
+PRECISION N=1 docker RPS=100 runs=47 P95_CI=1.492033244227797 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=48
+PRECISION N=1 docker RPS=100 runs=48 P95_CI=1.4620275058704917 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=49
+PRECISION N=1 docker RPS=100 runs=49 P95_CI=1.4324651321901973 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=50
+PRECISION N=1 docker RPS=100 runs=50 P95_CI=1.404116208036397 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=51
+PRECISION N=1 docker RPS=100 runs=51 P95_CI=1.3755811329823953 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=52
+PRECISION N=1 docker RPS=100 runs=52 P95_CI=1.3691727540453131 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=53
+PRECISION N=1 docker RPS=100 runs=53 P95_CI=1.3462709268236628 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=54
+PRECISION N=1 docker RPS=100 runs=54 P95_CI=1.3454627511920736 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=55
+PRECISION N=1 docker RPS=100 runs=55 P95_CI=1.3777575060671403 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=56
+PRECISION N=1 docker RPS=100 runs=56 P95_CI=1.374175776903339 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=57
+PRECISION N=1 docker RPS=100 runs=57 P95_CI=1.3587568134484904 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=58
+PRECISION N=1 docker RPS=100 runs=58 P95_CI=1.3363634533290412 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=59
+PRECISION N=1 docker RPS=100 runs=59 P95_CI=1.3155372191457917 accepted=False
+RUN rf_trees_100 docker N=1 RPS=100 REP=60
+PRECISION N=1 docker RPS=100 runs=60 P95_CI=1.2936722738903985 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=1
+PRECISION N=1 docker RPS=600 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=2
+PRECISION N=1 docker RPS=600 runs=2 P95_CI=50.50866486594706 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=3
+PRECISION N=1 docker RPS=600 runs=3 P95_CI=17.466159165956995 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=4
+PRECISION N=1 docker RPS=600 runs=4 P95_CI=10.620982461195164 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=5
+PRECISION N=1 docker RPS=600 runs=5 P95_CI=8.01441666103222 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=6
+PRECISION N=1 docker RPS=600 runs=6 P95_CI=7.559931886079338 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=7
+PRECISION N=1 docker RPS=600 runs=7 P95_CI=6.580363344148971 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=8
+PRECISION N=1 docker RPS=600 runs=8 P95_CI=5.617200932126682 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=9
+PRECISION N=1 docker RPS=600 runs=9 P95_CI=5.041435793826485 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=10
+PRECISION N=1 docker RPS=600 runs=10 P95_CI=4.50526963357543 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=11
+PRECISION N=1 docker RPS=600 runs=11 P95_CI=4.423115417005085 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=12
+PRECISION N=1 docker RPS=600 runs=12 P95_CI=4.251061899765748 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=13
+PRECISION N=1 docker RPS=600 runs=13 P95_CI=4.087449218140926 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=14
+PRECISION N=1 docker RPS=600 runs=14 P95_CI=3.9361929705301266 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=15
+PRECISION N=1 docker RPS=600 runs=15 P95_CI=3.7599724591950467 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=16
+PRECISION N=1 docker RPS=600 runs=16 P95_CI=3.6535019644771096 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=17
+PRECISION N=1 docker RPS=600 runs=17 P95_CI=3.450842299614447 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=18
+PRECISION N=1 docker RPS=600 runs=18 P95_CI=3.467211997189768 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=19
+PRECISION N=1 docker RPS=600 runs=19 P95_CI=3.2724435071857743 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=20
+PRECISION N=1 docker RPS=600 runs=20 P95_CI=3.1652307907061163 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=21
+PRECISION N=1 docker RPS=600 runs=21 P95_CI=3.188261984053099 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=22
+PRECISION N=1 docker RPS=600 runs=22 P95_CI=3.0308631757585953 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=23
+PRECISION N=1 docker RPS=600 runs=23 P95_CI=2.8878204046215017 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=24
+PRECISION N=1 docker RPS=600 runs=24 P95_CI=2.7834616169175255 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=25
+PRECISION N=1 docker RPS=600 runs=25 P95_CI=2.7007224793256137 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=26
+PRECISION N=1 docker RPS=600 runs=26 P95_CI=2.6503482008902 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=27
+PRECISION N=1 docker RPS=600 runs=27 P95_CI=2.5571501942023787 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=28
+PRECISION N=1 docker RPS=600 runs=28 P95_CI=2.4656908893760017 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=29
+PRECISION N=1 docker RPS=600 runs=29 P95_CI=2.386758424817352 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=30
+PRECISION N=1 docker RPS=600 runs=30 P95_CI=2.3029602540311793 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=31
+PRECISION N=1 docker RPS=600 runs=31 P95_CI=2.263568435043102 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=32
+PRECISION N=1 docker RPS=600 runs=32 P95_CI=2.2128910906158867 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=33
+PRECISION N=1 docker RPS=600 runs=33 P95_CI=2.1650995223614604 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=34
+PRECISION N=1 docker RPS=600 runs=34 P95_CI=2.1638601862615294 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=35
+PRECISION N=1 docker RPS=600 runs=35 P95_CI=2.134716462236445 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=36
+PRECISION N=1 docker RPS=600 runs=36 P95_CI=2.0916880383016627 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=37
+PRECISION N=1 docker RPS=600 runs=37 P95_CI=2.0747087106603055 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=38
+PRECISION N=1 docker RPS=600 runs=38 P95_CI=2.0203908726936906 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=39
+PRECISION N=1 docker RPS=600 runs=39 P95_CI=1.9902705757517791 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=40
+PRECISION N=1 docker RPS=600 runs=40 P95_CI=1.9529445121425661 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=41
+PRECISION N=1 docker RPS=600 runs=41 P95_CI=1.9166205524159188 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=42
+PRECISION N=1 docker RPS=600 runs=42 P95_CI=1.87649221841634 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=43
+PRECISION N=1 docker RPS=600 runs=43 P95_CI=1.842592505838792 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=44
+PRECISION N=1 docker RPS=600 runs=44 P95_CI=1.8331219915683317 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=45
+PRECISION N=1 docker RPS=600 runs=45 P95_CI=1.828544559705079 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=46
+PRECISION N=1 docker RPS=600 runs=46 P95_CI=1.7999456595506012 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=47
+PRECISION N=1 docker RPS=600 runs=47 P95_CI=1.7602344800436163 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=48
+PRECISION N=1 docker RPS=600 runs=48 P95_CI=1.7221477160445173 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=49
+PRECISION N=1 docker RPS=600 runs=49 P95_CI=1.730194284524499 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=50
+PRECISION N=1 docker RPS=600 runs=50 P95_CI=1.7035858542371178 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=51
+PRECISION N=1 docker RPS=600 runs=51 P95_CI=1.6713841041658575 accepted=False
+RUN rf_trees_100 docker N=1 RPS=600 REP=52
+PRECISION N=1 docker RPS=600 runs=52 P95_CI=1.6388484794322702 accepted=True
+RUN rf_trees_100 docker N=1 RPS=2400 REP=1
+PRECISION N=1 docker RPS=2400 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=2
+PRECISION N=1 docker RPS=2400 runs=2 P95_CI=23.215595262955162 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=3
+PRECISION N=1 docker RPS=2400 runs=3 P95_CI=5.094314583353805 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=4
+PRECISION N=1 docker RPS=2400 runs=4 P95_CI=5.317387050986292 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=5
+PRECISION N=1 docker RPS=2400 runs=5 P95_CI=3.8705437441595794 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=6
+PRECISION N=1 docker RPS=2400 runs=6 P95_CI=2.925916358156367 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=7
+PRECISION N=1 docker RPS=2400 runs=7 P95_CI=2.486655899246527 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=8
+PRECISION N=1 docker RPS=2400 runs=8 P95_CI=2.304261247027509 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=9
+PRECISION N=1 docker RPS=2400 runs=9 P95_CI=2.1545591295653828 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=10
+PRECISION N=1 docker RPS=2400 runs=10 P95_CI=1.9091983410821283 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=11
+PRECISION N=1 docker RPS=2400 runs=11 P95_CI=1.7806182778304127 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=12
+PRECISION N=1 docker RPS=2400 runs=12 P95_CI=1.6092483111263842 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=13
+PRECISION N=1 docker RPS=2400 runs=13 P95_CI=1.4750685397815693 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=14
+PRECISION N=1 docker RPS=2400 runs=14 P95_CI=1.7092738734689827 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=15
+PRECISION N=1 docker RPS=2400 runs=15 P95_CI=1.7492620866907092 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=16
+PRECISION N=1 docker RPS=2400 runs=16 P95_CI=1.6326588760344007 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=17
+PRECISION N=1 docker RPS=2400 runs=17 P95_CI=1.5659659081836208 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=18
+PRECISION N=1 docker RPS=2400 runs=18 P95_CI=1.5410167625536395 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=19
+PRECISION N=1 docker RPS=2400 runs=19 P95_CI=1.5386010772455476 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=20
+PRECISION N=1 docker RPS=2400 runs=20 P95_CI=1.4564218616809044 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=21
+PRECISION N=1 docker RPS=2400 runs=21 P95_CI=1.3808917525052642 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=22
+PRECISION N=1 docker RPS=2400 runs=22 P95_CI=1.3280252870526066 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=23
+PRECISION N=1 docker RPS=2400 runs=23 P95_CI=1.2696110779930119 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=24
+PRECISION N=1 docker RPS=2400 runs=24 P95_CI=1.218123587986959 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=25
+PRECISION N=1 docker RPS=2400 runs=25 P95_CI=1.174634702127649 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=26
+PRECISION N=1 docker RPS=2400 runs=26 P95_CI=1.12738520592688 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=27
+PRECISION N=1 docker RPS=2400 runs=27 P95_CI=1.0868461745340714 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=28
+PRECISION N=1 docker RPS=2400 runs=28 P95_CI=1.0455630594527987 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=29
+PRECISION N=1 docker RPS=2400 runs=29 P95_CI=1.0092487019908531 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=30
+PRECISION N=1 docker RPS=2400 runs=30 P95_CI=0.9735035581596303 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=31
+PRECISION N=1 docker RPS=2400 runs=31 P95_CI=0.9437057460968329 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=32
+PRECISION N=1 docker RPS=2400 runs=32 P95_CI=0.9144019926358529 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=33
+PRECISION N=1 docker RPS=2400 runs=33 P95_CI=0.9013917145937518 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=34
+PRECISION N=1 docker RPS=2400 runs=34 P95_CI=0.8779241077953854 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=35
+PRECISION N=1 docker RPS=2400 runs=35 P95_CI=0.8515418232614733 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=36
+PRECISION N=1 docker RPS=2400 runs=36 P95_CI=0.827527252541762 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=37
+PRECISION N=1 docker RPS=2400 runs=37 P95_CI=0.8203819369478805 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=38
+PRECISION N=1 docker RPS=2400 runs=38 P95_CI=0.808880682970695 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=39
+PRECISION N=1 docker RPS=2400 runs=39 P95_CI=0.7872547284799816 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=40
+PRECISION N=1 docker RPS=2400 runs=40 P95_CI=0.7725964177355624 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=41
+PRECISION N=1 docker RPS=2400 runs=41 P95_CI=0.7542688748807969 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=42
+PRECISION N=1 docker RPS=2400 runs=42 P95_CI=0.7390495440090793 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=43
+PRECISION N=1 docker RPS=2400 runs=43 P95_CI=0.7516713461072375 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=44
+PRECISION N=1 docker RPS=2400 runs=44 P95_CI=0.7448336655534608 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=45
+PRECISION N=1 docker RPS=2400 runs=45 P95_CI=0.7292765805619061 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=46
+PRECISION N=1 docker RPS=2400 runs=46 P95_CI=0.7164196033936986 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=47
+PRECISION N=1 docker RPS=2400 runs=47 P95_CI=0.7005999278574565 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=48
+PRECISION N=1 docker RPS=2400 runs=48 P95_CI=0.6867505868330701 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=49
+PRECISION N=1 docker RPS=2400 runs=49 P95_CI=0.6724054339667176 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=50
+PRECISION N=1 docker RPS=2400 runs=50 P95_CI=0.658851686031399 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=51
+PRECISION N=1 docker RPS=2400 runs=51 P95_CI=0.6482493348530597 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=52
+PRECISION N=1 docker RPS=2400 runs=52 P95_CI=0.6424660994850396 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=53
+PRECISION N=1 docker RPS=2400 runs=53 P95_CI=0.6367208258015535 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=54
+PRECISION N=1 docker RPS=2400 runs=54 P95_CI=0.6295830377720825 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=55
+PRECISION N=1 docker RPS=2400 runs=55 P95_CI=0.6177620888838865 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=56
+PRECISION N=1 docker RPS=2400 runs=56 P95_CI=0.6124261336383591 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=57
+PRECISION N=1 docker RPS=2400 runs=57 P95_CI=0.6018718667511485 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=58
+PRECISION N=1 docker RPS=2400 runs=58 P95_CI=0.5935124920825602 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=59
+PRECISION N=1 docker RPS=2400 runs=59 P95_CI=0.585664203982458 accepted=False
+RUN rf_trees_100 docker N=1 RPS=2400 REP=60
+PRECISION N=1 docker RPS=2400 runs=60 P95_CI=0.5761845820403084 accepted=False
+WP5 PROGRESS 6/18
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/trace_n20_rps100.json
+Requests: 1500
+Tenants: 20
+SHA-256: 51a43be72b6136497154f9379a47c5fbce7c76f1820884fb951e8dadbd0fa51a
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=1
+PRECISION N=20 wasmtime RPS=100 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=2
+PRECISION N=20 wasmtime RPS=100 runs=2 P95_CI=72.03632511215099 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=3
+PRECISION N=20 wasmtime RPS=100 runs=3 P95_CI=29.85984636099152 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=4
+PRECISION N=20 wasmtime RPS=100 runs=4 P95_CI=16.31296827654561 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=5
+PRECISION N=20 wasmtime RPS=100 runs=5 P95_CI=16.235493822994403 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=6
+PRECISION N=20 wasmtime RPS=100 runs=6 P95_CI=13.103630775610872 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=7
+PRECISION N=20 wasmtime RPS=100 runs=7 P95_CI=10.5668228048791 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=8
+PRECISION N=20 wasmtime RPS=100 runs=8 P95_CI=9.566714666856594 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=9
+PRECISION N=20 wasmtime RPS=100 runs=9 P95_CI=8.708856665741017 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=10
+PRECISION N=20 wasmtime RPS=100 runs=10 P95_CI=7.7263821135629325 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=11
+PRECISION N=20 wasmtime RPS=100 runs=11 P95_CI=7.0927282105523375 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=12
+PRECISION N=20 wasmtime RPS=100 runs=12 P95_CI=6.467419935031824 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=13
+PRECISION N=20 wasmtime RPS=100 runs=13 P95_CI=6.200960192433565 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=14
+PRECISION N=20 wasmtime RPS=100 runs=14 P95_CI=5.6909006777741 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=15
+PRECISION N=20 wasmtime RPS=100 runs=15 P95_CI=5.274595022706832 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=16
+PRECISION N=20 wasmtime RPS=100 runs=16 P95_CI=4.902339462431314 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=17
+PRECISION N=20 wasmtime RPS=100 runs=17 P95_CI=4.642495258689895 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=18
+PRECISION N=20 wasmtime RPS=100 runs=18 P95_CI=4.357854718873307 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=19
+PRECISION N=20 wasmtime RPS=100 runs=19 P95_CI=4.196842188112659 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=20
+PRECISION N=20 wasmtime RPS=100 runs=20 P95_CI=3.974080091765439 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=21
+PRECISION N=20 wasmtime RPS=100 runs=21 P95_CI=3.7746092023771016 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=22
+PRECISION N=20 wasmtime RPS=100 runs=22 P95_CI=3.6001109712033466 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=23
+PRECISION N=20 wasmtime RPS=100 runs=23 P95_CI=3.43300100137876 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=24
+PRECISION N=20 wasmtime RPS=100 runs=24 P95_CI=3.332708398764605 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=25
+PRECISION N=20 wasmtime RPS=100 runs=25 P95_CI=3.188898261263709 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=26
+PRECISION N=20 wasmtime RPS=100 runs=26 P95_CI=3.060148487035764 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=27
+PRECISION N=20 wasmtime RPS=100 runs=27 P95_CI=2.939857866607374 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=28
+PRECISION N=20 wasmtime RPS=100 runs=28 P95_CI=2.838158262450108 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=29
+PRECISION N=20 wasmtime RPS=100 runs=29 P95_CI=2.8447443095063383 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=30
+PRECISION N=20 wasmtime RPS=100 runs=30 P95_CI=2.7470509062007293 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=31
+PRECISION N=20 wasmtime RPS=100 runs=31 P95_CI=2.6626533999068007 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=32
+PRECISION N=20 wasmtime RPS=100 runs=32 P95_CI=2.5745141319446883 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=33
+PRECISION N=20 wasmtime RPS=100 runs=33 P95_CI=2.49208365655004 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=34
+PRECISION N=20 wasmtime RPS=100 runs=34 P95_CI=2.41774819140335 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=35
+PRECISION N=20 wasmtime RPS=100 runs=35 P95_CI=2.346685066189951 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=36
+PRECISION N=20 wasmtime RPS=100 runs=36 P95_CI=2.2784730863250804 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=37
+PRECISION N=20 wasmtime RPS=100 runs=37 P95_CI=2.2141140741137315 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=38
+PRECISION N=20 wasmtime RPS=100 runs=38 P95_CI=2.1547168153649165 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=39
+PRECISION N=20 wasmtime RPS=100 runs=39 P95_CI=2.099270648626746 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=40
+PRECISION N=20 wasmtime RPS=100 runs=40 P95_CI=2.050647403323778 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=100 REP=41
+PRECISION N=20 wasmtime RPS=100 runs=41 P95_CI=1.9988295184044158 accepted=True
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/trace_n20_rps600.json
+Requests: 9000
+Tenants: 20
+SHA-256: 350dfe22315ef650deff6983fb3753a9152569191b334196bf8101c5acab23b3
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=1
+PRECISION N=20 wasmtime RPS=600 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=2
+PRECISION N=20 wasmtime RPS=600 runs=2 P95_CI=22.282928371880068 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=3
+PRECISION N=20 wasmtime RPS=600 runs=3 P95_CI=9.932582708058671 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=4
+PRECISION N=20 wasmtime RPS=600 runs=4 P95_CI=9.565509803012821 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=5
+PRECISION N=20 wasmtime RPS=600 runs=5 P95_CI=6.852035832811345 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=6
+PRECISION N=20 wasmtime RPS=600 runs=6 P95_CI=5.21811259913521 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=7
+PRECISION N=20 wasmtime RPS=600 runs=7 P95_CI=4.454495996375685 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=8
+PRECISION N=20 wasmtime RPS=600 runs=8 P95_CI=3.7574057488557107 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=9
+PRECISION N=20 wasmtime RPS=600 runs=9 P95_CI=3.278873774269451 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=10
+PRECISION N=20 wasmtime RPS=600 runs=10 P95_CI=2.8860035717304853 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=11
+PRECISION N=20 wasmtime RPS=600 runs=11 P95_CI=3.3900314770516995 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=12
+PRECISION N=20 wasmtime RPS=600 runs=12 P95_CI=3.1206344152254735 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=13
+PRECISION N=20 wasmtime RPS=600 runs=13 P95_CI=2.89900431544535 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=14
+PRECISION N=20 wasmtime RPS=600 runs=14 P95_CI=2.661889117963966 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=15
+PRECISION N=20 wasmtime RPS=600 runs=15 P95_CI=2.5340983590537545 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=16
+PRECISION N=20 wasmtime RPS=600 runs=16 P95_CI=2.384395132989162 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=17
+PRECISION N=20 wasmtime RPS=600 runs=17 P95_CI=2.728948135949433 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=18
+PRECISION N=20 wasmtime RPS=600 runs=18 P95_CI=2.873397293461074 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=19
+PRECISION N=20 wasmtime RPS=600 runs=19 P95_CI=2.710203429985664 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=20
+PRECISION N=20 wasmtime RPS=600 runs=20 P95_CI=2.571968525926603 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=21
+PRECISION N=20 wasmtime RPS=600 runs=21 P95_CI=2.4670484691310843 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=22
+PRECISION N=20 wasmtime RPS=600 runs=22 P95_CI=2.5019298660504523 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=23
+PRECISION N=20 wasmtime RPS=600 runs=23 P95_CI=2.4012513568050626 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=24
+PRECISION N=20 wasmtime RPS=600 runs=24 P95_CI=2.3300939396526092 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=25
+PRECISION N=20 wasmtime RPS=600 runs=25 P95_CI=2.2327005335591092 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=26
+PRECISION N=20 wasmtime RPS=600 runs=26 P95_CI=2.291246103600283 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=27
+PRECISION N=20 wasmtime RPS=600 runs=27 P95_CI=2.2164240958850656 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=28
+PRECISION N=20 wasmtime RPS=600 runs=28 P95_CI=2.1359660978337587 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=29
+PRECISION N=20 wasmtime RPS=600 runs=29 P95_CI=2.079051212256584 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=30
+PRECISION N=20 wasmtime RPS=600 runs=30 P95_CI=2.0145727838658223 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=31
+PRECISION N=20 wasmtime RPS=600 runs=31 P95_CI=2.0398380194312713 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=32
+PRECISION N=20 wasmtime RPS=600 runs=32 P95_CI=1.9788866237526805 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=33
+PRECISION N=20 wasmtime RPS=600 runs=33 P95_CI=2.0260379502042913 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=34
+PRECISION N=20 wasmtime RPS=600 runs=34 P95_CI=1.96341849617926 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=35
+PRECISION N=20 wasmtime RPS=600 runs=35 P95_CI=1.9158923132246501 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=36
+PRECISION N=20 wasmtime RPS=600 runs=36 P95_CI=1.8600246390302662 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=37
+PRECISION N=20 wasmtime RPS=600 runs=37 P95_CI=1.8326275439555273 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=38
+PRECISION N=20 wasmtime RPS=600 runs=38 P95_CI=1.805063117788291 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=39
+PRECISION N=20 wasmtime RPS=600 runs=39 P95_CI=1.7646180812041092 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=40
+PRECISION N=20 wasmtime RPS=600 runs=40 P95_CI=1.7959620364174809 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=41
+PRECISION N=20 wasmtime RPS=600 runs=41 P95_CI=1.7758897895790493 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=42
+PRECISION N=20 wasmtime RPS=600 runs=42 P95_CI=1.7499899832020505 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=600 REP=43
+PRECISION N=20 wasmtime RPS=600 runs=43 P95_CI=1.7363074902203923 accepted=True
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/trace_n20_rps2400.json
+Requests: 36000
+Tenants: 20
+SHA-256: 88859dc458a4d66f1b2cb3875c67c2edf6a271dd74a4d04a68c801ec479e4753
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=1
+PRECISION N=20 wasmtime RPS=2400 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=2
+PRECISION N=20 wasmtime RPS=2400 runs=2 P95_CI=0.6326713869674996 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=3
+PRECISION N=20 wasmtime RPS=2400 runs=3 P95_CI=2.145701054848241 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=4
+PRECISION N=20 wasmtime RPS=2400 runs=4 P95_CI=1.7039752834394388 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=5
+PRECISION N=20 wasmtime RPS=2400 runs=5 P95_CI=1.1518039640948923 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=6
+PRECISION N=20 wasmtime RPS=2400 runs=6 P95_CI=1.2391560765682894 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=7
+PRECISION N=20 wasmtime RPS=2400 runs=7 P95_CI=1.0654365023888586 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=8
+PRECISION N=20 wasmtime RPS=2400 runs=8 P95_CI=1.135966688904242 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=9
+PRECISION N=20 wasmtime RPS=2400 runs=9 P95_CI=0.9849138721417987 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=10
+PRECISION N=20 wasmtime RPS=2400 runs=10 P95_CI=0.9198524868598068 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=11
+PRECISION N=20 wasmtime RPS=2400 runs=11 P95_CI=0.851585592215702 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=12
+PRECISION N=20 wasmtime RPS=2400 runs=12 P95_CI=0.8015131969357464 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=13
+PRECISION N=20 wasmtime RPS=2400 runs=13 P95_CI=0.8464269322380716 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=14
+PRECISION N=20 wasmtime RPS=2400 runs=14 P95_CI=0.7801995634928686 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=15
+PRECISION N=20 wasmtime RPS=2400 runs=15 P95_CI=0.7531250486289939 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=16
+PRECISION N=20 wasmtime RPS=2400 runs=16 P95_CI=0.7844855424209508 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=17
+PRECISION N=20 wasmtime RPS=2400 runs=17 P95_CI=0.733049866748757 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=18
+PRECISION N=20 wasmtime RPS=2400 runs=18 P95_CI=0.7071385493701279 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=19
+PRECISION N=20 wasmtime RPS=2400 runs=19 P95_CI=0.7161884757659269 accepted=False
+RUN rf_trees_100 wasmtime N=20 RPS=2400 REP=20
+PRECISION N=20 wasmtime RPS=2400 runs=20 P95_CI=0.6983423228096445 accepted=True
+WP5 PROGRESS 9/18
+RUN rf_trees_100 docker N=20 RPS=100 REP=1
+PRECISION N=20 docker RPS=100 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=2
+PRECISION N=20 docker RPS=100 runs=2 P95_CI=44.66933946772262 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=3
+PRECISION N=20 docker RPS=100 runs=3 P95_CI=24.04853856529165 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=4
+PRECISION N=20 docker RPS=100 runs=4 P95_CI=12.87540217049438 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=5
+PRECISION N=20 docker RPS=100 runs=5 P95_CI=9.342201937191891 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=6
+PRECISION N=20 docker RPS=100 runs=6 P95_CI=7.319871873190249 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=7
+PRECISION N=20 docker RPS=100 runs=7 P95_CI=6.635489009350309 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=8
+PRECISION N=20 docker RPS=100 runs=8 P95_CI=5.734084653387242 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=9
+PRECISION N=20 docker RPS=100 runs=9 P95_CI=5.0812951999158145 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=10
+PRECISION N=20 docker RPS=100 runs=10 P95_CI=4.674920868571428 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=11
+PRECISION N=20 docker RPS=100 runs=11 P95_CI=5.137342487086886 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=12
+PRECISION N=20 docker RPS=100 runs=12 P95_CI=4.6342037817696395 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=13
+PRECISION N=20 docker RPS=100 runs=13 P95_CI=4.239629007212968 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=14
+PRECISION N=20 docker RPS=100 runs=14 P95_CI=3.9194488284620292 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=15
+PRECISION N=20 docker RPS=100 runs=15 P95_CI=3.64473386926064 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=16
+PRECISION N=20 docker RPS=100 runs=16 P95_CI=3.4071569135934356 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=17
+PRECISION N=20 docker RPS=100 runs=17 P95_CI=3.336257106520291 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=18
+PRECISION N=20 docker RPS=100 runs=18 P95_CI=3.2897309754553707 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=19
+PRECISION N=20 docker RPS=100 runs=19 P95_CI=3.1060471738299835 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=20
+PRECISION N=20 docker RPS=100 runs=20 P95_CI=3.3198320127328924 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=21
+PRECISION N=20 docker RPS=100 runs=21 P95_CI=3.2501605283024704 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=22
+PRECISION N=20 docker RPS=100 runs=22 P95_CI=3.109582803069448 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=23
+PRECISION N=20 docker RPS=100 runs=23 P95_CI=3.0242820354771762 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=24
+PRECISION N=20 docker RPS=100 runs=24 P95_CI=2.9370962397913756 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=25
+PRECISION N=20 docker RPS=100 runs=25 P95_CI=2.9179475158588 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=26
+PRECISION N=20 docker RPS=100 runs=26 P95_CI=2.7982191761740696 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=27
+PRECISION N=20 docker RPS=100 runs=27 P95_CI=2.6957520196432276 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=28
+PRECISION N=20 docker RPS=100 runs=28 P95_CI=2.6708976157203446 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=29
+PRECISION N=20 docker RPS=100 runs=29 P95_CI=2.5904115349236987 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=30
+PRECISION N=20 docker RPS=100 runs=30 P95_CI=2.5018688101015782 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=31
+PRECISION N=20 docker RPS=100 runs=31 P95_CI=2.4238783533055908 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=32
+PRECISION N=20 docker RPS=100 runs=32 P95_CI=2.3700773144283356 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=33
+PRECISION N=20 docker RPS=100 runs=33 P95_CI=2.3585642367746678 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=34
+PRECISION N=20 docker RPS=100 runs=34 P95_CI=2.3044786246916917 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=35
+PRECISION N=20 docker RPS=100 runs=35 P95_CI=2.235037216340828 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=36
+PRECISION N=20 docker RPS=100 runs=36 P95_CI=2.1722209680421924 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=37
+PRECISION N=20 docker RPS=100 runs=37 P95_CI=2.124801193863765 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=38
+PRECISION N=20 docker RPS=100 runs=38 P95_CI=2.0856412159676063 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=39
+PRECISION N=20 docker RPS=100 runs=39 P95_CI=2.231559522878496 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=40
+PRECISION N=20 docker RPS=100 runs=40 P95_CI=2.179419044590721 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=41
+PRECISION N=20 docker RPS=100 runs=41 P95_CI=2.1360883137683913 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=42
+PRECISION N=20 docker RPS=100 runs=42 P95_CI=2.097776493370315 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=43
+PRECISION N=20 docker RPS=100 runs=43 P95_CI=2.072866678257483 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=44
+PRECISION N=20 docker RPS=100 runs=44 P95_CI=2.0573306706934167 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=45
+PRECISION N=20 docker RPS=100 runs=45 P95_CI=2.106365651913891 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=46
+PRECISION N=20 docker RPS=100 runs=46 P95_CI=2.1984682899257755 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=47
+PRECISION N=20 docker RPS=100 runs=47 P95_CI=2.1615149169518846 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=48
+PRECISION N=20 docker RPS=100 runs=48 P95_CI=2.1158013891304055 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=49
+PRECISION N=20 docker RPS=100 runs=49 P95_CI=2.164439412430396 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=50
+PRECISION N=20 docker RPS=100 runs=50 P95_CI=2.1301705625517093 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=51
+PRECISION N=20 docker RPS=100 runs=51 P95_CI=2.0900224011336794 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=52
+PRECISION N=20 docker RPS=100 runs=52 P95_CI=2.0524866935488637 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=53
+PRECISION N=20 docker RPS=100 runs=53 P95_CI=2.0140183648362138 accepted=False
+RUN rf_trees_100 docker N=20 RPS=100 REP=54
+PRECISION N=20 docker RPS=100 runs=54 P95_CI=1.9797155141509324 accepted=True
+RUN rf_trees_100 docker N=20 RPS=600 REP=1
+PRECISION N=20 docker RPS=600 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=2
+PRECISION N=20 docker RPS=600 runs=2 P95_CI=43.3234519783009 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=3
+PRECISION N=20 docker RPS=600 runs=3 P95_CI=10.852458735507883 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=4
+PRECISION N=20 docker RPS=600 runs=4 P95_CI=5.700308720607554 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=5
+PRECISION N=20 docker RPS=600 runs=5 P95_CI=5.435967339301254 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=6
+PRECISION N=20 docker RPS=600 runs=6 P95_CI=4.111489136561346 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=7
+PRECISION N=20 docker RPS=600 runs=7 P95_CI=3.4220050826107746 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=8
+PRECISION N=20 docker RPS=600 runs=8 P95_CI=3.1493532164028366 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=9
+PRECISION N=20 docker RPS=600 runs=9 P95_CI=2.898274246373553 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=10
+PRECISION N=20 docker RPS=600 runs=10 P95_CI=2.543291837291648 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=11
+PRECISION N=20 docker RPS=600 runs=11 P95_CI=2.594225332746766 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=12
+PRECISION N=20 docker RPS=600 runs=12 P95_CI=2.5085370186867655 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=13
+PRECISION N=20 docker RPS=600 runs=13 P95_CI=2.4732831646629414 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=14
+PRECISION N=20 docker RPS=600 runs=14 P95_CI=2.272670811144851 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=15
+PRECISION N=20 docker RPS=600 runs=15 P95_CI=2.1024911427448143 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=16
+PRECISION N=20 docker RPS=600 runs=16 P95_CI=2.0929501576633043 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=17
+PRECISION N=20 docker RPS=600 runs=17 P95_CI=2.042573782112122 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=18
+PRECISION N=20 docker RPS=600 runs=18 P95_CI=1.923094942848218 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=19
+PRECISION N=20 docker RPS=600 runs=19 P95_CI=1.8889299531061439 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=20
+PRECISION N=20 docker RPS=600 runs=20 P95_CI=1.9603663777013323 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=21
+PRECISION N=20 docker RPS=600 runs=21 P95_CI=1.864378687337766 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=22
+PRECISION N=20 docker RPS=600 runs=22 P95_CI=1.7813927662339435 accepted=False
+RUN rf_trees_100 docker N=20 RPS=600 REP=23
+PRECISION N=20 docker RPS=600 runs=23 P95_CI=1.7303268489106785 accepted=True
+RUN rf_trees_100 docker N=20 RPS=2400 REP=1
+PRECISION N=20 docker RPS=2400 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=2
+PRECISION N=20 docker RPS=2400 runs=2 P95_CI=4.788350278210836 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=3
+PRECISION N=20 docker RPS=2400 runs=3 P95_CI=3.0017498208303213 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=4
+PRECISION N=20 docker RPS=2400 runs=4 P95_CI=1.5869305927776145 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=5
+PRECISION N=20 docker RPS=2400 runs=5 P95_CI=1.8700093978010854 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=6
+PRECISION N=20 docker RPS=2400 runs=6 P95_CI=1.5612761251925995 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=7
+PRECISION N=20 docker RPS=2400 runs=7 P95_CI=1.2928167798470571 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=8
+PRECISION N=20 docker RPS=2400 runs=8 P95_CI=1.2017715239518183 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=9
+PRECISION N=20 docker RPS=2400 runs=9 P95_CI=1.0420590628189752 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=10
+PRECISION N=20 docker RPS=2400 runs=10 P95_CI=0.9892231866304356 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=11
+PRECISION N=20 docker RPS=2400 runs=11 P95_CI=0.9555037966982942 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=12
+PRECISION N=20 docker RPS=2400 runs=12 P95_CI=0.8934114871280012 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=13
+PRECISION N=20 docker RPS=2400 runs=13 P95_CI=0.8141945629342279 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=14
+PRECISION N=20 docker RPS=2400 runs=14 P95_CI=0.7619086703016191 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=15
+PRECISION N=20 docker RPS=2400 runs=15 P95_CI=0.7190514350776464 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=16
+PRECISION N=20 docker RPS=2400 runs=16 P95_CI=0.6718394198695437 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=17
+PRECISION N=20 docker RPS=2400 runs=17 P95_CI=0.6601136942715679 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=18
+PRECISION N=20 docker RPS=2400 runs=18 P95_CI=0.6368050966912951 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=19
+PRECISION N=20 docker RPS=2400 runs=19 P95_CI=0.624043565714488 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=20
+PRECISION N=20 docker RPS=2400 runs=20 P95_CI=0.5898215262843305 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=21
+PRECISION N=20 docker RPS=2400 runs=21 P95_CI=0.5906729709079391 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=22
+PRECISION N=20 docker RPS=2400 runs=22 P95_CI=0.5808027863406368 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=23
+PRECISION N=20 docker RPS=2400 runs=23 P95_CI=0.554704656890181 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=24
+PRECISION N=20 docker RPS=2400 runs=24 P95_CI=0.5497712533250106 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=25
+PRECISION N=20 docker RPS=2400 runs=25 P95_CI=0.5457134016911018 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=26
+PRECISION N=20 docker RPS=2400 runs=26 P95_CI=0.542585749076571 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=27
+PRECISION N=20 docker RPS=2400 runs=27 P95_CI=0.5607887648656932 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=28
+PRECISION N=20 docker RPS=2400 runs=28 P95_CI=0.5410064540214743 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=29
+PRECISION N=20 docker RPS=2400 runs=29 P95_CI=0.5213922486271582 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=30
+PRECISION N=20 docker RPS=2400 runs=30 P95_CI=0.5036536690414181 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=31
+PRECISION N=20 docker RPS=2400 runs=31 P95_CI=0.7499944266289889 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=32
+PRECISION N=20 docker RPS=2400 runs=32 P95_CI=0.76710821203283 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=33
+PRECISION N=20 docker RPS=2400 runs=33 P95_CI=0.746843879033929 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=34
+PRECISION N=20 docker RPS=2400 runs=34 P95_CI=0.7458309337975578 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=35
+PRECISION N=20 docker RPS=2400 runs=35 P95_CI=0.7283702043529445 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=36
+PRECISION N=20 docker RPS=2400 runs=36 P95_CI=0.7554459444562218 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=37
+PRECISION N=20 docker RPS=2400 runs=37 P95_CI=0.7604899449766895 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=38
+PRECISION N=20 docker RPS=2400 runs=38 P95_CI=0.7399630805313319 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=39
+PRECISION N=20 docker RPS=2400 runs=39 P95_CI=0.7246464480468123 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=40
+PRECISION N=20 docker RPS=2400 runs=40 P95_CI=0.7062935759195259 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=41
+PRECISION N=20 docker RPS=2400 runs=41 P95_CI=0.6960667937227809 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=42
+PRECISION N=20 docker RPS=2400 runs=42 P95_CI=0.6822699816589228 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=43
+PRECISION N=20 docker RPS=2400 runs=43 P95_CI=0.6914608453760515 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=44
+PRECISION N=20 docker RPS=2400 runs=44 P95_CI=0.7067277867645515 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=45
+PRECISION N=20 docker RPS=2400 runs=45 P95_CI=0.6906050704425712 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=46
+PRECISION N=20 docker RPS=2400 runs=46 P95_CI=0.684918839150068 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=47
+PRECISION N=20 docker RPS=2400 runs=47 P95_CI=0.6759446255059609 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=48
+PRECISION N=20 docker RPS=2400 runs=48 P95_CI=0.6695100928960682 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=49
+PRECISION N=20 docker RPS=2400 runs=49 P95_CI=0.6576868733224521 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=50
+PRECISION N=20 docker RPS=2400 runs=50 P95_CI=0.6454771488964061 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=51
+PRECISION N=20 docker RPS=2400 runs=51 P95_CI=0.6344080076906283 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=52
+PRECISION N=20 docker RPS=2400 runs=52 P95_CI=0.621793645518721 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=53
+PRECISION N=20 docker RPS=2400 runs=53 P95_CI=0.6749999760544224 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=54
+PRECISION N=20 docker RPS=2400 runs=54 P95_CI=0.6855180021075619 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=55
+PRECISION N=20 docker RPS=2400 runs=55 P95_CI=0.6729642915617393 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=56
+PRECISION N=20 docker RPS=2400 runs=56 P95_CI=0.6680554948862569 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=57
+PRECISION N=20 docker RPS=2400 runs=57 P95_CI=0.6559760346428529 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=58
+PRECISION N=20 docker RPS=2400 runs=58 P95_CI=0.6452169302324434 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=59
+PRECISION N=20 docker RPS=2400 runs=59 P95_CI=0.6385230977626412 accepted=False
+RUN rf_trees_100 docker N=20 RPS=2400 REP=60
+PRECISION N=20 docker RPS=2400 runs=60 P95_CI=0.6350833065927235 accepted=False
+WP5 PROGRESS 12/18
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/trace_n200_rps100.json
+Requests: 1500
+Tenants: 200
+SHA-256: 0bdf2eb6d21784b617821f49f08aaeb5959dc1f96e924606b4771846ad8a3ff5
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=1
+PRECISION N=200 wasmtime RPS=100 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=2
+PRECISION N=200 wasmtime RPS=100 runs=2 P95_CI=232.9658781632047 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=3
+PRECISION N=200 wasmtime RPS=100 runs=3 P95_CI=48.422202811914815 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=4
+PRECISION N=200 wasmtime RPS=100 runs=4 P95_CI=25.571403657166904 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=5
+PRECISION N=200 wasmtime RPS=100 runs=5 P95_CI=17.650958605480945 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=6
+PRECISION N=200 wasmtime RPS=100 runs=6 P95_CI=13.357110795581105 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=7
+PRECISION N=200 wasmtime RPS=100 runs=7 P95_CI=12.169161867542144 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=8
+PRECISION N=200 wasmtime RPS=100 runs=8 P95_CI=10.339939760258348 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=9
+PRECISION N=200 wasmtime RPS=100 runs=9 P95_CI=9.10549655510592 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=10
+PRECISION N=200 wasmtime RPS=100 runs=10 P95_CI=8.046058501026145 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=11
+PRECISION N=200 wasmtime RPS=100 runs=11 P95_CI=7.165692915257965 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=12
+PRECISION N=200 wasmtime RPS=100 runs=12 P95_CI=6.508000179774918 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=13
+PRECISION N=200 wasmtime RPS=100 runs=13 P95_CI=5.969666995122971 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=14
+PRECISION N=200 wasmtime RPS=100 runs=14 P95_CI=5.5103224505205946 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=15
+PRECISION N=200 wasmtime RPS=100 runs=15 P95_CI=5.158445548550175 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=16
+PRECISION N=200 wasmtime RPS=100 runs=16 P95_CI=4.885445502863341 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=17
+PRECISION N=200 wasmtime RPS=100 runs=17 P95_CI=4.671328151896636 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=18
+PRECISION N=200 wasmtime RPS=100 runs=18 P95_CI=4.4407111647104776 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=19
+PRECISION N=200 wasmtime RPS=100 runs=19 P95_CI=4.193488474884833 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=20
+PRECISION N=200 wasmtime RPS=100 runs=20 P95_CI=3.96495518980482 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=21
+PRECISION N=200 wasmtime RPS=100 runs=21 P95_CI=3.773707642180601 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=22
+PRECISION N=200 wasmtime RPS=100 runs=22 P95_CI=3.611409229541545 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=23
+PRECISION N=200 wasmtime RPS=100 runs=23 P95_CI=4.262740203271295 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=24
+PRECISION N=200 wasmtime RPS=100 runs=24 P95_CI=4.070286512449531 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=25
+PRECISION N=200 wasmtime RPS=100 runs=25 P95_CI=3.8949524072723123 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=26
+PRECISION N=200 wasmtime RPS=100 runs=26 P95_CI=3.748688325672349 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=27
+PRECISION N=200 wasmtime RPS=100 runs=27 P95_CI=3.60052941246507 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=28
+PRECISION N=200 wasmtime RPS=100 runs=28 P95_CI=3.4632344402505253 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=29
+PRECISION N=200 wasmtime RPS=100 runs=29 P95_CI=3.354588351033993 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=30
+PRECISION N=200 wasmtime RPS=100 runs=30 P95_CI=3.249571527908642 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=31
+PRECISION N=200 wasmtime RPS=100 runs=31 P95_CI=3.14738453590137 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=32
+PRECISION N=200 wasmtime RPS=100 runs=32 P95_CI=3.043222979202521 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=33
+PRECISION N=200 wasmtime RPS=100 runs=33 P95_CI=2.9528257399881253 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=34
+PRECISION N=200 wasmtime RPS=100 runs=34 P95_CI=2.8955602938610654 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=35
+PRECISION N=200 wasmtime RPS=100 runs=35 P95_CI=2.808331433433481 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=36
+PRECISION N=200 wasmtime RPS=100 runs=36 P95_CI=2.7522671114392327 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=37
+PRECISION N=200 wasmtime RPS=100 runs=37 P95_CI=2.701022687934133 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=38
+PRECISION N=200 wasmtime RPS=100 runs=38 P95_CI=2.698151265889555 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=39
+PRECISION N=200 wasmtime RPS=100 runs=39 P95_CI=2.625781786860707 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=40
+PRECISION N=200 wasmtime RPS=100 runs=40 P95_CI=2.5569379033371815 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=41
+PRECISION N=200 wasmtime RPS=100 runs=41 P95_CI=2.4942946050510697 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=42
+PRECISION N=200 wasmtime RPS=100 runs=42 P95_CI=2.4349594439376463 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=43
+PRECISION N=200 wasmtime RPS=100 runs=43 P95_CI=2.380930599531306 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=44
+PRECISION N=200 wasmtime RPS=100 runs=44 P95_CI=2.3273703595340405 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=45
+PRECISION N=200 wasmtime RPS=100 runs=45 P95_CI=2.2735167501419817 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=46
+PRECISION N=200 wasmtime RPS=100 runs=46 P95_CI=2.22361870655987 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=47
+PRECISION N=200 wasmtime RPS=100 runs=47 P95_CI=2.1834057324553116 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=48
+PRECISION N=200 wasmtime RPS=100 runs=48 P95_CI=2.1362526213679667 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=49
+PRECISION N=200 wasmtime RPS=100 runs=49 P95_CI=2.1011122824497286 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=50
+PRECISION N=200 wasmtime RPS=100 runs=50 P95_CI=2.061886752331723 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=51
+PRECISION N=200 wasmtime RPS=100 runs=51 P95_CI=2.0212133022123373 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=52
+PRECISION N=200 wasmtime RPS=100 runs=52 P95_CI=1.9814667564950414 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=53
+PRECISION N=200 wasmtime RPS=100 runs=53 P95_CI=1.957896078470186 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=54
+PRECISION N=200 wasmtime RPS=100 runs=54 P95_CI=1.926407401172067 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=55
+PRECISION N=200 wasmtime RPS=100 runs=55 P95_CI=1.9104541485911597 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=56
+PRECISION N=200 wasmtime RPS=100 runs=56 P95_CI=1.8760504702215972 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=100 REP=57
+PRECISION N=200 wasmtime RPS=100 runs=57 P95_CI=1.8420945641629207 accepted=True
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/trace_n200_rps600.json
+Requests: 9000
+Tenants: 200
+SHA-256: bb84e11182b317ceaebe9b8f4fafd492d399da240dc8b86feb3af72410620e28
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=1
+PRECISION N=200 wasmtime RPS=600 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=2
+PRECISION N=200 wasmtime RPS=600 runs=2 P95_CI=24.81125705922281 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=3
+PRECISION N=200 wasmtime RPS=600 runs=3 P95_CI=4.943856039504239 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=4
+PRECISION N=200 wasmtime RPS=600 runs=4 P95_CI=4.734852615155708 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=5
+PRECISION N=200 wasmtime RPS=600 runs=5 P95_CI=8.890535229567654 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=6
+PRECISION N=200 wasmtime RPS=600 runs=6 P95_CI=7.9056005445400475 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=7
+PRECISION N=200 wasmtime RPS=600 runs=7 P95_CI=6.358078830821031 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=8
+PRECISION N=200 wasmtime RPS=600 runs=8 P95_CI=5.98208656164965 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=9
+PRECISION N=200 wasmtime RPS=600 runs=9 P95_CI=5.389943659652056 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=10
+PRECISION N=200 wasmtime RPS=600 runs=10 P95_CI=4.751906619133285 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=11
+PRECISION N=200 wasmtime RPS=600 runs=11 P95_CI=4.653142838976342 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=12
+PRECISION N=200 wasmtime RPS=600 runs=12 P95_CI=4.416024117967423 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=13
+PRECISION N=200 wasmtime RPS=600 runs=13 P95_CI=4.113560779526086 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=14
+PRECISION N=200 wasmtime RPS=600 runs=14 P95_CI=3.8950158323909463 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=15
+PRECISION N=200 wasmtime RPS=600 runs=15 P95_CI=3.5994804957361564 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=16
+PRECISION N=200 wasmtime RPS=600 runs=16 P95_CI=3.3852557190427492 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=17
+PRECISION N=200 wasmtime RPS=600 runs=17 P95_CI=3.184611833781188 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=18
+PRECISION N=200 wasmtime RPS=600 runs=18 P95_CI=3.047621798358702 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=19
+PRECISION N=200 wasmtime RPS=600 runs=19 P95_CI=2.9084633116155283 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=20
+PRECISION N=200 wasmtime RPS=600 runs=20 P95_CI=2.7488013951480004 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=21
+PRECISION N=200 wasmtime RPS=600 runs=21 P95_CI=2.6908490809634973 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=22
+PRECISION N=200 wasmtime RPS=600 runs=22 P95_CI=2.7041736317542577 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=23
+PRECISION N=200 wasmtime RPS=600 runs=23 P95_CI=2.5810411695164914 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=24
+PRECISION N=200 wasmtime RPS=600 runs=24 P95_CI=2.520128484450581 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=25
+PRECISION N=200 wasmtime RPS=600 runs=25 P95_CI=2.6233137654282213 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=26
+PRECISION N=200 wasmtime RPS=600 runs=26 P95_CI=2.5190129668958328 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=27
+PRECISION N=200 wasmtime RPS=600 runs=27 P95_CI=2.437748181873688 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=28
+PRECISION N=200 wasmtime RPS=600 runs=28 P95_CI=2.360155776414683 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=29
+PRECISION N=200 wasmtime RPS=600 runs=29 P95_CI=2.2734859671108083 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=30
+PRECISION N=200 wasmtime RPS=600 runs=30 P95_CI=2.339477094387116 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=31
+PRECISION N=200 wasmtime RPS=600 runs=31 P95_CI=2.263448806821894 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=32
+PRECISION N=200 wasmtime RPS=600 runs=32 P95_CI=2.2082150858478835 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=33
+PRECISION N=200 wasmtime RPS=600 runs=33 P95_CI=2.141331978617211 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=34
+PRECISION N=200 wasmtime RPS=600 runs=34 P95_CI=2.145936587460116 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=35
+PRECISION N=200 wasmtime RPS=600 runs=35 P95_CI=2.1222881962574087 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=36
+PRECISION N=200 wasmtime RPS=600 runs=36 P95_CI=2.1228159282953785 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=37
+PRECISION N=200 wasmtime RPS=600 runs=37 P95_CI=2.0626723962079767 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=38
+PRECISION N=200 wasmtime RPS=600 runs=38 P95_CI=2.096755290578302 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=39
+PRECISION N=200 wasmtime RPS=600 runs=39 P95_CI=2.049246553983979 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=40
+PRECISION N=200 wasmtime RPS=600 runs=40 P95_CI=1.9955846754138233 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=41
+PRECISION N=200 wasmtime RPS=600 runs=41 P95_CI=1.9472227826037658 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=42
+PRECISION N=200 wasmtime RPS=600 runs=42 P95_CI=1.916041266718918 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=43
+PRECISION N=200 wasmtime RPS=600 runs=43 P95_CI=1.8734722520680316 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=44
+PRECISION N=200 wasmtime RPS=600 runs=44 P95_CI=1.8309699018180194 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=600 REP=45
+PRECISION N=200 wasmtime RPS=600 runs=45 P95_CI=1.7960585464976422 accepted=True
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp5_scheduler_v2/tenant_profiling/rf_trees_100/trace_n200_rps2400.json
+Requests: 36000
+Tenants: 200
+SHA-256: 4da799fa1d93fc9b2e2ba5c11c8d647d4d3a11dc0986452cefda0b852611afa0
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=1
+PRECISION N=200 wasmtime RPS=2400 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=2
+PRECISION N=200 wasmtime RPS=2400 runs=2 P95_CI=25.169706964960707 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=3
+PRECISION N=200 wasmtime RPS=2400 runs=3 P95_CI=4.943518724985202 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=4
+PRECISION N=200 wasmtime RPS=2400 runs=4 P95_CI=2.887867938827997 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=5
+PRECISION N=200 wasmtime RPS=2400 runs=5 P95_CI=1.9546581571367108 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=6
+PRECISION N=200 wasmtime RPS=2400 runs=6 P95_CI=1.5111655797771726 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=7
+PRECISION N=200 wasmtime RPS=2400 runs=7 P95_CI=1.7654818918616362 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=8
+PRECISION N=200 wasmtime RPS=2400 runs=8 P95_CI=1.5109983414266142 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=9
+PRECISION N=200 wasmtime RPS=2400 runs=9 P95_CI=1.3021258467443693 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=10
+PRECISION N=200 wasmtime RPS=2400 runs=10 P95_CI=1.224349540644744 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=11
+PRECISION N=200 wasmtime RPS=2400 runs=11 P95_CI=1.1298105256737225 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=12
+PRECISION N=200 wasmtime RPS=2400 runs=12 P95_CI=1.019519215159762 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=13
+PRECISION N=200 wasmtime RPS=2400 runs=13 P95_CI=0.9395681674829229 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=14
+PRECISION N=200 wasmtime RPS=2400 runs=14 P95_CI=0.8737692492342035 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=15
+PRECISION N=200 wasmtime RPS=2400 runs=15 P95_CI=0.8381596691147822 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=16
+PRECISION N=200 wasmtime RPS=2400 runs=16 P95_CI=0.800689086363491 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=17
+PRECISION N=200 wasmtime RPS=2400 runs=17 P95_CI=0.7856412239647079 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=18
+PRECISION N=200 wasmtime RPS=2400 runs=18 P95_CI=0.746014820604943 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=19
+PRECISION N=200 wasmtime RPS=2400 runs=19 P95_CI=0.7136312388375133 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=20
+PRECISION N=200 wasmtime RPS=2400 runs=20 P95_CI=0.6744631826212342 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=21
+PRECISION N=200 wasmtime RPS=2400 runs=21 P95_CI=0.6424122236085305 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=22
+PRECISION N=200 wasmtime RPS=2400 runs=22 P95_CI=0.6106849436979598 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=23
+PRECISION N=200 wasmtime RPS=2400 runs=23 P95_CI=0.6333750647216323 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=24
+PRECISION N=200 wasmtime RPS=2400 runs=24 P95_CI=0.6215373635327031 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=25
+PRECISION N=200 wasmtime RPS=2400 runs=25 P95_CI=0.6191437497511464 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=26
+PRECISION N=200 wasmtime RPS=2400 runs=26 P95_CI=0.6022984772479791 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=27
+PRECISION N=200 wasmtime RPS=2400 runs=27 P95_CI=0.5784732493847663 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=28
+PRECISION N=200 wasmtime RPS=2400 runs=28 P95_CI=0.5574842956915435 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=29
+PRECISION N=200 wasmtime RPS=2400 runs=29 P95_CI=0.5436753828615948 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=30
+PRECISION N=200 wasmtime RPS=2400 runs=30 P95_CI=0.5254719950764782 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=31
+PRECISION N=200 wasmtime RPS=2400 runs=31 P95_CI=0.5092279268759404 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=32
+PRECISION N=200 wasmtime RPS=2400 runs=32 P95_CI=0.519897397661318 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=33
+PRECISION N=200 wasmtime RPS=2400 runs=33 P95_CI=0.5050551917506862 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=34
+PRECISION N=200 wasmtime RPS=2400 runs=34 P95_CI=0.48950633107527136 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=35
+PRECISION N=200 wasmtime RPS=2400 runs=35 P95_CI=0.49218914325232616 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=36
+PRECISION N=200 wasmtime RPS=2400 runs=36 P95_CI=0.48999402951718835 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=37
+PRECISION N=200 wasmtime RPS=2400 runs=37 P95_CI=0.47724659883802334 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=38
+PRECISION N=200 wasmtime RPS=2400 runs=38 P95_CI=0.464645983870106 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=39
+PRECISION N=200 wasmtime RPS=2400 runs=39 P95_CI=0.45224816794601336 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=40
+PRECISION N=200 wasmtime RPS=2400 runs=40 P95_CI=0.45026729149833805 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=41
+PRECISION N=200 wasmtime RPS=2400 runs=41 P95_CI=0.45038505869426304 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=42
+PRECISION N=200 wasmtime RPS=2400 runs=42 P95_CI=0.44713924482805983 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=43
+PRECISION N=200 wasmtime RPS=2400 runs=43 P95_CI=0.44137297443767626 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=44
+PRECISION N=200 wasmtime RPS=2400 runs=44 P95_CI=0.4330913939989623 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=45
+PRECISION N=200 wasmtime RPS=2400 runs=45 P95_CI=0.42308159005769164 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=46
+PRECISION N=200 wasmtime RPS=2400 runs=46 P95_CI=0.41525922127191867 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=47
+PRECISION N=200 wasmtime RPS=2400 runs=47 P95_CI=0.4084602583910069 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=48
+PRECISION N=200 wasmtime RPS=2400 runs=48 P95_CI=0.409665238147961 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=49
+PRECISION N=200 wasmtime RPS=2400 runs=49 P95_CI=0.4019578263752939 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=50
+PRECISION N=200 wasmtime RPS=2400 runs=50 P95_CI=0.3982187823714247 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=51
+PRECISION N=200 wasmtime RPS=2400 runs=51 P95_CI=0.3907841145456358 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=52
+PRECISION N=200 wasmtime RPS=2400 runs=52 P95_CI=0.39087059658072704 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=53
+PRECISION N=200 wasmtime RPS=2400 runs=53 P95_CI=0.38368338585096873 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=54
+PRECISION N=200 wasmtime RPS=2400 runs=54 P95_CI=0.38658691512248106 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=55
+PRECISION N=200 wasmtime RPS=2400 runs=55 P95_CI=0.38266245709183166 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=56
+PRECISION N=200 wasmtime RPS=2400 runs=56 P95_CI=0.37581499121633005 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=57
+PRECISION N=200 wasmtime RPS=2400 runs=57 P95_CI=0.37711538750041057 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=58
+PRECISION N=200 wasmtime RPS=2400 runs=58 P95_CI=0.3704396818539345 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=59
+PRECISION N=200 wasmtime RPS=2400 runs=59 P95_CI=0.3642127912359623 accepted=False
+RUN rf_trees_100 wasmtime N=200 RPS=2400 REP=60
+PRECISION N=200 wasmtime RPS=2400 runs=60 P95_CI=0.35844827405569674 accepted=False
+WP5 PROGRESS 15/18
+RUN rf_trees_100 docker N=200 RPS=100 REP=1
+PRECISION N=200 docker RPS=100 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=2
+PRECISION N=200 docker RPS=100 runs=2 P95_CI=34.724712215940876 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=3
+PRECISION N=200 docker RPS=100 runs=3 P95_CI=13.431956385089284 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=4
+PRECISION N=200 docker RPS=100 runs=4 P95_CI=19.498150475312777 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=5
+PRECISION N=200 docker RPS=100 runs=5 P95_CI=19.70777438650822 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=6
+PRECISION N=200 docker RPS=100 runs=6 P95_CI=15.329171124106567 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=7
+PRECISION N=200 docker RPS=100 runs=7 P95_CI=12.642881630909763 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=8
+PRECISION N=200 docker RPS=100 runs=8 P95_CI=10.673275737238948 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=9
+PRECISION N=200 docker RPS=100 runs=9 P95_CI=10.149731712992317 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=10
+PRECISION N=200 docker RPS=100 runs=10 P95_CI=9.045119080072856 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=11
+PRECISION N=200 docker RPS=100 runs=11 P95_CI=8.714946497382972 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=12
+PRECISION N=200 docker RPS=100 runs=12 P95_CI=8.128871145344283 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=13
+PRECISION N=200 docker RPS=100 runs=13 P95_CI=7.538011141503858 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=14
+PRECISION N=200 docker RPS=100 runs=14 P95_CI=6.954906597931489 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=15
+PRECISION N=200 docker RPS=100 runs=15 P95_CI=6.5770429977018 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=16
+PRECISION N=200 docker RPS=100 runs=16 P95_CI=6.141815867795245 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=17
+PRECISION N=200 docker RPS=100 runs=17 P95_CI=5.73712720776714 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=18
+PRECISION N=200 docker RPS=100 runs=18 P95_CI=5.399257389816194 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=19
+PRECISION N=200 docker RPS=100 runs=19 P95_CI=5.134553851107581 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=20
+PRECISION N=200 docker RPS=100 runs=20 P95_CI=5.040412814665871 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=21
+PRECISION N=200 docker RPS=100 runs=21 P95_CI=4.789069399789601 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=22
+PRECISION N=200 docker RPS=100 runs=22 P95_CI=4.810249816885649 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=23
+PRECISION N=200 docker RPS=100 runs=23 P95_CI=4.680145377115817 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=24
+PRECISION N=200 docker RPS=100 runs=24 P95_CI=4.472204939521316 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=25
+PRECISION N=200 docker RPS=100 runs=25 P95_CI=4.626768355914493 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=26
+PRECISION N=200 docker RPS=100 runs=26 P95_CI=4.4818739653007675 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=27
+PRECISION N=200 docker RPS=100 runs=27 P95_CI=4.432493248076747 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=28
+PRECISION N=200 docker RPS=100 runs=28 P95_CI=4.26724478032271 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=29
+PRECISION N=200 docker RPS=100 runs=29 P95_CI=4.112873182003157 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=30
+PRECISION N=200 docker RPS=100 runs=30 P95_CI=3.966504891624677 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=31
+PRECISION N=200 docker RPS=100 runs=31 P95_CI=3.846552537385169 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=32
+PRECISION N=200 docker RPS=100 runs=32 P95_CI=3.7368375454252916 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=33
+PRECISION N=200 docker RPS=100 runs=33 P95_CI=3.622449327492365 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=34
+PRECISION N=200 docker RPS=100 runs=34 P95_CI=3.5113885896666623 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=35
+PRECISION N=200 docker RPS=100 runs=35 P95_CI=3.4646556452769945 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=36
+PRECISION N=200 docker RPS=100 runs=36 P95_CI=3.4795382786487177 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=37
+PRECISION N=200 docker RPS=100 runs=37 P95_CI=3.38259507478768 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=38
+PRECISION N=200 docker RPS=100 runs=38 P95_CI=3.3068128989236167 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=39
+PRECISION N=200 docker RPS=100 runs=39 P95_CI=3.349400229157694 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=40
+PRECISION N=200 docker RPS=100 runs=40 P95_CI=3.3008327219200737 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=41
+PRECISION N=200 docker RPS=100 runs=41 P95_CI=3.2389716998353064 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=42
+PRECISION N=200 docker RPS=100 runs=42 P95_CI=3.211817441734762 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=43
+PRECISION N=200 docker RPS=100 runs=43 P95_CI=3.1514407857050153 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=44
+PRECISION N=200 docker RPS=100 runs=44 P95_CI=3.0928962211174933 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=45
+PRECISION N=200 docker RPS=100 runs=45 P95_CI=3.0261014789859035 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=46
+PRECISION N=200 docker RPS=100 runs=46 P95_CI=2.957425061188234 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=47
+PRECISION N=200 docker RPS=100 runs=47 P95_CI=2.8917838484711367 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=48
+PRECISION N=200 docker RPS=100 runs=48 P95_CI=2.8308546715032796 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=49
+PRECISION N=200 docker RPS=100 runs=49 P95_CI=2.7764387151283647 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=50
+PRECISION N=200 docker RPS=100 runs=50 P95_CI=2.897463279253334 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=51
+PRECISION N=200 docker RPS=100 runs=51 P95_CI=2.8466223187616895 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=52
+PRECISION N=200 docker RPS=100 runs=52 P95_CI=2.8008479366861385 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=53
+PRECISION N=200 docker RPS=100 runs=53 P95_CI=2.8642184275685874 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=54
+PRECISION N=200 docker RPS=100 runs=54 P95_CI=2.818674854276529 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=55
+PRECISION N=200 docker RPS=100 runs=55 P95_CI=2.7720721218153224 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=56
+PRECISION N=200 docker RPS=100 runs=56 P95_CI=2.739008408703673 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=57
+PRECISION N=200 docker RPS=100 runs=57 P95_CI=2.6982954013795952 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=58
+PRECISION N=200 docker RPS=100 runs=58 P95_CI=2.6517388131971393 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=59
+PRECISION N=200 docker RPS=100 runs=59 P95_CI=2.6121691670481737 accepted=False
+RUN rf_trees_100 docker N=200 RPS=100 REP=60
+PRECISION N=200 docker RPS=100 runs=60 P95_CI=2.5685258893116445 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=1
+PRECISION N=200 docker RPS=600 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=2
+PRECISION N=200 docker RPS=600 runs=2 P95_CI=74.3830275854302 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=3
+PRECISION N=200 docker RPS=600 runs=3 P95_CI=15.195876235700668 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=4
+PRECISION N=200 docker RPS=600 runs=4 P95_CI=9.370408609303025 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=5
+PRECISION N=200 docker RPS=600 runs=5 P95_CI=6.343826030552981 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=6
+PRECISION N=200 docker RPS=600 runs=6 P95_CI=4.821278554504789 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=7
+PRECISION N=200 docker RPS=600 runs=7 P95_CI=3.8868034572266916 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=8
+PRECISION N=200 docker RPS=600 runs=8 P95_CI=3.3107161427273857 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=9
+PRECISION N=200 docker RPS=600 runs=9 P95_CI=3.0765913569808574 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=10
+PRECISION N=200 docker RPS=600 runs=10 P95_CI=2.7063529866737355 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=11
+PRECISION N=200 docker RPS=600 runs=11 P95_CI=2.412108873207739 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=12
+PRECISION N=200 docker RPS=600 runs=12 P95_CI=2.179499125936783 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=13
+PRECISION N=200 docker RPS=600 runs=13 P95_CI=2.4502839785270756 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=14
+PRECISION N=200 docker RPS=600 runs=14 P95_CI=2.3185973995954225 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=15
+PRECISION N=200 docker RPS=600 runs=15 P95_CI=2.5099914457035566 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=16
+PRECISION N=200 docker RPS=600 runs=16 P95_CI=2.3361053308608906 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=17
+PRECISION N=200 docker RPS=600 runs=17 P95_CI=2.564716927146584 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=18
+PRECISION N=200 docker RPS=600 runs=18 P95_CI=2.642782884832222 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=19
+PRECISION N=200 docker RPS=600 runs=19 P95_CI=2.4891354663930048 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=20
+PRECISION N=200 docker RPS=600 runs=20 P95_CI=2.680247005501675 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=21
+PRECISION N=200 docker RPS=600 runs=21 P95_CI=2.5431101926152584 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=22
+PRECISION N=200 docker RPS=600 runs=22 P95_CI=2.4650423361661957 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=23
+PRECISION N=200 docker RPS=600 runs=23 P95_CI=2.514360919136396 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=24
+PRECISION N=200 docker RPS=600 runs=24 P95_CI=2.550352283990252 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=25
+PRECISION N=200 docker RPS=600 runs=25 P95_CI=2.4602980288690426 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=26
+PRECISION N=200 docker RPS=600 runs=26 P95_CI=2.501971468050539 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=27
+PRECISION N=200 docker RPS=600 runs=27 P95_CI=2.40449089656819 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=28
+PRECISION N=200 docker RPS=600 runs=28 P95_CI=2.3606531847696934 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=29
+PRECISION N=200 docker RPS=600 runs=29 P95_CI=2.287362041124908 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=30
+PRECISION N=200 docker RPS=600 runs=30 P95_CI=2.22113468395738 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=31
+PRECISION N=200 docker RPS=600 runs=31 P95_CI=2.1511428140962514 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=32
+PRECISION N=200 docker RPS=600 runs=32 P95_CI=2.0970863555919825 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=33
+PRECISION N=200 docker RPS=600 runs=33 P95_CI=2.0547503370234317 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=34
+PRECISION N=200 docker RPS=600 runs=34 P95_CI=2.022564084834224 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=35
+PRECISION N=200 docker RPS=600 runs=35 P95_CI=1.9819892825587375 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=36
+PRECISION N=200 docker RPS=600 runs=36 P95_CI=1.926575083738341 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=37
+PRECISION N=200 docker RPS=600 runs=37 P95_CI=1.9318008147304153 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=38
+PRECISION N=200 docker RPS=600 runs=38 P95_CI=1.933752702004544 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=39
+PRECISION N=200 docker RPS=600 runs=39 P95_CI=1.88350966335223 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=40
+PRECISION N=200 docker RPS=600 runs=40 P95_CI=1.8797479257387146 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=41
+PRECISION N=200 docker RPS=600 runs=41 P95_CI=1.8411188253474333 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=42
+PRECISION N=200 docker RPS=600 runs=42 P95_CI=1.795697869587788 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=43
+PRECISION N=200 docker RPS=600 runs=43 P95_CI=1.7551488057877296 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=44
+PRECISION N=200 docker RPS=600 runs=44 P95_CI=1.7349842549298644 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=45
+PRECISION N=200 docker RPS=600 runs=45 P95_CI=1.6987693610697268 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=46
+PRECISION N=200 docker RPS=600 runs=46 P95_CI=1.6792694160490766 accepted=False
+RUN rf_trees_100 docker N=200 RPS=600 REP=47
+PRECISION N=200 docker RPS=600 runs=47 P95_CI=1.6494718136787665 accepted=True
+RUN rf_trees_100 docker N=200 RPS=2400 REP=1
+PRECISION N=200 docker RPS=2400 runs=1 P95_CI=None accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=2
+PRECISION N=200 docker RPS=2400 runs=2 P95_CI=33.1042136626764 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=3
+PRECISION N=200 docker RPS=2400 runs=3 P95_CI=7.277205387999928 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=4
+PRECISION N=200 docker RPS=2400 runs=4 P95_CI=16.754499504546093 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=5
+PRECISION N=200 docker RPS=2400 runs=5 P95_CI=13.451457994452513 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=6
+PRECISION N=200 docker RPS=2400 runs=6 P95_CI=10.790364812900092 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=7
+PRECISION N=200 docker RPS=2400 runs=7 P95_CI=9.160565754246802 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=8
+PRECISION N=200 docker RPS=2400 runs=8 P95_CI=7.663592577706982 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=9
+PRECISION N=200 docker RPS=2400 runs=9 P95_CI=6.7991412013296255 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=10
+PRECISION N=200 docker RPS=2400 runs=10 P95_CI=6.17875501413586 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=11
+PRECISION N=200 docker RPS=2400 runs=11 P95_CI=5.62509169042239 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=12
+PRECISION N=200 docker RPS=2400 runs=12 P95_CI=5.2066340854484565 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=13
+PRECISION N=200 docker RPS=2400 runs=13 P95_CI=4.877714974426331 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=14
+PRECISION N=200 docker RPS=2400 runs=14 P95_CI=4.738329530210124 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=15
+PRECISION N=200 docker RPS=2400 runs=15 P95_CI=4.480861971991437 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=16
+PRECISION N=200 docker RPS=2400 runs=16 P95_CI=4.1949798026656975 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=17
+PRECISION N=200 docker RPS=2400 runs=17 P95_CI=3.9999440738883116 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=18
+PRECISION N=200 docker RPS=2400 runs=18 P95_CI=3.802674723341997 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=19
+PRECISION N=200 docker RPS=2400 runs=19 P95_CI=3.5961835993528433 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=20
+PRECISION N=200 docker RPS=2400 runs=20 P95_CI=3.4452483953301254 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=21
+PRECISION N=200 docker RPS=2400 runs=21 P95_CI=3.330837448922682 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=22
+PRECISION N=200 docker RPS=2400 runs=22 P95_CI=3.206888416970089 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=23
+PRECISION N=200 docker RPS=2400 runs=23 P95_CI=3.0776283464468244 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=24
+PRECISION N=200 docker RPS=2400 runs=24 P95_CI=2.956496310884359 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=25
+PRECISION N=200 docker RPS=2400 runs=25 P95_CI=2.8340150314653623 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=26
+PRECISION N=200 docker RPS=2400 runs=26 P95_CI=2.7178584451351573 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=27
+PRECISION N=200 docker RPS=2400 runs=27 P95_CI=2.6151698312412037 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=28
+PRECISION N=200 docker RPS=2400 runs=28 P95_CI=2.5254571741897087 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=29
+PRECISION N=200 docker RPS=2400 runs=29 P95_CI=2.4469358660307523 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=30
+PRECISION N=200 docker RPS=2400 runs=30 P95_CI=2.3820269278627086 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=31
+PRECISION N=200 docker RPS=2400 runs=31 P95_CI=2.3123679037992493 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=32
+PRECISION N=200 docker RPS=2400 runs=32 P95_CI=2.2432713308095926 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=33
+PRECISION N=200 docker RPS=2400 runs=33 P95_CI=2.200904507402733 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=34
+PRECISION N=200 docker RPS=2400 runs=34 P95_CI=2.158187399253356 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=35
+PRECISION N=200 docker RPS=2400 runs=35 P95_CI=2.1002664510174376 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=36
+PRECISION N=200 docker RPS=2400 runs=36 P95_CI=2.044430665938364 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=37
+PRECISION N=200 docker RPS=2400 runs=37 P95_CI=1.9889869113504886 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=38
+PRECISION N=200 docker RPS=2400 runs=38 P95_CI=1.9822273776608836 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=39
+PRECISION N=200 docker RPS=2400 runs=39 P95_CI=1.9299026064828844 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=40
+PRECISION N=200 docker RPS=2400 runs=40 P95_CI=1.8848512194347216 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=41
+PRECISION N=200 docker RPS=2400 runs=41 P95_CI=1.840742436757794 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=42
+PRECISION N=200 docker RPS=2400 runs=42 P95_CI=1.7960305684992997 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=43
+PRECISION N=200 docker RPS=2400 runs=43 P95_CI=1.7533704474278393 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=44
+PRECISION N=200 docker RPS=2400 runs=44 P95_CI=1.7125364827805973 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=45
+PRECISION N=200 docker RPS=2400 runs=45 P95_CI=1.67350669266833 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=46
+PRECISION N=200 docker RPS=2400 runs=46 P95_CI=1.6368374625229607 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=47
+PRECISION N=200 docker RPS=2400 runs=47 P95_CI=1.6058093186767972 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=48
+PRECISION N=200 docker RPS=2400 runs=48 P95_CI=1.5710569134826793 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=49
+PRECISION N=200 docker RPS=2400 runs=49 P95_CI=1.5380660319677288 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=50
+PRECISION N=200 docker RPS=2400 runs=50 P95_CI=1.5265502734144387 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=51
+PRECISION N=200 docker RPS=2400 runs=51 P95_CI=1.4969286974973939 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=52
+PRECISION N=200 docker RPS=2400 runs=52 P95_CI=1.4677873288007677 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=53
+PRECISION N=200 docker RPS=2400 runs=53 P95_CI=1.439690273055865 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=54
+PRECISION N=200 docker RPS=2400 runs=54 P95_CI=1.4158979470576178 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=55
+PRECISION N=200 docker RPS=2400 runs=55 P95_CI=1.3962436633416389 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=56
+PRECISION N=200 docker RPS=2400 runs=56 P95_CI=1.3711278454594389 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=57
+PRECISION N=200 docker RPS=2400 runs=57 P95_CI=1.356256534530276 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=58
+PRECISION N=200 docker RPS=2400 runs=58 P95_CI=1.3374095719980303 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=59
+PRECISION N=200 docker RPS=2400 runs=59 P95_CI=1.3257041690030882 accepted=False
+RUN rf_trees_100 docker N=200 RPS=2400 REP=60
+PRECISION N=200 docker RPS=2400 runs=60 P95_CI=1.3290311476961185 accepted=False
+WP5 PROGRESS 18/18
+WP5 RF100 ANCHOR PROFILING COMPLETE

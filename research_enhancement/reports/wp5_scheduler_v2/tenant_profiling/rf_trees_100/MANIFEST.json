@@ -1,0 +1,29 @@
+{
+  "model": "rf_trees_100",
+  "role": "development",
+  "tenant_anchors": [
+    1,
+    20,
+    200
+  ],
+  "rate_anchors": [
+    100,
+    600,
+    2400
+  ],
+  "backends": [
+    "wasmtime",
+    "docker"
+  ],
+  "min_repetitions": 20,
+  "max_repetitions": 60,
+  "relative_ci_target_pct": 2.5,
+  "duration_seconds": 15,
+  "server_cpu": 0,
+  "client_cpu": 1,
+  "wasm_sha256": "e85bc4cdbcf4d415022b819c073c3bc84cc254934f9f2da14fc043776fa85349",
+  "gateway_sha256": "5a52893f170531545cd83dd857fc40dfe60e44684c3581632b376f65004e4e16",
+  "loadgen_sha256": "bc33a2387d5a1f698df5519265ffbc265664c06f4c5b50bc549945aa635ccd05",
+  "reference_sha256": "7fb5762a501b21c15b14e68c6bf4f615d9f467f58768d529844cc18af03f7b2f",
+  "docker_image_id": "sha256:1b84bdb1c6ba86f2263b92f67d708990c16083b9670beb600055fa08fc47649e"
+}
