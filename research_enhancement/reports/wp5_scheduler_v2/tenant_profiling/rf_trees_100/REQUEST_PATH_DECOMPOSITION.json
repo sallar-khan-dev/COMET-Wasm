@@ -1,0 +1,1835 @@
+{
+  "conditions": 18,
+  "method": "Student-t CI across repetition means",
+  "relative_precision_threshold_pct": 2.5,
+  "scope": "Successful request timing decomposition. Reported execution timing is not equivalent to isolated batched kernel timing. Nonexecution time is request total minus reported execution time.",
+  "results": [
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 1,
+      "offered_rps": 100,
+      "repetitions": 60,
+      "offered_requests": 90000,
+      "successful_requests": 90000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 60,
+          "mean_ns": 14256.43011111111,
+          "ci95_halfwidth_ns": 148.08857791073387,
+          "ci95_relative_pct": 1.0387493696287775,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 60,
+          "mean_ns": 14375.37591111111,
+          "ci95_halfwidth_ns": 231.05773317964955,
+          "ci95_relative_pct": 1.6073161119985662,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 60,
+          "mean_ns": 487.5965888888889,
+          "ci95_halfwidth_ns": 9.487229470946284,
+          "ci95_relative_pct": 1.945712846877234,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 60,
+          "mean_ns": 14862.9725,
+          "ci95_halfwidth_ns": 238.2925918051755,
+          "ci95_relative_pct": 1.6032633566749552,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 60,
+          "mean_ns": 29119.402611111112,
+          "ci95_halfwidth_ns": 282.47943524134604,
+          "ci95_relative_pct": 0.9700729064186232,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 0,
+          "mean_ns": null,
+          "ci95_relative_pct": null,
+          "precision_ok": false,
+          "records": 0,
+          "coverage_ok": false,
+          "applicable": false
+        },
+        "scheduling_delay_ns": {
+          "n": 60,
+          "mean_ns": 1182821.6836555556,
+          "ci95_halfwidth_ns": 50216.61357708786,
+          "ci95_relative_pct": 4.245493151756526,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 60,
+          "mean_ns": 246779.00876666667,
+          "ci95_halfwidth_ns": 3449.8262364880434,
+          "ci95_relative_pct": 1.3979415241714934,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 60,
+          "mean_ns": 1429600.692422222,
+          "ci95_halfwidth_ns": 50427.60861165031,
+          "ci95_relative_pct": 3.5273911714612463,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 1,
+      "offered_rps": 600,
+      "repetitions": 50,
+      "offered_requests": 450000,
+      "successful_requests": 450000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 50,
+          "mean_ns": 13375.016524444445,
+          "ci95_halfwidth_ns": 119.0456914857366,
+          "ci95_relative_pct": 0.8900601451083544,
+          "precision_ok": true,
+          "records": 450000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 50,
+          "mean_ns": 12554.397106666667,
+          "ci95_halfwidth_ns": 80.16897097232905,
+          "ci95_relative_pct": 0.638572846558737,
+          "precision_ok": true,
+          "records": 450000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 50,
+          "mean_ns": 467.4186422222222,
+          "ci95_halfwidth_ns": 9.233813128853871,
+          "ci95_relative_pct": 1.9754909827631333,
+          "precision_ok": true,
+          "records": 450000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 50,
+          "mean_ns": 13021.815748888888,
+          "ci95_halfwidth_ns": 88.30511276263856,
+          "ci95_relative_pct": 0.6781321012791428,
+          "precision_ok": true,
+          "records": 450000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 50,
+          "mean_ns": 26396.832273333333,
+          "ci95_halfwidth_ns": 64.15885783315396,
+          "ci95_relative_pct": 0.24305514074114365,
+          "precision_ok": true,
+          "records": 450000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 0,
+          "mean_ns": null,
+          "ci95_relative_pct": null,
+          "precision_ok": false,
+          "records": 0,
+          "coverage_ok": false,
+          "applicable": false
+        },
+        "scheduling_delay_ns": {
+          "n": 50,
+          "mean_ns": 1105094.0703022222,
+          "ci95_halfwidth_ns": 30987.83639385961,
+          "ci95_relative_pct": 2.8040903690113033,
+          "precision_ok": false,
+          "records": 450000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 50,
+          "mean_ns": 134576.54695555556,
+          "ci95_halfwidth_ns": 1440.1120184146912,
+          "ci95_relative_pct": 1.0701062339564218,
+          "precision_ok": true,
+          "records": 450000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 50,
+          "mean_ns": 1239670.6172577778,
+          "ci95_halfwidth_ns": 30828.167644085373,
+          "ci95_relative_pct": 2.4868031245492483,
+          "precision_ok": true,
+          "records": 450000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 1,
+      "offered_rps": 2400,
+      "repetitions": 60,
+      "offered_requests": 2160000,
+      "successful_requests": 2160000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 60,
+          "mean_ns": 12482.37373287037,
+          "ci95_halfwidth_ns": 469.5662080333925,
+          "ci95_relative_pct": 3.7618342318726103,
+          "precision_ok": false,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 60,
+          "mean_ns": 12037.19716712963,
+          "ci95_halfwidth_ns": 367.2034334631701,
+          "ci95_relative_pct": 3.0505725574214613,
+          "precision_ok": false,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 60,
+          "mean_ns": 451.0650694444444,
+          "ci95_halfwidth_ns": 12.471277362162612,
+          "ci95_relative_pct": 2.764851061848548,
+          "precision_ok": false,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 60,
+          "mean_ns": 12488.262236574074,
+          "ci95_halfwidth_ns": 378.69770462017067,
+          "ci95_relative_pct": 3.0324291518405806,
+          "precision_ok": false,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 60,
+          "mean_ns": 24970.635969444444,
+          "ci95_halfwidth_ns": 823.7533120522421,
+          "ci95_relative_pct": 3.2988879941233202,
+          "precision_ok": false,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 0,
+          "mean_ns": null,
+          "ci95_relative_pct": null,
+          "precision_ok": false,
+          "records": 0,
+          "coverage_ok": false,
+          "applicable": false
+        },
+        "scheduling_delay_ns": {
+          "n": 60,
+          "mean_ns": 1050026.2107814816,
+          "ci95_halfwidth_ns": 7029.9505725055715,
+          "ci95_relative_pct": 0.6695023895902116,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 60,
+          "mean_ns": 194742.3899574074,
+          "ci95_halfwidth_ns": 10677.957633596377,
+          "ci95_relative_pct": 5.48311933315175,
+          "precision_ok": false,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 60,
+          "mean_ns": 1244768.6007388888,
+          "ci95_halfwidth_ns": 12730.514051475771,
+          "ci95_relative_pct": 1.0227213350271687,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 1,
+      "offered_rps": 100,
+      "repetitions": 60,
+      "offered_requests": 90000,
+      "successful_requests": 90000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 60,
+          "mean_ns": 9386.085855555555,
+          "ci95_halfwidth_ns": 298.1492783398166,
+          "ci95_relative_pct": 3.1765027821831,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 60,
+          "mean_ns": 309098.03250000003,
+          "ci95_halfwidth_ns": 10061.473835921779,
+          "ci95_relative_pct": 3.2551076933567273,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 60,
+          "mean_ns": 190.49345555555556,
+          "ci95_halfwidth_ns": 4.455559931203146,
+          "ci95_relative_pct": 2.338956956924814,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 60,
+          "mean_ns": 309288.52595555555,
+          "ci95_halfwidth_ns": 10060.713180486002,
+          "ci95_relative_pct": 3.252856907446905,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 60,
+          "mean_ns": 318674.6118111111,
+          "ci95_halfwidth_ns": 9985.024966206218,
+          "ci95_relative_pct": 3.133297914590281,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 60,
+          "mean_ns": 311517.4318888889,
+          "ci95_halfwidth_ns": 10007.176014645234,
+          "ci95_relative_pct": 3.21239680038662,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "scheduling_delay_ns": {
+          "n": 60,
+          "mean_ns": 1231987.4397555555,
+          "ci95_halfwidth_ns": 23164.203846503045,
+          "ci95_relative_pct": 1.880230520134131,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 60,
+          "mean_ns": 483526.6694888889,
+          "ci95_halfwidth_ns": 14050.013058823395,
+          "ci95_relative_pct": 2.905736941806114,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 60,
+          "mean_ns": 1715514.1092444444,
+          "ci95_halfwidth_ns": 28399.885571923576,
+          "ci95_relative_pct": 1.655473739264762,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 1,
+      "offered_rps": 600,
+      "repetitions": 52,
+      "offered_requests": 468000,
+      "successful_requests": 468000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 52,
+          "mean_ns": 8516.509130341881,
+          "ci95_halfwidth_ns": 312.15639017629,
+          "ci95_relative_pct": 3.6653091706808163,
+          "precision_ok": false,
+          "records": 468000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 52,
+          "mean_ns": 158623.27251495727,
+          "ci95_halfwidth_ns": 2843.842479334261,
+          "ci95_relative_pct": 1.7928280221719062,
+          "precision_ok": true,
+          "records": 468000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 52,
+          "mean_ns": 182.95840811965812,
+          "ci95_halfwidth_ns": 5.614172659640325,
+          "ci95_relative_pct": 3.0685513266865305,
+          "precision_ok": false,
+          "records": 468000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 52,
+          "mean_ns": 158806.23092307692,
+          "ci95_halfwidth_ns": 2847.587733200394,
+          "ci95_relative_pct": 1.7931209100855228,
+          "precision_ok": true,
+          "records": 468000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 52,
+          "mean_ns": 167322.7400534188,
+          "ci95_halfwidth_ns": 3074.6710957756077,
+          "ci95_relative_pct": 1.8375691760689556,
+          "precision_ok": true,
+          "records": 468000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 52,
+          "mean_ns": 159645.37806410255,
+          "ci95_halfwidth_ns": 2826.3328323656015,
+          "ci95_relative_pct": 1.770381871770031,
+          "precision_ok": true,
+          "records": 468000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "scheduling_delay_ns": {
+          "n": 52,
+          "mean_ns": 1059088.475121795,
+          "ci95_halfwidth_ns": 32488.83554626252,
+          "ci95_relative_pct": 3.0676224233793414,
+          "precision_ok": false,
+          "records": 468000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 52,
+          "mean_ns": 290361.8682286325,
+          "ci95_halfwidth_ns": 4911.332277747193,
+          "ci95_relative_pct": 1.691452223981416,
+          "precision_ok": true,
+          "records": 468000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 52,
+          "mean_ns": 1349450.3433504275,
+          "ci95_halfwidth_ns": 33443.24538217515,
+          "ci95_relative_pct": 2.478286477673714,
+          "precision_ok": true,
+          "records": 468000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 1,
+      "offered_rps": 2400,
+      "repetitions": 60,
+      "offered_requests": 2160000,
+      "successful_requests": 2159966,
+      "lost_requests": 34,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 60,
+          "mean_ns": 7072.344806504729,
+          "ci95_halfwidth_ns": 111.83413859547713,
+          "ci95_relative_pct": 1.581287983762028,
+          "precision_ok": true,
+          "records": 2159966,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 60,
+          "mean_ns": 243109.98914209224,
+          "ci95_halfwidth_ns": 4619.955350656933,
+          "ci95_relative_pct": 1.9003560351264193,
+          "precision_ok": true,
+          "records": 2159966,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 60,
+          "mean_ns": 154.2764306448889,
+          "ci95_halfwidth_ns": 2.489464381960232,
+          "ci95_relative_pct": 1.6136388245139286,
+          "precision_ok": true,
+          "records": 2159966,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 60,
+          "mean_ns": 243264.26557273712,
+          "ci95_halfwidth_ns": 4620.270091031845,
+          "ci95_relative_pct": 1.8992802252126768,
+          "precision_ok": true,
+          "records": 2159966,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 60,
+          "mean_ns": 250336.61037924184,
+          "ci95_halfwidth_ns": 4651.285595793989,
+          "ci95_relative_pct": 1.8580125331039787,
+          "precision_ok": true,
+          "records": 2159966,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 60,
+          "mean_ns": 231922.4712254014,
+          "ci95_halfwidth_ns": 4964.024822305984,
+          "ci95_relative_pct": 2.140381135160265,
+          "precision_ok": true,
+          "records": 2159966,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "scheduling_delay_ns": {
+          "n": 60,
+          "mean_ns": 1027334.7893373428,
+          "ci95_halfwidth_ns": 7740.261858689469,
+          "ci95_relative_pct": 0.753431300003199,
+          "precision_ok": true,
+          "records": 2159966,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 60,
+          "mean_ns": 456391.4023526581,
+          "ci95_halfwidth_ns": 13154.391856588112,
+          "ci95_relative_pct": 2.8822611006207306,
+          "precision_ok": false,
+          "records": 2159966,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 60,
+          "mean_ns": 1483726.191690001,
+          "ci95_halfwidth_ns": 16367.998735745803,
+          "ci95_relative_pct": 1.1031684166134619,
+          "precision_ok": true,
+          "records": 2159966,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 20,
+      "offered_rps": 100,
+      "repetitions": 41,
+      "offered_requests": 61500,
+      "successful_requests": 61500,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 41,
+          "mean_ns": 14572.22624390244,
+          "ci95_halfwidth_ns": 251.1386298377723,
+          "ci95_relative_pct": 1.7234060577590746,
+          "precision_ok": true,
+          "records": 61500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 41,
+          "mean_ns": 16461.17744715447,
+          "ci95_halfwidth_ns": 1149.8122844506113,
+          "ci95_relative_pct": 6.984994166680169,
+          "precision_ok": false,
+          "records": 61500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 41,
+          "mean_ns": 892.3162276422764,
+          "ci95_halfwidth_ns": 59.14667686490255,
+          "ci95_relative_pct": 6.6284434859133885,
+          "precision_ok": false,
+          "records": 61500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 41,
+          "mean_ns": 17353.493674796748,
+          "ci95_halfwidth_ns": 1197.6964404279004,
+          "ci95_relative_pct": 6.901759742865889,
+          "precision_ok": false,
+          "records": 61500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 41,
+          "mean_ns": 31925.719918699186,
+          "ci95_halfwidth_ns": 1293.0491068310916,
+          "ci95_relative_pct": 4.0501799493446695,
+          "precision_ok": false,
+          "records": 61500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 0,
+          "mean_ns": null,
+          "ci95_relative_pct": null,
+          "precision_ok": false,
+          "records": 0,
+          "coverage_ok": false,
+          "applicable": false
+        },
+        "scheduling_delay_ns": {
+          "n": 41,
+          "mean_ns": 1247287.6183739838,
+          "ci95_halfwidth_ns": 34728.25330357808,
+          "ci95_relative_pct": 2.784301935815837,
+          "precision_ok": false,
+          "records": 61500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 41,
+          "mean_ns": 234416.36050406503,
+          "ci95_halfwidth_ns": 9855.071099431192,
+          "ci95_relative_pct": 4.2040884340324425,
+          "precision_ok": false,
+          "records": 61500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 41,
+          "mean_ns": 1481703.9788780487,
+          "ci95_halfwidth_ns": 37058.511663735924,
+          "ci95_relative_pct": 2.5010739116592475,
+          "precision_ok": false,
+          "records": 61500,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 20,
+      "offered_rps": 600,
+      "repetitions": 43,
+      "offered_requests": 387000,
+      "successful_requests": 387000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 43,
+          "mean_ns": 13613.651359173127,
+          "ci95_halfwidth_ns": 43.94696864996994,
+          "ci95_relative_pct": 0.3228154408431921,
+          "precision_ok": true,
+          "records": 387000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 43,
+          "mean_ns": 11725.909550387598,
+          "ci95_halfwidth_ns": 57.41276915906813,
+          "ci95_relative_pct": 0.4896231623854745,
+          "precision_ok": true,
+          "records": 387000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 43,
+          "mean_ns": 652.6343772609819,
+          "ci95_halfwidth_ns": 8.127962236341256,
+          "ci95_relative_pct": 1.2454082284867085,
+          "precision_ok": true,
+          "records": 387000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 43,
+          "mean_ns": 12378.54392764858,
+          "ci95_halfwidth_ns": 62.49258290700116,
+          "ci95_relative_pct": 0.5048459921640575,
+          "precision_ok": true,
+          "records": 387000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 43,
+          "mean_ns": 25992.195286821705,
+          "ci95_halfwidth_ns": 92.14131601257576,
+          "ci95_relative_pct": 0.3544960900601278,
+          "precision_ok": true,
+          "records": 387000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 0,
+          "mean_ns": null,
+          "ci95_relative_pct": null,
+          "precision_ok": false,
+          "records": 0,
+          "coverage_ok": false,
+          "applicable": false
+        },
+        "scheduling_delay_ns": {
+          "n": 43,
+          "mean_ns": 1122069.5456020671,
+          "ci95_halfwidth_ns": 31454.876827870277,
+          "ci95_relative_pct": 2.8032911998331245,
+          "precision_ok": false,
+          "records": 387000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 43,
+          "mean_ns": 133697.18103875968,
+          "ci95_halfwidth_ns": 891.1578409882447,
+          "ci95_relative_pct": 0.6665494620487864,
+          "precision_ok": true,
+          "records": 387000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 43,
+          "mean_ns": 1255766.7266408268,
+          "ci95_halfwidth_ns": 31661.477369354532,
+          "ci95_relative_pct": 2.5212865333714416,
+          "precision_ok": false,
+          "records": 387000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 20,
+      "offered_rps": 2400,
+      "repetitions": 20,
+      "offered_requests": 720000,
+      "successful_requests": 720000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 20,
+          "mean_ns": 13216.295177777778,
+          "ci95_halfwidth_ns": 41.603225023031705,
+          "ci95_relative_pct": 0.31478734746318654,
+          "precision_ok": true,
+          "records": 720000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 20,
+          "mean_ns": 11450.858630555555,
+          "ci95_halfwidth_ns": 195.4315848178628,
+          "ci95_relative_pct": 1.7066980837259815,
+          "precision_ok": true,
+          "records": 720000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 20,
+          "mean_ns": 606.8636486111111,
+          "ci95_halfwidth_ns": 2.367264229674558,
+          "ci95_relative_pct": 0.39008173171887295,
+          "precision_ok": true,
+          "records": 720000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 20,
+          "mean_ns": 12057.722279166666,
+          "ci95_halfwidth_ns": 194.17897077058885,
+          "ci95_relative_pct": 1.6104117035942294,
+          "precision_ok": true,
+          "records": 720000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 20,
+          "mean_ns": 25274.017456944443,
+          "ci95_halfwidth_ns": 164.4601368212241,
+          "ci95_relative_pct": 0.6507083296171264,
+          "precision_ok": true,
+          "records": 720000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 0,
+          "mean_ns": null,
+          "ci95_relative_pct": null,
+          "precision_ok": false,
+          "records": 0,
+          "coverage_ok": false,
+          "applicable": false
+        },
+        "scheduling_delay_ns": {
+          "n": 20,
+          "mean_ns": 1038886.9775194444,
+          "ci95_halfwidth_ns": 12299.511722717427,
+          "ci95_relative_pct": 1.1839123974857237,
+          "precision_ok": true,
+          "records": 720000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 20,
+          "mean_ns": 183276.99693333334,
+          "ci95_halfwidth_ns": 2239.0399287967666,
+          "ci95_relative_pct": 1.221669912897587,
+          "precision_ok": true,
+          "records": 720000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 20,
+          "mean_ns": 1222163.9744527778,
+          "ci95_halfwidth_ns": 12548.476058672793,
+          "ci95_relative_pct": 1.0267424274464771,
+          "precision_ok": true,
+          "records": 720000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 20,
+      "offered_rps": 100,
+      "repetitions": 54,
+      "offered_requests": 81000,
+      "successful_requests": 81000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 54,
+          "mean_ns": 13089.290938271604,
+          "ci95_halfwidth_ns": 302.86317273777763,
+          "ci95_relative_pct": 2.3138241342947006,
+          "precision_ok": true,
+          "records": 81000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 54,
+          "mean_ns": 437907.2887160494,
+          "ci95_halfwidth_ns": 4071.175411459821,
+          "ci95_relative_pct": 0.9296888899466751,
+          "precision_ok": true,
+          "records": 81000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 54,
+          "mean_ns": 425.7991604938272,
+          "ci95_halfwidth_ns": 12.279417310790949,
+          "ci95_relative_pct": 2.883851930696553,
+          "precision_ok": false,
+          "records": 81000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 54,
+          "mean_ns": 438333.0878765432,
+          "ci95_halfwidth_ns": 4068.841699125304,
+          "ci95_relative_pct": 0.9282533789170156,
+          "precision_ok": true,
+          "records": 81000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 54,
+          "mean_ns": 451422.3788148148,
+          "ci95_halfwidth_ns": 4044.447330194983,
+          "ci95_relative_pct": 0.8959341672013387,
+          "precision_ok": true,
+          "records": 81000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 54,
+          "mean_ns": 443944.6618765432,
+          "ci95_halfwidth_ns": 4043.710856634471,
+          "ci95_relative_pct": 0.9108592137456512,
+          "precision_ok": true,
+          "records": 81000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "scheduling_delay_ns": {
+          "n": 54,
+          "mean_ns": 1144075.192802469,
+          "ci95_halfwidth_ns": 43059.722579497364,
+          "ci95_relative_pct": 3.7637143826202917,
+          "precision_ok": false,
+          "records": 81000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 54,
+          "mean_ns": 608897.6308641975,
+          "ci95_halfwidth_ns": 5286.260175791967,
+          "ci95_relative_pct": 0.8681689512060136,
+          "precision_ok": true,
+          "records": 81000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 54,
+          "mean_ns": 1752972.8236666666,
+          "ci95_halfwidth_ns": 43261.06079985885,
+          "ci95_relative_pct": 2.467868310095666,
+          "precision_ok": true,
+          "records": 81000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 20,
+      "offered_rps": 600,
+      "repetitions": 23,
+      "offered_requests": 207000,
+      "successful_requests": 207000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 23,
+          "mean_ns": 13464.822425120774,
+          "ci95_halfwidth_ns": 376.5548025907234,
+          "ci95_relative_pct": 2.796582017213984,
+          "precision_ok": false,
+          "records": 207000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 23,
+          "mean_ns": 294567.00323188404,
+          "ci95_halfwidth_ns": 6395.1166599968055,
+          "ci95_relative_pct": 2.171022751982356,
+          "precision_ok": true,
+          "records": 207000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 23,
+          "mean_ns": 447.4008599033816,
+          "ci95_halfwidth_ns": 11.72179996926556,
+          "ci95_relative_pct": 2.6199770764403403,
+          "precision_ok": false,
+          "records": 207000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 23,
+          "mean_ns": 295014.40409178747,
+          "ci95_halfwidth_ns": 6398.619931367819,
+          "ci95_relative_pct": 2.1689178028666776,
+          "precision_ok": true,
+          "records": 207000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 23,
+          "mean_ns": 308479.2265169082,
+          "ci95_halfwidth_ns": 6526.057527216669,
+          "ci95_relative_pct": 2.1155581855230587,
+          "precision_ok": true,
+          "records": 207000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 23,
+          "mean_ns": 299452.0261642512,
+          "ci95_halfwidth_ns": 6646.223004499815,
+          "ci95_relative_pct": 2.2194616912875125,
+          "precision_ok": true,
+          "records": 207000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "scheduling_delay_ns": {
+          "n": 23,
+          "mean_ns": 1045686.1614444444,
+          "ci95_halfwidth_ns": 34381.61380921117,
+          "ci95_relative_pct": 3.287947672724156,
+          "precision_ok": false,
+          "records": 207000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 23,
+          "mean_ns": 433873.89533333335,
+          "ci95_halfwidth_ns": 6931.3166291255,
+          "ci95_relative_pct": 1.5975417520338164,
+          "precision_ok": true,
+          "records": 207000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 23,
+          "mean_ns": 1479560.0567777778,
+          "ci95_halfwidth_ns": 36283.829469972494,
+          "ci95_relative_pct": 2.4523390790227406,
+          "precision_ok": true,
+          "records": 207000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 20,
+      "offered_rps": 2400,
+      "repetitions": 60,
+      "offered_requests": 2160000,
+      "successful_requests": 2160000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 60,
+          "mean_ns": 6545.687481018518,
+          "ci95_halfwidth_ns": 131.6391997036271,
+          "ci95_relative_pct": 2.011082870750558,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 60,
+          "mean_ns": 270448.1380958333,
+          "ci95_halfwidth_ns": 5473.224532359368,
+          "ci95_relative_pct": 2.0237612175462383,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 60,
+          "mean_ns": 214.26563055555556,
+          "ci95_halfwidth_ns": 4.3755808478708,
+          "ci95_relative_pct": 2.0421291256678162,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 60,
+          "mean_ns": 270662.4037263889,
+          "ci95_halfwidth_ns": 5474.471885037826,
+          "ci95_relative_pct": 2.022619990684757,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 60,
+          "mean_ns": 277208.0912074074,
+          "ci95_halfwidth_ns": 5529.0676584048215,
+          "ci95_relative_pct": 1.9945549331992503,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 60,
+          "mean_ns": 273268.8061074074,
+          "ci95_halfwidth_ns": 5479.2441279766435,
+          "ci95_relative_pct": 2.005074858717334,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "scheduling_delay_ns": {
+          "n": 60,
+          "mean_ns": 1024807.8654083334,
+          "ci95_halfwidth_ns": 6553.126399559641,
+          "ci95_relative_pct": 0.6394492685659234,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 60,
+          "mean_ns": 489868.24226666667,
+          "ci95_halfwidth_ns": 20492.13769465035,
+          "ci95_relative_pct": 4.183193750187049,
+          "precision_ok": false,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 60,
+          "mean_ns": 1514676.107675,
+          "ci95_halfwidth_ns": 21894.05165104418,
+          "ci95_relative_pct": 1.445460949710968,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 200,
+      "offered_rps": 100,
+      "repetitions": 57,
+      "offered_requests": 85500,
+      "successful_requests": 85500,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 57,
+          "mean_ns": 14500.957730994152,
+          "ci95_halfwidth_ns": 422.36236019237714,
+          "ci95_relative_pct": 2.912651481561287,
+          "precision_ok": false,
+          "records": 85500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 57,
+          "mean_ns": 14152.66130994152,
+          "ci95_halfwidth_ns": 281.88661505121775,
+          "ci95_relative_pct": 1.9917569485903461,
+          "precision_ok": true,
+          "records": 85500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 57,
+          "mean_ns": 1433.1586315789473,
+          "ci95_halfwidth_ns": 47.27080809807613,
+          "ci95_relative_pct": 3.2983653767620043,
+          "precision_ok": false,
+          "records": 85500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 57,
+          "mean_ns": 15585.819941520467,
+          "ci95_halfwidth_ns": 312.74158321702976,
+          "ci95_relative_pct": 2.006577673747464,
+          "precision_ok": true,
+          "records": 85500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 57,
+          "mean_ns": 30086.77767251462,
+          "ci95_halfwidth_ns": 585.2500078127049,
+          "ci95_relative_pct": 1.9452066757795479,
+          "precision_ok": true,
+          "records": 85500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 0,
+          "mean_ns": null,
+          "ci95_relative_pct": null,
+          "precision_ok": false,
+          "records": 0,
+          "coverage_ok": false,
+          "applicable": false
+        },
+        "scheduling_delay_ns": {
+          "n": 57,
+          "mean_ns": 1228596.36702924,
+          "ci95_halfwidth_ns": 34011.38181670689,
+          "ci95_relative_pct": 2.7683120941458426,
+          "precision_ok": false,
+          "records": 85500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 57,
+          "mean_ns": 239979.09170760235,
+          "ci95_halfwidth_ns": 6908.733739977335,
+          "ci95_relative_pct": 2.87888986111971,
+          "precision_ok": false,
+          "records": 85500,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 57,
+          "mean_ns": 1468575.458736842,
+          "ci95_halfwidth_ns": 35527.96147344628,
+          "ci95_relative_pct": 2.4192125274927827,
+          "precision_ok": true,
+          "records": 85500,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 200,
+      "offered_rps": 600,
+      "repetitions": 45,
+      "offered_requests": 405000,
+      "successful_requests": 405000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 45,
+          "mean_ns": 13527.39898271605,
+          "ci95_halfwidth_ns": 381.6799113295645,
+          "ci95_relative_pct": 2.8215321498037924,
+          "precision_ok": false,
+          "records": 405000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 45,
+          "mean_ns": 11752.263812345678,
+          "ci95_halfwidth_ns": 194.08896495229695,
+          "ci95_relative_pct": 1.6515027917294347,
+          "precision_ok": true,
+          "records": 405000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 45,
+          "mean_ns": 947.6110765432098,
+          "ci95_halfwidth_ns": 39.02941335918586,
+          "ci95_relative_pct": 4.118716457131469,
+          "precision_ok": false,
+          "records": 405000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 45,
+          "mean_ns": 12699.87488888889,
+          "ci95_halfwidth_ns": 188.87520417533113,
+          "ci95_relative_pct": 1.4872209831025807,
+          "precision_ok": true,
+          "records": 405000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 45,
+          "mean_ns": 26227.27387160494,
+          "ci95_halfwidth_ns": 563.5909571025325,
+          "ci95_relative_pct": 2.148873572837116,
+          "precision_ok": true,
+          "records": 405000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 0,
+          "mean_ns": null,
+          "ci95_relative_pct": null,
+          "precision_ok": false,
+          "records": 0,
+          "coverage_ok": false,
+          "applicable": false
+        },
+        "scheduling_delay_ns": {
+          "n": 45,
+          "mean_ns": 1109927.8809506174,
+          "ci95_halfwidth_ns": 32126.880753419224,
+          "ci95_relative_pct": 2.8945016432872728,
+          "precision_ok": false,
+          "records": 405000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 45,
+          "mean_ns": 132702.49556296295,
+          "ci95_halfwidth_ns": 1205.6155988763448,
+          "ci95_relative_pct": 0.9085101178857032,
+          "precision_ok": true,
+          "records": 405000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 45,
+          "mean_ns": 1242630.3765135803,
+          "ci95_halfwidth_ns": 32654.45824393272,
+          "ci95_relative_pct": 2.627849669629885,
+          "precision_ok": false,
+          "records": 405000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "wasmtime",
+      "physical_tenants": 200,
+      "offered_rps": 2400,
+      "repetitions": 60,
+      "offered_requests": 2160000,
+      "successful_requests": 2160000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 60,
+          "mean_ns": 13144.552462037038,
+          "ci95_halfwidth_ns": 241.30193382703385,
+          "ci95_relative_pct": 1.835756177503504,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 60,
+          "mean_ns": 11933.605843055555,
+          "ci95_halfwidth_ns": 209.76034696589275,
+          "ci95_relative_pct": 1.7577281311662998,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 60,
+          "mean_ns": 740.989836574074,
+          "ci95_halfwidth_ns": 7.465146746579814,
+          "ci95_relative_pct": 1.0074560241061485,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 60,
+          "mean_ns": 12674.59567962963,
+          "ci95_halfwidth_ns": 211.26355688197097,
+          "ci95_relative_pct": 1.6668267944949893,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 60,
+          "mean_ns": 25819.14814166667,
+          "ci95_halfwidth_ns": 405.0628129221274,
+          "ci95_relative_pct": 1.5688465424947204,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 0,
+          "mean_ns": null,
+          "ci95_relative_pct": null,
+          "precision_ok": false,
+          "records": 0,
+          "coverage_ok": false,
+          "applicable": false
+        },
+        "scheduling_delay_ns": {
+          "n": 60,
+          "mean_ns": 1043573.2323083334,
+          "ci95_halfwidth_ns": 7923.673294143596,
+          "ci95_relative_pct": 0.7592829184221996,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 60,
+          "mean_ns": 188243.8141875,
+          "ci95_halfwidth_ns": 3730.183665140589,
+          "ci95_relative_pct": 1.9815703805412404,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 60,
+          "mean_ns": 1231817.0464958334,
+          "ci95_halfwidth_ns": 8819.738412120641,
+          "ci95_relative_pct": 0.7159941841371874,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 200,
+      "offered_rps": 100,
+      "repetitions": 60,
+      "offered_requests": 90000,
+      "successful_requests": 90000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 60,
+          "mean_ns": 11823.724888888888,
+          "ci95_halfwidth_ns": 786.9006772545018,
+          "ci95_relative_pct": 6.6552688315166755,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 60,
+          "mean_ns": 513453.28346666665,
+          "ci95_halfwidth_ns": 9791.813534745539,
+          "ci95_relative_pct": 1.9070505243699007,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 60,
+          "mean_ns": 360.7715,
+          "ci95_halfwidth_ns": 25.10965169955819,
+          "ci95_relative_pct": 6.959987609763573,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 60,
+          "mean_ns": 513814.0549666667,
+          "ci95_halfwidth_ns": 9813.390429705974,
+          "ci95_relative_pct": 1.9099108587721703,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 60,
+          "mean_ns": 525637.7798555555,
+          "ci95_halfwidth_ns": 10498.61294693509,
+          "ci95_relative_pct": 1.997309430425662,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 60,
+          "mean_ns": 518370.3425555556,
+          "ci95_halfwidth_ns": 10237.396782963731,
+          "ci95_relative_pct": 1.9749194625011852,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "scheduling_delay_ns": {
+          "n": 60,
+          "mean_ns": 1212915.7465222222,
+          "ci95_halfwidth_ns": 60603.90314097931,
+          "ci95_relative_pct": 4.996546818255769,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 60,
+          "mean_ns": 716846.1784111111,
+          "ci95_halfwidth_ns": 11983.04279200871,
+          "ci95_relative_pct": 1.671633769265411,
+          "precision_ok": true,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 60,
+          "mean_ns": 1929761.9249333334,
+          "ci95_halfwidth_ns": 62018.3224148016,
+          "ci95_relative_pct": 3.213781016896378,
+          "precision_ok": false,
+          "records": 90000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 200,
+      "offered_rps": 600,
+      "repetitions": 47,
+      "offered_requests": 423000,
+      "successful_requests": 423000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 47,
+          "mean_ns": 12444.418737588652,
+          "ci95_halfwidth_ns": 798.8067455244559,
+          "ci95_relative_pct": 6.418996036445172,
+          "precision_ok": false,
+          "records": 423000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 47,
+          "mean_ns": 400766.3548534279,
+          "ci95_halfwidth_ns": 9186.827390448252,
+          "ci95_relative_pct": 2.2923150307385822,
+          "precision_ok": true,
+          "records": 423000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 47,
+          "mean_ns": 390.43516784869973,
+          "ci95_halfwidth_ns": 26.714390505730506,
+          "ci95_relative_pct": 6.842209079916384,
+          "precision_ok": false,
+          "records": 423000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 47,
+          "mean_ns": 401156.7900212766,
+          "ci95_halfwidth_ns": 9210.173213415885,
+          "ci95_relative_pct": 2.295903607396847,
+          "precision_ok": true,
+          "records": 423000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 47,
+          "mean_ns": 413601.20875886525,
+          "ci95_halfwidth_ns": 9942.130032090516,
+          "ci95_relative_pct": 2.4037961740791003,
+          "precision_ok": true,
+          "records": 423000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 47,
+          "mean_ns": 406541.0416879433,
+          "ci95_halfwidth_ns": 9649.164966959066,
+          "ci95_relative_pct": 2.3734786841928903,
+          "precision_ok": true,
+          "records": 423000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "scheduling_delay_ns": {
+          "n": 47,
+          "mean_ns": 1098998.804208038,
+          "ci95_halfwidth_ns": 34664.486140916524,
+          "ci95_relative_pct": 3.1541877942166185,
+          "precision_ok": false,
+          "records": 423000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 47,
+          "mean_ns": 584668.6263735224,
+          "ci95_halfwidth_ns": 13688.263713288927,
+          "ci95_relative_pct": 2.3412003134479833,
+          "precision_ok": true,
+          "records": 423000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 47,
+          "mean_ns": 1683667.4305815604,
+          "ci95_halfwidth_ns": 40560.075621672695,
+          "ci95_relative_pct": 2.409031313723443,
+          "precision_ok": true,
+          "records": 423000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    },
+    {
+      "model": "rf_trees_100",
+      "backend": "docker",
+      "physical_tenants": 200,
+      "offered_rps": 2400,
+      "repetitions": 60,
+      "offered_requests": 2160000,
+      "successful_requests": 2160000,
+      "lost_requests": 0,
+      "components": {
+        "isolated_execution_ns": {
+          "n": 60,
+          "mean_ns": 4617.991680092592,
+          "ci95_halfwidth_ns": 74.31139184071644,
+          "ci95_relative_pct": 1.6091711936394497,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "gateway_outside_inference_ns": {
+          "n": 60,
+          "mean_ns": 374713.34438518516,
+          "ci95_halfwidth_ns": 8707.253286590685,
+          "ci95_relative_pct": 2.323710488847736,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "inference_nonexecution_ns": {
+          "n": 60,
+          "mean_ns": 145.86046759259258,
+          "ci95_halfwidth_ns": 2.04763725714737,
+          "ci95_relative_pct": 1.4038329171319328,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "nonexecution_total_ns": {
+          "n": 60,
+          "mean_ns": 374859.20485277777,
+          "ci95_halfwidth_ns": 8708.048465849073,
+          "ci95_relative_pct": 2.323018443489756,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "request_total_ns": {
+          "n": 60,
+          "mean_ns": 379477.19653287035,
+          "ci95_halfwidth_ns": 8748.58443744361,
+          "ci95_relative_pct": 2.30543087104466,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "adapter_roundtrip_ns": {
+          "n": 60,
+          "mean_ns": 375240.37526574073,
+          "ci95_halfwidth_ns": 8670.895441700763,
+          "ci95_relative_pct": 2.31075758720264,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "scheduling_delay_ns": {
+          "n": 60,
+          "mean_ns": 1046154.0010976852,
+          "ci95_halfwidth_ns": 8413.575940931125,
+          "ci95_relative_pct": 0.8042387575923923,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_dispatch_ns": {
+          "n": 60,
+          "mean_ns": 614827.8694587963,
+          "ci95_halfwidth_ns": 19423.375781753464,
+          "ci95_relative_pct": 3.159156691912963,
+          "precision_ok": false,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        },
+        "latency_from_schedule_ns": {
+          "n": 60,
+          "mean_ns": 1660981.8705564814,
+          "ci95_halfwidth_ns": 19040.673809142623,
+          "ci95_relative_pct": 1.1463504898318604,
+          "precision_ok": true,
+          "records": 2160000,
+          "coverage_ok": true,
+          "applicable": true
+        }
+      }
+    }
+  ]
+}

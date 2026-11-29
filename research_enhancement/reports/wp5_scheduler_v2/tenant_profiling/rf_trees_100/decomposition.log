@@ -1,0 +1,44 @@
+PROCESSING wasmtime N= 1 RPS= 100
+COMPLETE wasmtime 1 100 nonexecution_ns= 14862.9725 precision= True
+PROCESSING wasmtime N= 1 RPS= 600
+COMPLETE wasmtime 1 600 nonexecution_ns= 13021.815748888888 precision= True
+PROCESSING wasmtime N= 1 RPS= 2400
+COMPLETE wasmtime 1 2400 nonexecution_ns= 12488.262236574074 precision= False
+PROCESSING docker N= 1 RPS= 100
+COMPLETE docker 1 100 nonexecution_ns= 309288.52595555555 precision= False
+PROCESSING docker N= 1 RPS= 600
+COMPLETE docker 1 600 nonexecution_ns= 158806.23092307692 precision= True
+PROCESSING docker N= 1 RPS= 2400
+COMPLETE docker 1 2400 nonexecution_ns= 243264.26557273712 precision= True
+PROCESSING wasmtime N= 20 RPS= 100
+COMPLETE wasmtime 20 100 nonexecution_ns= 17353.493674796748 precision= False
+PROCESSING wasmtime N= 20 RPS= 600
+COMPLETE wasmtime 20 600 nonexecution_ns= 12378.54392764858 precision= True
+PROCESSING wasmtime N= 20 RPS= 2400
+COMPLETE wasmtime 20 2400 nonexecution_ns= 12057.722279166666 precision= True
+PROCESSING docker N= 20 RPS= 100
+COMPLETE docker 20 100 nonexecution_ns= 438333.0878765432 precision= True
+PROCESSING docker N= 20 RPS= 600
+COMPLETE docker 20 600 nonexecution_ns= 295014.40409178747 precision= True
+PROCESSING docker N= 20 RPS= 2400
+COMPLETE docker 20 2400 nonexecution_ns= 270662.4037263889 precision= True
+PROCESSING wasmtime N= 200 RPS= 100
+COMPLETE wasmtime 200 100 nonexecution_ns= 15585.819941520467 precision= True
+PROCESSING wasmtime N= 200 RPS= 600
+COMPLETE wasmtime 200 600 nonexecution_ns= 12699.87488888889 precision= True
+PROCESSING wasmtime N= 200 RPS= 2400
+COMPLETE wasmtime 200 2400 nonexecution_ns= 12674.59567962963 precision= True
+PROCESSING docker N= 200 RPS= 100
+COMPLETE docker 200 100 nonexecution_ns= 513814.0549666667 precision= True
+PROCESSING docker N= 200 RPS= 600
+COMPLETE docker 200 600 nonexecution_ns= 401156.7900212766 precision= True
+PROCESSING docker N= 200 RPS= 2400
+COMPLETE docker 200 2400 nonexecution_ns= 374859.20485277777 precision= True
+
+===== FINAL ASSESSMENT =====
+CONDITIONS: 18
+REPETITIONS: 912
+APPLICABLE COMPONENTS: 153
+PRECISION PASSED: 103
+COMPLETE COVERAGE: 153
+WP5 REQUEST PATH DECOMPOSITION COMPLETE
