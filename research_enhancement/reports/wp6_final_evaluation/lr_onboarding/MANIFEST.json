@@ -1,0 +1,29 @@
+{
+  "model": "lr",
+  "role": "held-out light workload onboarding",
+  "tenant_anchors": [
+    1,
+    20,
+    200
+  ],
+  "rate_anchors": [
+    100,
+    600,
+    2400
+  ],
+  "backends": [
+    "wasmtime",
+    "docker"
+  ],
+  "minimum_repetitions": 20,
+  "maximum_repetitions": 60,
+  "relative_ci_target_pct": 2.5,
+  "duration_seconds": 15,
+  "server_cpu": 0,
+  "client_cpu": 1,
+  "wasm_sha256": "f78b0eb25db720a01f5f8e9496fbc145603e75ebd670036dcc504f3f88574faf",
+  "golden_sha256": "37020d0a69705dc99f2054da29a069535512830ca20d7413dbe29c990082fc34",
+  "gateway_sha256": "6e531b41b1f42c29410c964c7e786265fc9aca054f4e2b9cd0782ea4141c5bd1",
+  "loadgen_sha256": "bc33a2387d5a1f698df5519265ffbc265664c06f4c5b50bc549945aa635ccd05",
+  "docker_image_id": "sha256:883b5a144ebcc2cd75a22ce38b1f8dcf29a99cf0396feef939d12c9a054927e5"
+}

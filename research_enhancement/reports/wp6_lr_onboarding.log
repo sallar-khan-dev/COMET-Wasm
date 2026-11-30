@@ -1,0 +1,1763 @@
+WP6 LR SPARSE ONBOARDING STARTED
+MODEL: lr
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp6_final_evaluation/lr_onboarding/trace_n1_rps100.json
+Requests: 1500
+Tenants: 1
+SHA-256: 920f000524d2a4498bc5c99fd4d025a1e95366f772c4463eed1c8a3a27ca7623
+RUN lr wasmtime N=1 RPS=100 REP=1
+PRECISION N=1 wasmtime RPS=100 runs=1 P95_CI=None accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=2
+PRECISION N=1 wasmtime RPS=100 runs=2 P95_CI=9.455396918198822 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=3
+PRECISION N=1 wasmtime RPS=100 runs=3 P95_CI=39.37066329867389 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=4
+PRECISION N=1 wasmtime RPS=100 runs=4 P95_CI=23.887644529499696 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=5
+PRECISION N=1 wasmtime RPS=100 runs=5 P95_CI=16.143608856043997 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=6
+PRECISION N=1 wasmtime RPS=100 runs=6 P95_CI=12.705632086292626 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=7
+PRECISION N=1 wasmtime RPS=100 runs=7 P95_CI=10.234750100232558 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=8
+PRECISION N=1 wasmtime RPS=100 runs=8 P95_CI=10.481955276032364 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=9
+PRECISION N=1 wasmtime RPS=100 runs=9 P95_CI=9.249057978160652 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=10
+PRECISION N=1 wasmtime RPS=100 runs=10 P95_CI=8.40645913009236 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=11
+PRECISION N=1 wasmtime RPS=100 runs=11 P95_CI=7.515421436010809 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=12
+PRECISION N=1 wasmtime RPS=100 runs=12 P95_CI=6.822231828197924 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=13
+PRECISION N=1 wasmtime RPS=100 runs=13 P95_CI=6.31228660457351 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=14
+PRECISION N=1 wasmtime RPS=100 runs=14 P95_CI=5.812059806705401 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=15
+PRECISION N=1 wasmtime RPS=100 runs=15 P95_CI=5.400746052293268 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=16
+PRECISION N=1 wasmtime RPS=100 runs=16 P95_CI=5.093317200547861 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=17
+PRECISION N=1 wasmtime RPS=100 runs=17 P95_CI=4.759769286278255 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=18
+PRECISION N=1 wasmtime RPS=100 runs=18 P95_CI=4.472532568537318 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=19
+PRECISION N=1 wasmtime RPS=100 runs=19 P95_CI=4.381716946014349 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=20
+PRECISION N=1 wasmtime RPS=100 runs=20 P95_CI=4.236555578975415 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=21
+PRECISION N=1 wasmtime RPS=100 runs=21 P95_CI=4.119604746431413 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=22
+PRECISION N=1 wasmtime RPS=100 runs=22 P95_CI=3.943938594887902 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=23
+PRECISION N=1 wasmtime RPS=100 runs=23 P95_CI=3.8028284241798005 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=24
+PRECISION N=1 wasmtime RPS=100 runs=24 P95_CI=3.6316560688417483 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=25
+PRECISION N=1 wasmtime RPS=100 runs=25 P95_CI=3.487456049943856 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=26
+PRECISION N=1 wasmtime RPS=100 runs=26 P95_CI=3.3445823765577045 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=27
+PRECISION N=1 wasmtime RPS=100 runs=27 P95_CI=3.2175100805839043 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=28
+PRECISION N=1 wasmtime RPS=100 runs=28 P95_CI=3.1114866404863135 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=29
+PRECISION N=1 wasmtime RPS=100 runs=29 P95_CI=3.3204943993213867 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=30
+PRECISION N=1 wasmtime RPS=100 runs=30 P95_CI=3.2219318112241013 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=31
+PRECISION N=1 wasmtime RPS=100 runs=31 P95_CI=3.1115234425801956 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=32
+PRECISION N=1 wasmtime RPS=100 runs=32 P95_CI=3.059789789644998 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=33
+PRECISION N=1 wasmtime RPS=100 runs=33 P95_CI=2.961563613104459 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=34
+PRECISION N=1 wasmtime RPS=100 runs=34 P95_CI=2.889933355281981 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=35
+PRECISION N=1 wasmtime RPS=100 runs=35 P95_CI=2.804971390654986 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=36
+PRECISION N=1 wasmtime RPS=100 runs=36 P95_CI=2.7398841285126228 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=37
+PRECISION N=1 wasmtime RPS=100 runs=37 P95_CI=2.7234939272695717 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=38
+PRECISION N=1 wasmtime RPS=100 runs=38 P95_CI=2.6653915598975115 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=39
+PRECISION N=1 wasmtime RPS=100 runs=39 P95_CI=2.596536677982644 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=40
+PRECISION N=1 wasmtime RPS=100 runs=40 P95_CI=2.533602809844373 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=41
+PRECISION N=1 wasmtime RPS=100 runs=41 P95_CI=2.5261827253275695 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=42
+PRECISION N=1 wasmtime RPS=100 runs=42 P95_CI=2.4930871425555075 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=43
+PRECISION N=1 wasmtime RPS=100 runs=43 P95_CI=2.5437921748954295 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=44
+PRECISION N=1 wasmtime RPS=100 runs=44 P95_CI=2.4925965262504635 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=45
+PRECISION N=1 wasmtime RPS=100 runs=45 P95_CI=2.435642150656747 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=46
+PRECISION N=1 wasmtime RPS=100 runs=46 P95_CI=2.380497989585493 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=47
+PRECISION N=1 wasmtime RPS=100 runs=47 P95_CI=2.328302083899274 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=48
+PRECISION N=1 wasmtime RPS=100 runs=48 P95_CI=2.2993376326151003 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=49
+PRECISION N=1 wasmtime RPS=100 runs=49 P95_CI=2.251014281109968 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=50
+PRECISION N=1 wasmtime RPS=100 runs=50 P95_CI=2.2067929053564717 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=51
+PRECISION N=1 wasmtime RPS=100 runs=51 P95_CI=2.1643606839356306 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=52
+PRECISION N=1 wasmtime RPS=100 runs=52 P95_CI=2.1213580696515844 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=53
+PRECISION N=1 wasmtime RPS=100 runs=53 P95_CI=2.1218798249056143 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=54
+PRECISION N=1 wasmtime RPS=100 runs=54 P95_CI=2.087605667127586 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=55
+PRECISION N=1 wasmtime RPS=100 runs=55 P95_CI=2.070220345723951 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=56
+PRECISION N=1 wasmtime RPS=100 runs=56 P95_CI=2.094897323280314 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=57
+PRECISION N=1 wasmtime RPS=100 runs=57 P95_CI=2.060779074652631 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=58
+PRECISION N=1 wasmtime RPS=100 runs=58 P95_CI=2.024712441425786 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=59
+PRECISION N=1 wasmtime RPS=100 runs=59 P95_CI=2.0197504843216825 accepted=False
+RUN lr wasmtime N=1 RPS=100 REP=60
+PRECISION N=1 wasmtime RPS=100 runs=60 P95_CI=1.9856322640288484 accepted=False
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp6_final_evaluation/lr_onboarding/trace_n1_rps600.json
+Requests: 9000
+Tenants: 1
+SHA-256: ef3a1b88e8d1c280c364d7c2fe32b77a15b4da5f18df5f335fe83760682d0380
+RUN lr wasmtime N=1 RPS=600 REP=1
+PRECISION N=1 wasmtime RPS=600 runs=1 P95_CI=None accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=2
+PRECISION N=1 wasmtime RPS=600 runs=2 P95_CI=63.249641519380084 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=3
+PRECISION N=1 wasmtime RPS=600 runs=3 P95_CI=13.632745234237165 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=4
+PRECISION N=1 wasmtime RPS=600 runs=4 P95_CI=7.149707052594591 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=5
+PRECISION N=1 wasmtime RPS=600 runs=5 P95_CI=5.297196494534998 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=6
+PRECISION N=1 wasmtime RPS=600 runs=6 P95_CI=4.969483834125419 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=7
+PRECISION N=1 wasmtime RPS=600 runs=7 P95_CI=4.346371096424781 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=8
+PRECISION N=1 wasmtime RPS=600 runs=8 P95_CI=3.676599348198712 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=9
+PRECISION N=1 wasmtime RPS=600 runs=9 P95_CI=3.184191722088505 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=10
+PRECISION N=1 wasmtime RPS=600 runs=10 P95_CI=2.8028077894944805 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=11
+PRECISION N=1 wasmtime RPS=600 runs=11 P95_CI=3.1662445467605953 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=12
+PRECISION N=1 wasmtime RPS=600 runs=12 P95_CI=2.922020556289013 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=13
+PRECISION N=1 wasmtime RPS=600 runs=13 P95_CI=2.775857546491814 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=14
+PRECISION N=1 wasmtime RPS=600 runs=14 P95_CI=2.641142576310846 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=15
+PRECISION N=1 wasmtime RPS=600 runs=15 P95_CI=2.488860036248528 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=16
+PRECISION N=1 wasmtime RPS=600 runs=16 P95_CI=2.4073391056177065 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=17
+PRECISION N=1 wasmtime RPS=600 runs=17 P95_CI=2.3208189723310477 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=18
+PRECISION N=1 wasmtime RPS=600 runs=18 P95_CI=2.293822386024304 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=19
+PRECISION N=1 wasmtime RPS=600 runs=19 P95_CI=2.2242961105739867 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=20
+PRECISION N=1 wasmtime RPS=600 runs=20 P95_CI=2.310276189309375 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=21
+PRECISION N=1 wasmtime RPS=600 runs=21 P95_CI=2.349188798919021 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=22
+PRECISION N=1 wasmtime RPS=600 runs=22 P95_CI=2.2846935813036455 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=23
+PRECISION N=1 wasmtime RPS=600 runs=23 P95_CI=2.1791571674517103 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=24
+PRECISION N=1 wasmtime RPS=600 runs=24 P95_CI=2.1580862775798844 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=25
+PRECISION N=1 wasmtime RPS=600 runs=25 P95_CI=2.1080647521870035 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=26
+PRECISION N=1 wasmtime RPS=600 runs=26 P95_CI=2.021025849918482 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=27
+PRECISION N=1 wasmtime RPS=600 runs=27 P95_CI=1.94149921409842 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=28
+PRECISION N=1 wasmtime RPS=600 runs=28 P95_CI=1.870805089577171 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=29
+PRECISION N=1 wasmtime RPS=600 runs=29 P95_CI=1.8396816401319696 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=30
+PRECISION N=1 wasmtime RPS=600 runs=30 P95_CI=1.8033523922757702 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=31
+PRECISION N=1 wasmtime RPS=600 runs=31 P95_CI=1.7431930878387016 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=32
+PRECISION N=1 wasmtime RPS=600 runs=32 P95_CI=1.7355597857773162 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=33
+PRECISION N=1 wasmtime RPS=600 runs=33 P95_CI=1.7433948869468014 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=34
+PRECISION N=1 wasmtime RPS=600 runs=34 P95_CI=1.7500284400276438 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=35
+PRECISION N=1 wasmtime RPS=600 runs=35 P95_CI=1.7014358090570245 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=36
+PRECISION N=1 wasmtime RPS=600 runs=36 P95_CI=1.6988243855144527 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=37
+PRECISION N=1 wasmtime RPS=600 runs=37 P95_CI=1.6667815894709155 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=38
+PRECISION N=1 wasmtime RPS=600 runs=38 P95_CI=1.6888834888252497 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=39
+PRECISION N=1 wasmtime RPS=600 runs=39 P95_CI=1.6536555308943555 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=40
+PRECISION N=1 wasmtime RPS=600 runs=40 P95_CI=1.6154658830689026 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=41
+PRECISION N=1 wasmtime RPS=600 runs=41 P95_CI=1.5977304262538337 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=42
+PRECISION N=1 wasmtime RPS=600 runs=42 P95_CI=1.6091423159392502 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=43
+PRECISION N=1 wasmtime RPS=600 runs=43 P95_CI=1.5922598489100792 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=44
+PRECISION N=1 wasmtime RPS=600 runs=44 P95_CI=1.5553705330752678 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=45
+PRECISION N=1 wasmtime RPS=600 runs=45 P95_CI=1.549260082256344 accepted=False
+RUN lr wasmtime N=1 RPS=600 REP=46
+PRECISION N=1 wasmtime RPS=600 runs=46 P95_CI=1.5158149373696168 accepted=True
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp6_final_evaluation/lr_onboarding/trace_n1_rps2400.json
+Requests: 36000
+Tenants: 1
+SHA-256: 13f4e6482507b1620d7db828cf243b531229c008aace9d71851e2ad9babb0159
+RUN lr wasmtime N=1 RPS=2400 REP=1
+PRECISION N=1 wasmtime RPS=2400 runs=1 P95_CI=None accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=2
+PRECISION N=1 wasmtime RPS=2400 runs=2 P95_CI=10.008328962860519 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=3
+PRECISION N=1 wasmtime RPS=2400 runs=3 P95_CI=2.675462313208467 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=4
+PRECISION N=1 wasmtime RPS=2400 runs=4 P95_CI=3.649938715003468 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=5
+PRECISION N=1 wasmtime RPS=2400 runs=5 P95_CI=2.5391374450638704 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=6
+PRECISION N=1 wasmtime RPS=2400 runs=6 P95_CI=1.925804724715902 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=7
+PRECISION N=1 wasmtime RPS=2400 runs=7 P95_CI=1.5604033203720602 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=8
+PRECISION N=1 wasmtime RPS=2400 runs=8 P95_CI=1.9316307563024704 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=9
+PRECISION N=1 wasmtime RPS=2400 runs=9 P95_CI=1.7510358920892384 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=10
+PRECISION N=1 wasmtime RPS=2400 runs=10 P95_CI=1.5533409749204352 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=11
+PRECISION N=1 wasmtime RPS=2400 runs=11 P95_CI=1.3941825391162057 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=12
+PRECISION N=1 wasmtime RPS=2400 runs=12 P95_CI=1.2572382409668297 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=13
+PRECISION N=1 wasmtime RPS=2400 runs=13 P95_CI=1.2344612255917529 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=14
+PRECISION N=1 wasmtime RPS=2400 runs=14 P95_CI=1.142970156211963 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=15
+PRECISION N=1 wasmtime RPS=2400 runs=15 P95_CI=1.1038392946874571 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=16
+PRECISION N=1 wasmtime RPS=2400 runs=16 P95_CI=1.0266000365422465 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=17
+PRECISION N=1 wasmtime RPS=2400 runs=17 P95_CI=0.9596462449002106 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=18
+PRECISION N=1 wasmtime RPS=2400 runs=18 P95_CI=0.9013873511562084 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=19
+PRECISION N=1 wasmtime RPS=2400 runs=19 P95_CI=0.8560977275719955 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=20
+PRECISION N=1 wasmtime RPS=2400 runs=20 P95_CI=1.0359123943241362 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=21
+PRECISION N=1 wasmtime RPS=2400 runs=21 P95_CI=1.006941641110789 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=22
+PRECISION N=1 wasmtime RPS=2400 runs=22 P95_CI=0.957173733584292 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=23
+PRECISION N=1 wasmtime RPS=2400 runs=23 P95_CI=0.9392387647883257 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=24
+PRECISION N=1 wasmtime RPS=2400 runs=24 P95_CI=0.913133701588443 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=25
+PRECISION N=1 wasmtime RPS=2400 runs=25 P95_CI=0.8808692878708775 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=26
+PRECISION N=1 wasmtime RPS=2400 runs=26 P95_CI=0.8487288132135741 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=27
+PRECISION N=1 wasmtime RPS=2400 runs=27 P95_CI=0.8201932833110981 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=28
+PRECISION N=1 wasmtime RPS=2400 runs=28 P95_CI=0.8132219174005574 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=29
+PRECISION N=1 wasmtime RPS=2400 runs=29 P95_CI=0.7833763121552704 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=30
+PRECISION N=1 wasmtime RPS=2400 runs=30 P95_CI=0.758308149000531 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=31
+PRECISION N=1 wasmtime RPS=2400 runs=31 P95_CI=0.7345845685677955 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=32
+PRECISION N=1 wasmtime RPS=2400 runs=32 P95_CI=0.711990804277843 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=33
+PRECISION N=1 wasmtime RPS=2400 runs=33 P95_CI=0.7042334300127896 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=34
+PRECISION N=1 wasmtime RPS=2400 runs=34 P95_CI=0.6945964006539773 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=35
+PRECISION N=1 wasmtime RPS=2400 runs=35 P95_CI=0.6836980724283969 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=36
+PRECISION N=1 wasmtime RPS=2400 runs=36 P95_CI=0.6651233737799753 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=37
+PRECISION N=1 wasmtime RPS=2400 runs=37 P95_CI=0.6566453702886546 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=38
+PRECISION N=1 wasmtime RPS=2400 runs=38 P95_CI=0.6405981019844356 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=39
+PRECISION N=1 wasmtime RPS=2400 runs=39 P95_CI=0.6280457598797516 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=40
+PRECISION N=1 wasmtime RPS=2400 runs=40 P95_CI=0.6124122495887654 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=41
+PRECISION N=1 wasmtime RPS=2400 runs=41 P95_CI=0.6232572506165225 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=42
+PRECISION N=1 wasmtime RPS=2400 runs=42 P95_CI=0.6464099730024189 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=43
+PRECISION N=1 wasmtime RPS=2400 runs=43 P95_CI=0.639263160982052 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=44
+PRECISION N=1 wasmtime RPS=2400 runs=44 P95_CI=0.6241691796952544 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=45
+PRECISION N=1 wasmtime RPS=2400 runs=45 P95_CI=0.6109862620563908 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=46
+PRECISION N=1 wasmtime RPS=2400 runs=46 P95_CI=0.6052613330147204 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=47
+PRECISION N=1 wasmtime RPS=2400 runs=47 P95_CI=0.6299560351920989 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=48
+PRECISION N=1 wasmtime RPS=2400 runs=48 P95_CI=0.6633816514849186 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=49
+PRECISION N=1 wasmtime RPS=2400 runs=49 P95_CI=0.6525382051785557 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=50
+PRECISION N=1 wasmtime RPS=2400 runs=50 P95_CI=0.6390206698162569 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=51
+PRECISION N=1 wasmtime RPS=2400 runs=51 P95_CI=0.6276902078271913 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=52
+PRECISION N=1 wasmtime RPS=2400 runs=52 P95_CI=0.620600121783587 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=53
+PRECISION N=1 wasmtime RPS=2400 runs=53 P95_CI=0.6087824116638412 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=54
+PRECISION N=1 wasmtime RPS=2400 runs=54 P95_CI=0.5975200934643325 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=55
+PRECISION N=1 wasmtime RPS=2400 runs=55 P95_CI=0.5937143072507204 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=56
+PRECISION N=1 wasmtime RPS=2400 runs=56 P95_CI=0.5827739435969679 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=57
+PRECISION N=1 wasmtime RPS=2400 runs=57 P95_CI=0.5746048398810379 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=58
+PRECISION N=1 wasmtime RPS=2400 runs=58 P95_CI=0.5661915775011475 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=59
+PRECISION N=1 wasmtime RPS=2400 runs=59 P95_CI=0.5595813384300429 accepted=False
+RUN lr wasmtime N=1 RPS=2400 REP=60
+PRECISION N=1 wasmtime RPS=2400 runs=60 P95_CI=0.569889302309444 accepted=False
+WP6 LR ONBOARDING 3/18
+RUN lr docker N=1 RPS=100 REP=1
+PRECISION N=1 docker RPS=100 runs=1 P95_CI=None accepted=False
+RUN lr docker N=1 RPS=100 REP=2
+PRECISION N=1 docker RPS=100 runs=2 P95_CI=24.02383348034332 accepted=False
+RUN lr docker N=1 RPS=100 REP=3
+PRECISION N=1 docker RPS=100 runs=3 P95_CI=7.309602814348162 accepted=False
+RUN lr docker N=1 RPS=100 REP=4
+PRECISION N=1 docker RPS=100 runs=4 P95_CI=7.769164343241541 accepted=False
+RUN lr docker N=1 RPS=100 REP=5
+PRECISION N=1 docker RPS=100 runs=5 P95_CI=5.687508280374299 accepted=False
+RUN lr docker N=1 RPS=100 REP=6
+PRECISION N=1 docker RPS=100 runs=6 P95_CI=4.303919994053277 accepted=False
+RUN lr docker N=1 RPS=100 REP=7
+PRECISION N=1 docker RPS=100 runs=7 P95_CI=4.426352890432422 accepted=False
+RUN lr docker N=1 RPS=100 REP=8
+PRECISION N=1 docker RPS=100 runs=8 P95_CI=4.126851076680409 accepted=False
+RUN lr docker N=1 RPS=100 REP=9
+PRECISION N=1 docker RPS=100 runs=9 P95_CI=4.027676249595352 accepted=False
+RUN lr docker N=1 RPS=100 REP=10
+PRECISION N=1 docker RPS=100 runs=10 P95_CI=3.6620612823809466 accepted=False
+RUN lr docker N=1 RPS=100 REP=11
+PRECISION N=1 docker RPS=100 runs=11 P95_CI=3.3425989531504228 accepted=False
+RUN lr docker N=1 RPS=100 REP=12
+PRECISION N=1 docker RPS=100 runs=12 P95_CI=3.465865368346785 accepted=False
+RUN lr docker N=1 RPS=100 REP=13
+PRECISION N=1 docker RPS=100 runs=13 P95_CI=3.6365613316510683 accepted=False
+RUN lr docker N=1 RPS=100 REP=14
+PRECISION N=1 docker RPS=100 runs=14 P95_CI=3.5989436732616444 accepted=False
+RUN lr docker N=1 RPS=100 REP=15
+PRECISION N=1 docker RPS=100 runs=15 P95_CI=4.0711903129235765 accepted=False
+RUN lr docker N=1 RPS=100 REP=16
+PRECISION N=1 docker RPS=100 runs=16 P95_CI=3.7853227073533624 accepted=False
+RUN lr docker N=1 RPS=100 REP=17
+PRECISION N=1 docker RPS=100 runs=17 P95_CI=3.8299110069211166 accepted=False
+RUN lr docker N=1 RPS=100 REP=18
+PRECISION N=1 docker RPS=100 runs=18 P95_CI=3.6086307881415367 accepted=False
+RUN lr docker N=1 RPS=100 REP=19
+PRECISION N=1 docker RPS=100 runs=19 P95_CI=3.42476517980545 accepted=False
+RUN lr docker N=1 RPS=100 REP=20
+PRECISION N=1 docker RPS=100 runs=20 P95_CI=3.309748307934937 accepted=False
+RUN lr docker N=1 RPS=100 REP=21
+PRECISION N=1 docker RPS=100 runs=21 P95_CI=3.192934591425934 accepted=False
+RUN lr docker N=1 RPS=100 REP=22
+PRECISION N=1 docker RPS=100 runs=22 P95_CI=3.4378257505131438 accepted=False
+RUN lr docker N=1 RPS=100 REP=23
+PRECISION N=1 docker RPS=100 runs=23 P95_CI=3.2761897754210527 accepted=False
+RUN lr docker N=1 RPS=100 REP=24
+PRECISION N=1 docker RPS=100 runs=24 P95_CI=3.2194507450744583 accepted=False
+RUN lr docker N=1 RPS=100 REP=25
+PRECISION N=1 docker RPS=100 runs=25 P95_CI=3.1037835309112043 accepted=False
+RUN lr docker N=1 RPS=100 REP=26
+PRECISION N=1 docker RPS=100 runs=26 P95_CI=3.0593098463968054 accepted=False
+RUN lr docker N=1 RPS=100 REP=27
+PRECISION N=1 docker RPS=100 runs=27 P95_CI=2.9627325576449532 accepted=False
+RUN lr docker N=1 RPS=100 REP=28
+PRECISION N=1 docker RPS=100 runs=28 P95_CI=2.8603827502912966 accepted=False
+RUN lr docker N=1 RPS=100 REP=29
+PRECISION N=1 docker RPS=100 runs=29 P95_CI=2.7557904248767007 accepted=False
+RUN lr docker N=1 RPS=100 REP=30
+PRECISION N=1 docker RPS=100 runs=30 P95_CI=2.6590999840453677 accepted=False
+RUN lr docker N=1 RPS=100 REP=31
+PRECISION N=1 docker RPS=100 runs=31 P95_CI=2.596260784134393 accepted=False
+RUN lr docker N=1 RPS=100 REP=32
+PRECISION N=1 docker RPS=100 runs=32 P95_CI=2.519817062740009 accepted=False
+RUN lr docker N=1 RPS=100 REP=33
+PRECISION N=1 docker RPS=100 runs=33 P95_CI=2.447518218222599 accepted=False
+RUN lr docker N=1 RPS=100 REP=34
+PRECISION N=1 docker RPS=100 runs=34 P95_CI=2.3727855552534196 accepted=False
+RUN lr docker N=1 RPS=100 REP=35
+PRECISION N=1 docker RPS=100 runs=35 P95_CI=2.3053010454837195 accepted=False
+RUN lr docker N=1 RPS=100 REP=36
+PRECISION N=1 docker RPS=100 runs=36 P95_CI=2.247718967177585 accepted=False
+RUN lr docker N=1 RPS=100 REP=37
+PRECISION N=1 docker RPS=100 runs=37 P95_CI=2.2111191061025703 accepted=False
+RUN lr docker N=1 RPS=100 REP=38
+PRECISION N=1 docker RPS=100 runs=38 P95_CI=2.1511113483540467 accepted=False
+RUN lr docker N=1 RPS=100 REP=39
+PRECISION N=1 docker RPS=100 runs=39 P95_CI=2.117045451774123 accepted=False
+RUN lr docker N=1 RPS=100 REP=40
+PRECISION N=1 docker RPS=100 runs=40 P95_CI=2.10154725327306 accepted=False
+RUN lr docker N=1 RPS=100 REP=41
+PRECISION N=1 docker RPS=100 runs=41 P95_CI=2.0480715348803082 accepted=False
+RUN lr docker N=1 RPS=100 REP=42
+PRECISION N=1 docker RPS=100 runs=42 P95_CI=2.0648686989963845 accepted=False
+RUN lr docker N=1 RPS=100 REP=43
+PRECISION N=1 docker RPS=100 runs=43 P95_CI=2.0247163860259194 accepted=False
+RUN lr docker N=1 RPS=100 REP=44
+PRECISION N=1 docker RPS=100 runs=44 P95_CI=1.9780501125096233 accepted=False
+RUN lr docker N=1 RPS=100 REP=45
+PRECISION N=1 docker RPS=100 runs=45 P95_CI=1.9504490508057288 accepted=False
+RUN lr docker N=1 RPS=100 REP=46
+PRECISION N=1 docker RPS=100 runs=46 P95_CI=1.9067312735171815 accepted=False
+RUN lr docker N=1 RPS=100 REP=47
+PRECISION N=1 docker RPS=100 runs=47 P95_CI=1.8711004027115752 accepted=True
+RUN lr docker N=1 RPS=600 REP=1
+PRECISION N=1 docker RPS=600 runs=1 P95_CI=None accepted=False
+RUN lr docker N=1 RPS=600 REP=2
+PRECISION N=1 docker RPS=600 runs=2 P95_CI=109.13657800456981 accepted=False
+RUN lr docker N=1 RPS=600 REP=3
+PRECISION N=1 docker RPS=600 runs=3 P95_CI=21.345456379972234 accepted=False
+RUN lr docker N=1 RPS=600 REP=4
+PRECISION N=1 docker RPS=600 runs=4 P95_CI=11.167576589089826 accepted=False
+RUN lr docker N=1 RPS=600 REP=5
+PRECISION N=1 docker RPS=600 runs=5 P95_CI=7.544029144152695 accepted=False
+RUN lr docker N=1 RPS=600 REP=6
+PRECISION N=1 docker RPS=600 runs=6 P95_CI=7.541273805691659 accepted=False
+RUN lr docker N=1 RPS=600 REP=7
+PRECISION N=1 docker RPS=600 runs=7 P95_CI=6.1921006220337445 accepted=False
+RUN lr docker N=1 RPS=600 REP=8
+PRECISION N=1 docker RPS=600 runs=8 P95_CI=6.341695438115063 accepted=False
+RUN lr docker N=1 RPS=600 REP=9
+PRECISION N=1 docker RPS=600 runs=9 P95_CI=5.6883925441655006 accepted=False
+RUN lr docker N=1 RPS=600 REP=10
+PRECISION N=1 docker RPS=600 runs=10 P95_CI=5.011714018760945 accepted=False
+RUN lr docker N=1 RPS=600 REP=11
+PRECISION N=1 docker RPS=600 runs=11 P95_CI=5.599018188108758 accepted=False
+RUN lr docker N=1 RPS=600 REP=12
+PRECISION N=1 docker RPS=600 runs=12 P95_CI=5.828940482929346 accepted=False
+RUN lr docker N=1 RPS=600 REP=13
+PRECISION N=1 docker RPS=600 runs=13 P95_CI=6.029349050231218 accepted=False
+RUN lr docker N=1 RPS=600 REP=14
+PRECISION N=1 docker RPS=600 runs=14 P95_CI=5.541904677121797 accepted=False
+RUN lr docker N=1 RPS=600 REP=15
+PRECISION N=1 docker RPS=600 runs=15 P95_CI=5.198893337264426 accepted=False
+RUN lr docker N=1 RPS=600 REP=16
+PRECISION N=1 docker RPS=600 runs=16 P95_CI=4.942494630680517 accepted=False
+RUN lr docker N=1 RPS=600 REP=17
+PRECISION N=1 docker RPS=600 runs=17 P95_CI=5.151042421293778 accepted=False
+RUN lr docker N=1 RPS=600 REP=18
+PRECISION N=1 docker RPS=600 runs=18 P95_CI=5.208421668074168 accepted=False
+RUN lr docker N=1 RPS=600 REP=19
+PRECISION N=1 docker RPS=600 runs=19 P95_CI=5.236751738248501 accepted=False
+RUN lr docker N=1 RPS=600 REP=20
+PRECISION N=1 docker RPS=600 runs=20 P95_CI=5.096838392142368 accepted=False
+RUN lr docker N=1 RPS=600 REP=21
+PRECISION N=1 docker RPS=600 runs=21 P95_CI=4.862189865442238 accepted=False
+RUN lr docker N=1 RPS=600 REP=22
+PRECISION N=1 docker RPS=600 runs=22 P95_CI=4.635865300447261 accepted=False
+RUN lr docker N=1 RPS=600 REP=23
+PRECISION N=1 docker RPS=600 runs=23 P95_CI=4.452683456781277 accepted=False
+RUN lr docker N=1 RPS=600 REP=24
+PRECISION N=1 docker RPS=600 runs=24 P95_CI=4.271950187382455 accepted=False
+RUN lr docker N=1 RPS=600 REP=25
+PRECISION N=1 docker RPS=600 runs=25 P95_CI=4.268896668478509 accepted=False
+RUN lr docker N=1 RPS=600 REP=26
+PRECISION N=1 docker RPS=600 runs=26 P95_CI=4.093667657104732 accepted=False
+RUN lr docker N=1 RPS=600 REP=27
+PRECISION N=1 docker RPS=600 runs=27 P95_CI=3.9482609010492595 accepted=False
+RUN lr docker N=1 RPS=600 REP=28
+PRECISION N=1 docker RPS=600 runs=28 P95_CI=3.7975176967214606 accepted=False
+RUN lr docker N=1 RPS=600 REP=29
+PRECISION N=1 docker RPS=600 runs=29 P95_CI=3.678905526069874 accepted=False
+RUN lr docker N=1 RPS=600 REP=30
+PRECISION N=1 docker RPS=600 runs=30 P95_CI=3.576094096105774 accepted=False
+RUN lr docker N=1 RPS=600 REP=31
+PRECISION N=1 docker RPS=600 runs=31 P95_CI=3.4682775590658346 accepted=False
+RUN lr docker N=1 RPS=600 REP=32
+PRECISION N=1 docker RPS=600 runs=32 P95_CI=3.3655639393794097 accepted=False
+RUN lr docker N=1 RPS=600 REP=33
+PRECISION N=1 docker RPS=600 runs=33 P95_CI=3.273242351890518 accepted=False
+RUN lr docker N=1 RPS=600 REP=34
+PRECISION N=1 docker RPS=600 runs=34 P95_CI=3.1716780853936024 accepted=False
+RUN lr docker N=1 RPS=600 REP=35
+PRECISION N=1 docker RPS=600 runs=35 P95_CI=3.0783860742124407 accepted=False
+RUN lr docker N=1 RPS=600 REP=36
+PRECISION N=1 docker RPS=600 runs=36 P95_CI=3.037981588373499 accepted=False
+RUN lr docker N=1 RPS=600 REP=37
+PRECISION N=1 docker RPS=600 runs=37 P95_CI=2.9841580629058346 accepted=False
+RUN lr docker N=1 RPS=600 REP=38
+PRECISION N=1 docker RPS=600 runs=38 P95_CI=2.97522640981166 accepted=False
+RUN lr docker N=1 RPS=600 REP=39
+PRECISION N=1 docker RPS=600 runs=39 P95_CI=2.897094158747035 accepted=False
+RUN lr docker N=1 RPS=600 REP=40
+PRECISION N=1 docker RPS=600 runs=40 P95_CI=2.8448607587644092 accepted=False
+RUN lr docker N=1 RPS=600 REP=41
+PRECISION N=1 docker RPS=600 runs=41 P95_CI=2.7995709221204343 accepted=False
+RUN lr docker N=1 RPS=600 REP=42
+PRECISION N=1 docker RPS=600 runs=42 P95_CI=2.7594348594092195 accepted=False
+RUN lr docker N=1 RPS=600 REP=43
+PRECISION N=1 docker RPS=600 runs=43 P95_CI=2.6924529812220612 accepted=False
+RUN lr docker N=1 RPS=600 REP=44
+PRECISION N=1 docker RPS=600 runs=44 P95_CI=2.6290371189686867 accepted=False
+RUN lr docker N=1 RPS=600 REP=45
+PRECISION N=1 docker RPS=600 runs=45 P95_CI=2.6456799672911573 accepted=False
+RUN lr docker N=1 RPS=600 REP=46
+PRECISION N=1 docker RPS=600 runs=46 P95_CI=2.661419686740837 accepted=False
+RUN lr docker N=1 RPS=600 REP=47
+PRECISION N=1 docker RPS=600 runs=47 P95_CI=2.6033297332909946 accepted=False
+RUN lr docker N=1 RPS=600 REP=48
+PRECISION N=1 docker RPS=600 runs=48 P95_CI=2.55504890472121 accepted=False
+RUN lr docker N=1 RPS=600 REP=49
+PRECISION N=1 docker RPS=600 runs=49 P95_CI=2.519679069644649 accepted=False
+RUN lr docker N=1 RPS=600 REP=50
+PRECISION N=1 docker RPS=600 runs=50 P95_CI=2.492205069676372 accepted=False
+RUN lr docker N=1 RPS=600 REP=51
+PRECISION N=1 docker RPS=600 runs=51 P95_CI=2.473302912611863 accepted=False
+RUN lr docker N=1 RPS=600 REP=52
+PRECISION N=1 docker RPS=600 runs=52 P95_CI=2.4640302689448284 accepted=False
+RUN lr docker N=1 RPS=600 REP=53
+PRECISION N=1 docker RPS=600 runs=53 P95_CI=2.432708390469268 accepted=False
+RUN lr docker N=1 RPS=600 REP=54
+PRECISION N=1 docker RPS=600 runs=54 P95_CI=2.394700713502699 accepted=False
+RUN lr docker N=1 RPS=600 REP=55
+PRECISION N=1 docker RPS=600 runs=55 P95_CI=2.379490148189469 accepted=False
+RUN lr docker N=1 RPS=600 REP=56
+PRECISION N=1 docker RPS=600 runs=56 P95_CI=2.4365524958830362 accepted=False
+RUN lr docker N=1 RPS=600 REP=57
+PRECISION N=1 docker RPS=600 runs=57 P95_CI=2.4481921456825364 accepted=False
+RUN lr docker N=1 RPS=600 REP=58
+PRECISION N=1 docker RPS=600 runs=58 P95_CI=2.410678598212984 accepted=False
+RUN lr docker N=1 RPS=600 REP=59
+PRECISION N=1 docker RPS=600 runs=59 P95_CI=2.372078965439013 accepted=False
+RUN lr docker N=1 RPS=600 REP=60
+PRECISION N=1 docker RPS=600 runs=60 P95_CI=2.3355305692977586 accepted=False
+RUN lr docker N=1 RPS=2400 REP=1
+PRECISION N=1 docker RPS=2400 runs=1 P95_CI=None accepted=False
+RUN lr docker N=1 RPS=2400 REP=2
+PRECISION N=1 docker RPS=2400 runs=2 P95_CI=0.5607587613800857 accepted=False
+RUN lr docker N=1 RPS=2400 REP=3
+PRECISION N=1 docker RPS=2400 runs=3 P95_CI=3.9359131941006757 accepted=False
+RUN lr docker N=1 RPS=2400 REP=4
+PRECISION N=1 docker RPS=2400 runs=4 P95_CI=2.588230944803726 accepted=False
+RUN lr docker N=1 RPS=2400 REP=5
+PRECISION N=1 docker RPS=2400 runs=5 P95_CI=1.8016217365904221 accepted=False
+RUN lr docker N=1 RPS=2400 REP=6
+PRECISION N=1 docker RPS=2400 runs=6 P95_CI=1.573586837885202 accepted=False
+RUN lr docker N=1 RPS=2400 REP=7
+PRECISION N=1 docker RPS=2400 runs=7 P95_CI=1.3269049193247118 accepted=False
+RUN lr docker N=1 RPS=2400 REP=8
+PRECISION N=1 docker RPS=2400 runs=8 P95_CI=1.167491098353699 accepted=False
+RUN lr docker N=1 RPS=2400 REP=9
+PRECISION N=1 docker RPS=2400 runs=9 P95_CI=1.0372500220672114 accepted=False
+RUN lr docker N=1 RPS=2400 REP=10
+PRECISION N=1 docker RPS=2400 runs=10 P95_CI=0.9585555991311282 accepted=False
+RUN lr docker N=1 RPS=2400 REP=11
+PRECISION N=1 docker RPS=2400 runs=11 P95_CI=0.8842655154417421 accepted=False
+RUN lr docker N=1 RPS=2400 REP=12
+PRECISION N=1 docker RPS=2400 runs=12 P95_CI=0.8031813672577621 accepted=False
+RUN lr docker N=1 RPS=2400 REP=13
+PRECISION N=1 docker RPS=2400 runs=13 P95_CI=1.0328149174584302 accepted=False
+RUN lr docker N=1 RPS=2400 REP=14
+PRECISION N=1 docker RPS=2400 runs=14 P95_CI=1.1974258784790117 accepted=False
+RUN lr docker N=1 RPS=2400 REP=15
+PRECISION N=1 docker RPS=2400 runs=15 P95_CI=1.3490636957826196 accepted=False
+RUN lr docker N=1 RPS=2400 REP=16
+PRECISION N=1 docker RPS=2400 runs=16 P95_CI=1.2907898648742187 accepted=False
+RUN lr docker N=1 RPS=2400 REP=17
+PRECISION N=1 docker RPS=2400 runs=17 P95_CI=1.313817778268071 accepted=False
+RUN lr docker N=1 RPS=2400 REP=18
+PRECISION N=1 docker RPS=2400 runs=18 P95_CI=1.233004832942832 accepted=False
+RUN lr docker N=1 RPS=2400 REP=19
+PRECISION N=1 docker RPS=2400 runs=19 P95_CI=1.162207107835442 accepted=False
+RUN lr docker N=1 RPS=2400 REP=20
+PRECISION N=1 docker RPS=2400 runs=20 P95_CI=1.0984379110138796 accepted=False
+RUN lr docker N=1 RPS=2400 REP=21
+PRECISION N=1 docker RPS=2400 runs=21 P95_CI=1.0433661530356722 accepted=False
+RUN lr docker N=1 RPS=2400 REP=22
+PRECISION N=1 docker RPS=2400 runs=22 P95_CI=0.9978954309415913 accepted=False
+RUN lr docker N=1 RPS=2400 REP=23
+PRECISION N=1 docker RPS=2400 runs=23 P95_CI=0.9509639925983284 accepted=False
+RUN lr docker N=1 RPS=2400 REP=24
+PRECISION N=1 docker RPS=2400 runs=24 P95_CI=0.9898130910364353 accepted=False
+RUN lr docker N=1 RPS=2400 REP=25
+PRECISION N=1 docker RPS=2400 runs=25 P95_CI=1.2927464735346303 accepted=False
+RUN lr docker N=1 RPS=2400 REP=26
+PRECISION N=1 docker RPS=2400 runs=26 P95_CI=1.243160159626372 accepted=False
+RUN lr docker N=1 RPS=2400 REP=27
+PRECISION N=1 docker RPS=2400 runs=27 P95_CI=1.2448187128700643 accepted=False
+RUN lr docker N=1 RPS=2400 REP=28
+PRECISION N=1 docker RPS=2400 runs=28 P95_CI=1.213162481836648 accepted=False
+RUN lr docker N=1 RPS=2400 REP=29
+PRECISION N=1 docker RPS=2400 runs=29 P95_CI=1.171744660395365 accepted=False
+RUN lr docker N=1 RPS=2400 REP=30
+PRECISION N=1 docker RPS=2400 runs=30 P95_CI=1.1305279504547932 accepted=False
+RUN lr docker N=1 RPS=2400 REP=31
+PRECISION N=1 docker RPS=2400 runs=31 P95_CI=1.0929501121010923 accepted=False
+RUN lr docker N=1 RPS=2400 REP=32
+PRECISION N=1 docker RPS=2400 runs=32 P95_CI=1.0638736872540726 accepted=False
+RUN lr docker N=1 RPS=2400 REP=33
+PRECISION N=1 docker RPS=2400 runs=33 P95_CI=1.0298426628547497 accepted=False
+RUN lr docker N=1 RPS=2400 REP=34
+PRECISION N=1 docker RPS=2400 runs=34 P95_CI=1.0028859352821544 accepted=False
+RUN lr docker N=1 RPS=2400 REP=35
+PRECISION N=1 docker RPS=2400 runs=35 P95_CI=0.9728378962059003 accepted=False
+RUN lr docker N=1 RPS=2400 REP=36
+PRECISION N=1 docker RPS=2400 runs=36 P95_CI=0.9446432732230133 accepted=False
+RUN lr docker N=1 RPS=2400 REP=37
+PRECISION N=1 docker RPS=2400 runs=37 P95_CI=0.9338357335074738 accepted=False
+RUN lr docker N=1 RPS=2400 REP=38
+PRECISION N=1 docker RPS=2400 runs=38 P95_CI=0.9081120189900507 accepted=False
+RUN lr docker N=1 RPS=2400 REP=39
+PRECISION N=1 docker RPS=2400 runs=39 P95_CI=0.8845059908677844 accepted=False
+RUN lr docker N=1 RPS=2400 REP=40
+PRECISION N=1 docker RPS=2400 runs=40 P95_CI=0.8764053986989756 accepted=False
+RUN lr docker N=1 RPS=2400 REP=41
+PRECISION N=1 docker RPS=2400 runs=41 P95_CI=0.8573056811435587 accepted=False
+RUN lr docker N=1 RPS=2400 REP=42
+PRECISION N=1 docker RPS=2400 runs=42 P95_CI=0.8362238676651302 accepted=False
+RUN lr docker N=1 RPS=2400 REP=43
+PRECISION N=1 docker RPS=2400 runs=43 P95_CI=0.8165987162060642 accepted=False
+RUN lr docker N=1 RPS=2400 REP=44
+PRECISION N=1 docker RPS=2400 runs=44 P95_CI=0.8004904306683499 accepted=False
+RUN lr docker N=1 RPS=2400 REP=45
+PRECISION N=1 docker RPS=2400 runs=45 P95_CI=0.7830569777778744 accepted=False
+RUN lr docker N=1 RPS=2400 REP=46
+PRECISION N=1 docker RPS=2400 runs=46 P95_CI=0.7660300214406585 accepted=False
+RUN lr docker N=1 RPS=2400 REP=47
+PRECISION N=1 docker RPS=2400 runs=47 P95_CI=0.7544215574592739 accepted=False
+RUN lr docker N=1 RPS=2400 REP=48
+PRECISION N=1 docker RPS=2400 runs=48 P95_CI=0.7415307089922476 accepted=False
+RUN lr docker N=1 RPS=2400 REP=49
+PRECISION N=1 docker RPS=2400 runs=49 P95_CI=0.7289679529352496 accepted=False
+RUN lr docker N=1 RPS=2400 REP=50
+PRECISION N=1 docker RPS=2400 runs=50 P95_CI=0.7164649175644889 accepted=False
+RUN lr docker N=1 RPS=2400 REP=51
+PRECISION N=1 docker RPS=2400 runs=51 P95_CI=0.7025875874573461 accepted=False
+RUN lr docker N=1 RPS=2400 REP=52
+PRECISION N=1 docker RPS=2400 runs=52 P95_CI=0.6891875402246758 accepted=False
+RUN lr docker N=1 RPS=2400 REP=53
+PRECISION N=1 docker RPS=2400 runs=53 P95_CI=0.6786801747892742 accepted=False
+RUN lr docker N=1 RPS=2400 REP=54
+PRECISION N=1 docker RPS=2400 runs=54 P95_CI=0.6686249899697027 accepted=False
+RUN lr docker N=1 RPS=2400 REP=55
+PRECISION N=1 docker RPS=2400 runs=55 P95_CI=0.6598840739595887 accepted=False
+RUN lr docker N=1 RPS=2400 REP=56
+PRECISION N=1 docker RPS=2400 runs=56 P95_CI=0.6489950787449754 accepted=False
+RUN lr docker N=1 RPS=2400 REP=57
+PRECISION N=1 docker RPS=2400 runs=57 P95_CI=0.637660952158197 accepted=False
+RUN lr docker N=1 RPS=2400 REP=58
+PRECISION N=1 docker RPS=2400 runs=58 P95_CI=0.6274057273126868 accepted=False
+RUN lr docker N=1 RPS=2400 REP=59
+PRECISION N=1 docker RPS=2400 runs=59 P95_CI=0.6190292059366772 accepted=False
+RUN lr docker N=1 RPS=2400 REP=60
+PRECISION N=1 docker RPS=2400 runs=60 P95_CI=0.6088885362298921 accepted=False
+WP6 LR ONBOARDING 6/18
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp6_final_evaluation/lr_onboarding/trace_n20_rps100.json
+Requests: 1500
+Tenants: 20
+SHA-256: cfe88a71361b0c370bb022766f7465631a557644dd805027a5f6050f4680a8fe
+RUN lr wasmtime N=20 RPS=100 REP=1
+PRECISION N=20 wasmtime RPS=100 runs=1 P95_CI=None accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=2
+PRECISION N=20 wasmtime RPS=100 runs=2 P95_CI=106.60779636409396 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=3
+PRECISION N=20 wasmtime RPS=100 runs=3 P95_CI=20.960549059135108 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=4
+PRECISION N=20 wasmtime RPS=100 runs=4 P95_CI=14.556816315678496 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=5
+PRECISION N=20 wasmtime RPS=100 runs=5 P95_CI=10.068773265278113 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=6
+PRECISION N=20 wasmtime RPS=100 runs=6 P95_CI=7.715203536019236 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=7
+PRECISION N=20 wasmtime RPS=100 runs=7 P95_CI=6.550305022729197 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=8
+PRECISION N=20 wasmtime RPS=100 runs=8 P95_CI=7.177504462823687 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=9
+PRECISION N=20 wasmtime RPS=100 runs=9 P95_CI=6.282129479577751 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=10
+PRECISION N=20 wasmtime RPS=100 runs=10 P95_CI=5.7476938474997095 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=11
+PRECISION N=20 wasmtime RPS=100 runs=11 P95_CI=5.532673655204538 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=12
+PRECISION N=20 wasmtime RPS=100 runs=12 P95_CI=5.081339492837156 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=13
+PRECISION N=20 wasmtime RPS=100 runs=13 P95_CI=5.1452696655295345 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=14
+PRECISION N=20 wasmtime RPS=100 runs=14 P95_CI=4.7297412932263025 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=15
+PRECISION N=20 wasmtime RPS=100 runs=15 P95_CI=4.412800516428518 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=16
+PRECISION N=20 wasmtime RPS=100 runs=16 P95_CI=4.559761578388665 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=17
+PRECISION N=20 wasmtime RPS=100 runs=17 P95_CI=4.305764207104967 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=18
+PRECISION N=20 wasmtime RPS=100 runs=18 P95_CI=4.185650986275888 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=19
+PRECISION N=20 wasmtime RPS=100 runs=19 P95_CI=4.239021677101367 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=20
+PRECISION N=20 wasmtime RPS=100 runs=20 P95_CI=4.469292042001491 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=21
+PRECISION N=20 wasmtime RPS=100 runs=21 P95_CI=4.263946081759209 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=22
+PRECISION N=20 wasmtime RPS=100 runs=22 P95_CI=4.064291647909648 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=23
+PRECISION N=20 wasmtime RPS=100 runs=23 P95_CI=3.872188020199487 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=24
+PRECISION N=20 wasmtime RPS=100 runs=24 P95_CI=3.711930889167476 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=25
+PRECISION N=20 wasmtime RPS=100 runs=25 P95_CI=3.553137116945725 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=26
+PRECISION N=20 wasmtime RPS=100 runs=26 P95_CI=3.408498842268644 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=27
+PRECISION N=20 wasmtime RPS=100 runs=27 P95_CI=3.3579759040498014 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=28
+PRECISION N=20 wasmtime RPS=100 runs=28 P95_CI=3.2296155263164965 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=29
+PRECISION N=20 wasmtime RPS=100 runs=29 P95_CI=3.2295247019686455 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=30
+PRECISION N=20 wasmtime RPS=100 runs=30 P95_CI=3.1534735533806173 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=31
+PRECISION N=20 wasmtime RPS=100 runs=31 P95_CI=3.0756717946656416 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=32
+PRECISION N=20 wasmtime RPS=100 runs=32 P95_CI=2.9740234542568498 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=33
+PRECISION N=20 wasmtime RPS=100 runs=33 P95_CI=3.092099283346092 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=34
+PRECISION N=20 wasmtime RPS=100 runs=34 P95_CI=3.0917289471199503 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=35
+PRECISION N=20 wasmtime RPS=100 runs=35 P95_CI=3.0290126947190976 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=36
+PRECISION N=20 wasmtime RPS=100 runs=36 P95_CI=3.0878816761207504 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=37
+PRECISION N=20 wasmtime RPS=100 runs=37 P95_CI=3.0909827899934523 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=38
+PRECISION N=20 wasmtime RPS=100 runs=38 P95_CI=3.1576301890691183 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=39
+PRECISION N=20 wasmtime RPS=100 runs=39 P95_CI=3.0850595424395584 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=40
+PRECISION N=20 wasmtime RPS=100 runs=40 P95_CI=3.0579678679786286 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=41
+PRECISION N=20 wasmtime RPS=100 runs=41 P95_CI=2.980016219533109 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=42
+PRECISION N=20 wasmtime RPS=100 runs=42 P95_CI=2.9061163175238978 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=43
+PRECISION N=20 wasmtime RPS=100 runs=43 P95_CI=2.853724554528821 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=44
+PRECISION N=20 wasmtime RPS=100 runs=44 P95_CI=2.7904336538014225 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=45
+PRECISION N=20 wasmtime RPS=100 runs=45 P95_CI=2.7351087906400595 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=46
+PRECISION N=20 wasmtime RPS=100 runs=46 P95_CI=2.673670479491591 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=47
+PRECISION N=20 wasmtime RPS=100 runs=47 P95_CI=2.620070764476192 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=48
+PRECISION N=20 wasmtime RPS=100 runs=48 P95_CI=2.563399005068726 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=49
+PRECISION N=20 wasmtime RPS=100 runs=49 P95_CI=2.512410408514435 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=50
+PRECISION N=20 wasmtime RPS=100 runs=50 P95_CI=2.460293981955306 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=51
+PRECISION N=20 wasmtime RPS=100 runs=51 P95_CI=2.412898001893826 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=52
+PRECISION N=20 wasmtime RPS=100 runs=52 P95_CI=2.3824730282928863 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=53
+PRECISION N=20 wasmtime RPS=100 runs=53 P95_CI=2.348924419132293 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=54
+PRECISION N=20 wasmtime RPS=100 runs=54 P95_CI=2.3152358599485683 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=55
+PRECISION N=20 wasmtime RPS=100 runs=55 P95_CI=2.300170499415041 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=56
+PRECISION N=20 wasmtime RPS=100 runs=56 P95_CI=2.2668151394265106 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=57
+PRECISION N=20 wasmtime RPS=100 runs=57 P95_CI=2.2289494072480247 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=58
+PRECISION N=20 wasmtime RPS=100 runs=58 P95_CI=2.189325025057805 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=59
+PRECISION N=20 wasmtime RPS=100 runs=59 P95_CI=2.157524143003935 accepted=False
+RUN lr wasmtime N=20 RPS=100 REP=60
+PRECISION N=20 wasmtime RPS=100 runs=60 P95_CI=2.125616374417772 accepted=False
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp6_final_evaluation/lr_onboarding/trace_n20_rps600.json
+Requests: 9000
+Tenants: 20
+SHA-256: 75eaffeb0c6728ff33cb78628264e3520902c39462ea740395aadca13ed2eb7b
+RUN lr wasmtime N=20 RPS=600 REP=1
+PRECISION N=20 wasmtime RPS=600 runs=1 P95_CI=None accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=2
+PRECISION N=20 wasmtime RPS=600 runs=2 P95_CI=80.98966218542768 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=3
+PRECISION N=20 wasmtime RPS=600 runs=3 P95_CI=18.513047908858248 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=4
+PRECISION N=20 wasmtime RPS=600 runs=4 P95_CI=11.292436699354841 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=5
+PRECISION N=20 wasmtime RPS=600 runs=5 P95_CI=7.631445311150314 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=6
+PRECISION N=20 wasmtime RPS=600 runs=6 P95_CI=6.276952749347339 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=7
+PRECISION N=20 wasmtime RPS=600 runs=7 P95_CI=5.079441933516 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=8
+PRECISION N=20 wasmtime RPS=600 runs=8 P95_CI=4.2677271588939965 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=9
+PRECISION N=20 wasmtime RPS=600 runs=9 P95_CI=3.759917658555392 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=10
+PRECISION N=20 wasmtime RPS=600 runs=10 P95_CI=3.443448772065597 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=11
+PRECISION N=20 wasmtime RPS=600 runs=11 P95_CI=3.103267169433668 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=12
+PRECISION N=20 wasmtime RPS=600 runs=12 P95_CI=3.454651687411252 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=13
+PRECISION N=20 wasmtime RPS=600 runs=13 P95_CI=3.145490797287904 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=14
+PRECISION N=20 wasmtime RPS=600 runs=14 P95_CI=2.920747672580681 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=15
+PRECISION N=20 wasmtime RPS=600 runs=15 P95_CI=2.9057767942115524 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=16
+PRECISION N=20 wasmtime RPS=600 runs=16 P95_CI=2.723468379445138 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=17
+PRECISION N=20 wasmtime RPS=600 runs=17 P95_CI=2.5963025319340414 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=18
+PRECISION N=20 wasmtime RPS=600 runs=18 P95_CI=2.437985419519504 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=19
+PRECISION N=20 wasmtime RPS=600 runs=19 P95_CI=2.3490113399961214 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=20
+PRECISION N=20 wasmtime RPS=600 runs=20 P95_CI=2.447823305852846 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=21
+PRECISION N=20 wasmtime RPS=600 runs=21 P95_CI=2.373571205510233 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=22
+PRECISION N=20 wasmtime RPS=600 runs=22 P95_CI=2.273855760647397 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=23
+PRECISION N=20 wasmtime RPS=600 runs=23 P95_CI=2.1825498640748897 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=24
+PRECISION N=20 wasmtime RPS=600 runs=24 P95_CI=2.0842876634289547 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=25
+PRECISION N=20 wasmtime RPS=600 runs=25 P95_CI=2.1488348841770586 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=26
+PRECISION N=20 wasmtime RPS=600 runs=26 P95_CI=2.1287641411876894 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=27
+PRECISION N=20 wasmtime RPS=600 runs=27 P95_CI=2.128082491337364 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=28
+PRECISION N=20 wasmtime RPS=600 runs=28 P95_CI=2.047854240454393 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=29
+PRECISION N=20 wasmtime RPS=600 runs=29 P95_CI=2.074535370965259 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=30
+PRECISION N=20 wasmtime RPS=600 runs=30 P95_CI=2.0474686524347425 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=31
+PRECISION N=20 wasmtime RPS=600 runs=31 P95_CI=1.9773717030924807 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=32
+PRECISION N=20 wasmtime RPS=600 runs=32 P95_CI=1.9205191302339468 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=33
+PRECISION N=20 wasmtime RPS=600 runs=33 P95_CI=1.9064008074185044 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=34
+PRECISION N=20 wasmtime RPS=600 runs=34 P95_CI=1.87349588962041 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=35
+PRECISION N=20 wasmtime RPS=600 runs=35 P95_CI=1.854211893304309 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=36
+PRECISION N=20 wasmtime RPS=600 runs=36 P95_CI=1.8408260537939596 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=37
+PRECISION N=20 wasmtime RPS=600 runs=37 P95_CI=1.7958959631160418 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=38
+PRECISION N=20 wasmtime RPS=600 runs=38 P95_CI=1.7463534484803398 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=39
+PRECISION N=20 wasmtime RPS=600 runs=39 P95_CI=1.7153893224894505 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=40
+PRECISION N=20 wasmtime RPS=600 runs=40 P95_CI=1.6726376488594281 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=41
+PRECISION N=20 wasmtime RPS=600 runs=41 P95_CI=1.670255377072073 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=42
+PRECISION N=20 wasmtime RPS=600 runs=42 P95_CI=1.6826625695991717 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=43
+PRECISION N=20 wasmtime RPS=600 runs=43 P95_CI=1.6484078278780643 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=44
+PRECISION N=20 wasmtime RPS=600 runs=44 P95_CI=1.620997622466076 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=45
+PRECISION N=20 wasmtime RPS=600 runs=45 P95_CI=1.5838791503791325 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=46
+PRECISION N=20 wasmtime RPS=600 runs=46 P95_CI=1.6018232481740866 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=47
+PRECISION N=20 wasmtime RPS=600 runs=47 P95_CI=1.579545935942474 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=48
+PRECISION N=20 wasmtime RPS=600 runs=48 P95_CI=1.5462351291119565 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=49
+PRECISION N=20 wasmtime RPS=600 runs=49 P95_CI=1.6147071234525645 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=50
+PRECISION N=20 wasmtime RPS=600 runs=50 P95_CI=1.5872463035739526 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=51
+PRECISION N=20 wasmtime RPS=600 runs=51 P95_CI=1.5567709958777192 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=52
+PRECISION N=20 wasmtime RPS=600 runs=52 P95_CI=1.5862651985107603 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=53
+PRECISION N=20 wasmtime RPS=600 runs=53 P95_CI=1.5695526267852384 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=54
+PRECISION N=20 wasmtime RPS=600 runs=54 P95_CI=1.563968875253158 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=55
+PRECISION N=20 wasmtime RPS=600 runs=55 P95_CI=1.5449926737119508 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=56
+PRECISION N=20 wasmtime RPS=600 runs=56 P95_CI=1.5243010888312727 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=57
+PRECISION N=20 wasmtime RPS=600 runs=57 P95_CI=1.508666629117121 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=58
+PRECISION N=20 wasmtime RPS=600 runs=58 P95_CI=1.4823142869503316 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=59
+PRECISION N=20 wasmtime RPS=600 runs=59 P95_CI=1.4712170635190827 accepted=False
+RUN lr wasmtime N=20 RPS=600 REP=60
+PRECISION N=20 wasmtime RPS=600 runs=60 P95_CI=1.4623148986433134 accepted=False
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp6_final_evaluation/lr_onboarding/trace_n20_rps2400.json
+Requests: 36000
+Tenants: 20
+SHA-256: 534c2dea2f852c65dcda54376ce712f2995f33f0d945b2cc01d1d8c855dea867
+RUN lr wasmtime N=20 RPS=2400 REP=1
+PRECISION N=20 wasmtime RPS=2400 runs=1 P95_CI=None accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=2
+PRECISION N=20 wasmtime RPS=2400 runs=2 P95_CI=6.51034808379782 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=3
+PRECISION N=20 wasmtime RPS=2400 runs=3 P95_CI=6.478812385366907 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=4
+PRECISION N=20 wasmtime RPS=2400 runs=4 P95_CI=3.4043531200078827 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=5
+PRECISION N=20 wasmtime RPS=2400 runs=5 P95_CI=2.5908439108098724 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=6
+PRECISION N=20 wasmtime RPS=2400 runs=6 P95_CI=2.0091462419405572 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=7
+PRECISION N=20 wasmtime RPS=2400 runs=7 P95_CI=1.8674435841347918 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=8
+PRECISION N=20 wasmtime RPS=2400 runs=8 P95_CI=1.6415299432297135 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=9
+PRECISION N=20 wasmtime RPS=2400 runs=9 P95_CI=1.418450027263211 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=10
+PRECISION N=20 wasmtime RPS=2400 runs=10 P95_CI=1.2569439148439048 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=11
+PRECISION N=20 wasmtime RPS=2400 runs=11 P95_CI=1.1604290442257388 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=12
+PRECISION N=20 wasmtime RPS=2400 runs=12 P95_CI=1.2018492833498562 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=13
+PRECISION N=20 wasmtime RPS=2400 runs=13 P95_CI=1.1046536072512965 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=14
+PRECISION N=20 wasmtime RPS=2400 runs=14 P95_CI=1.0869646792807766 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=15
+PRECISION N=20 wasmtime RPS=2400 runs=15 P95_CI=1.0114519227502206 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=16
+PRECISION N=20 wasmtime RPS=2400 runs=16 P95_CI=0.9603486502942524 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=17
+PRECISION N=20 wasmtime RPS=2400 runs=17 P95_CI=0.9194758890898632 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=18
+PRECISION N=20 wasmtime RPS=2400 runs=18 P95_CI=0.9574549115895595 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=19
+PRECISION N=20 wasmtime RPS=2400 runs=19 P95_CI=0.9240672943103762 accepted=False
+RUN lr wasmtime N=20 RPS=2400 REP=20
+PRECISION N=20 wasmtime RPS=2400 runs=20 P95_CI=0.8742898449103222 accepted=True
+WP6 LR ONBOARDING 9/18
+RUN lr docker N=20 RPS=100 REP=1
+PRECISION N=20 docker RPS=100 runs=1 P95_CI=None accepted=False
+RUN lr docker N=20 RPS=100 REP=2
+PRECISION N=20 docker RPS=100 runs=2 P95_CI=84.35943255677411 accepted=False
+RUN lr docker N=20 RPS=100 REP=3
+PRECISION N=20 docker RPS=100 runs=3 P95_CI=37.3342052266904 accepted=False
+RUN lr docker N=20 RPS=100 REP=4
+PRECISION N=20 docker RPS=100 runs=4 P95_CI=25.948198843459803 accepted=False
+RUN lr docker N=20 RPS=100 REP=5
+PRECISION N=20 docker RPS=100 runs=5 P95_CI=17.746166761263098 accepted=False
+RUN lr docker N=20 RPS=100 REP=6
+PRECISION N=20 docker RPS=100 runs=6 P95_CI=13.492474491181273 accepted=False
+RUN lr docker N=20 RPS=100 REP=7
+PRECISION N=20 docker RPS=100 runs=7 P95_CI=10.860673282230808 accepted=False
+RUN lr docker N=20 RPS=100 REP=8
+PRECISION N=20 docker RPS=100 runs=8 P95_CI=10.902699063128736 accepted=False
+RUN lr docker N=20 RPS=100 REP=9
+PRECISION N=20 docker RPS=100 runs=9 P95_CI=9.443197814240394 accepted=False
+RUN lr docker N=20 RPS=100 REP=10
+PRECISION N=20 docker RPS=100 runs=10 P95_CI=8.41195895176514 accepted=False
+RUN lr docker N=20 RPS=100 REP=11
+PRECISION N=20 docker RPS=100 runs=11 P95_CI=7.590191376807657 accepted=False
+RUN lr docker N=20 RPS=100 REP=12
+PRECISION N=20 docker RPS=100 runs=12 P95_CI=6.854230475607894 accepted=False
+RUN lr docker N=20 RPS=100 REP=13
+PRECISION N=20 docker RPS=100 runs=13 P95_CI=6.240773662185957 accepted=False
+RUN lr docker N=20 RPS=100 REP=14
+PRECISION N=20 docker RPS=100 runs=14 P95_CI=5.750765326141401 accepted=False
+RUN lr docker N=20 RPS=100 REP=15
+PRECISION N=20 docker RPS=100 runs=15 P95_CI=5.350002281275988 accepted=False
+RUN lr docker N=20 RPS=100 REP=16
+PRECISION N=20 docker RPS=100 runs=16 P95_CI=5.2444402775036565 accepted=False
+RUN lr docker N=20 RPS=100 REP=17
+PRECISION N=20 docker RPS=100 runs=17 P95_CI=4.944075899292789 accepted=False
+RUN lr docker N=20 RPS=100 REP=18
+PRECISION N=20 docker RPS=100 runs=18 P95_CI=4.770097169136996 accepted=False
+RUN lr docker N=20 RPS=100 REP=19
+PRECISION N=20 docker RPS=100 runs=19 P95_CI=5.0335291529543245 accepted=False
+RUN lr docker N=20 RPS=100 REP=20
+PRECISION N=20 docker RPS=100 runs=20 P95_CI=4.855143601481017 accepted=False
+RUN lr docker N=20 RPS=100 REP=21
+PRECISION N=20 docker RPS=100 runs=21 P95_CI=4.7421628802181965 accepted=False
+RUN lr docker N=20 RPS=100 REP=22
+PRECISION N=20 docker RPS=100 runs=22 P95_CI=4.97610672641855 accepted=False
+RUN lr docker N=20 RPS=100 REP=23
+PRECISION N=20 docker RPS=100 runs=23 P95_CI=4.744234399063426 accepted=False
+RUN lr docker N=20 RPS=100 REP=24
+PRECISION N=20 docker RPS=100 runs=24 P95_CI=4.6905563820192775 accepted=False
+RUN lr docker N=20 RPS=100 REP=25
+PRECISION N=20 docker RPS=100 runs=25 P95_CI=4.538044804114837 accepted=False
+RUN lr docker N=20 RPS=100 REP=26
+PRECISION N=20 docker RPS=100 runs=26 P95_CI=4.632702780425149 accepted=False
+RUN lr docker N=20 RPS=100 REP=27
+PRECISION N=20 docker RPS=100 runs=27 P95_CI=4.458532885798928 accepted=False
+RUN lr docker N=20 RPS=100 REP=28
+PRECISION N=20 docker RPS=100 runs=28 P95_CI=4.297884148792261 accepted=False
+RUN lr docker N=20 RPS=100 REP=29
+PRECISION N=20 docker RPS=100 runs=29 P95_CI=4.197998611017185 accepted=False
+RUN lr docker N=20 RPS=100 REP=30
+PRECISION N=20 docker RPS=100 runs=30 P95_CI=4.087741559358402 accepted=False
+RUN lr docker N=20 RPS=100 REP=31
+PRECISION N=20 docker RPS=100 runs=31 P95_CI=3.947889910365235 accepted=False
+RUN lr docker N=20 RPS=100 REP=32
+PRECISION N=20 docker RPS=100 runs=32 P95_CI=3.820463438838325 accepted=False
+RUN lr docker N=20 RPS=100 REP=33
+PRECISION N=20 docker RPS=100 runs=33 P95_CI=3.723915067289056 accepted=False
+RUN lr docker N=20 RPS=100 REP=34
+PRECISION N=20 docker RPS=100 runs=34 P95_CI=3.608531101384354 accepted=False
+RUN lr docker N=20 RPS=100 REP=35
+PRECISION N=20 docker RPS=100 runs=35 P95_CI=3.523091479122737 accepted=False
+RUN lr docker N=20 RPS=100 REP=36
+PRECISION N=20 docker RPS=100 runs=36 P95_CI=3.6410895865580772 accepted=False
+RUN lr docker N=20 RPS=100 REP=37
+PRECISION N=20 docker RPS=100 runs=37 P95_CI=3.5553303410983124 accepted=False
+RUN lr docker N=20 RPS=100 REP=38
+PRECISION N=20 docker RPS=100 runs=38 P95_CI=3.473131067040337 accepted=False
+RUN lr docker N=20 RPS=100 REP=39
+PRECISION N=20 docker RPS=100 runs=39 P95_CI=3.3808760136630283 accepted=False
+RUN lr docker N=20 RPS=100 REP=40
+PRECISION N=20 docker RPS=100 runs=40 P95_CI=3.2947755075552134 accepted=False
+RUN lr docker N=20 RPS=100 REP=41
+PRECISION N=20 docker RPS=100 runs=41 P95_CI=3.2180797049633556 accepted=False
+RUN lr docker N=20 RPS=100 REP=42
+PRECISION N=20 docker RPS=100 runs=42 P95_CI=3.139103992348487 accepted=False
+RUN lr docker N=20 RPS=100 REP=43
+PRECISION N=20 docker RPS=100 runs=43 P95_CI=3.083098771891366 accepted=False
+RUN lr docker N=20 RPS=100 REP=44
+PRECISION N=20 docker RPS=100 runs=44 P95_CI=3.0421345270293845 accepted=False
+RUN lr docker N=20 RPS=100 REP=45
+PRECISION N=20 docker RPS=100 runs=45 P95_CI=2.984641868214726 accepted=False
+RUN lr docker N=20 RPS=100 REP=46
+PRECISION N=20 docker RPS=100 runs=46 P95_CI=2.9295861915164507 accepted=False
+RUN lr docker N=20 RPS=100 REP=47
+PRECISION N=20 docker RPS=100 runs=47 P95_CI=2.8845732102292514 accepted=False
+RUN lr docker N=20 RPS=100 REP=48
+PRECISION N=20 docker RPS=100 runs=48 P95_CI=2.831109858610282 accepted=False
+RUN lr docker N=20 RPS=100 REP=49
+PRECISION N=20 docker RPS=100 runs=49 P95_CI=2.7773901431748422 accepted=False
+RUN lr docker N=20 RPS=100 REP=50
+PRECISION N=20 docker RPS=100 runs=50 P95_CI=2.7510984023294647 accepted=False
+RUN lr docker N=20 RPS=100 REP=51
+PRECISION N=20 docker RPS=100 runs=51 P95_CI=2.7445252265767914 accepted=False
+RUN lr docker N=20 RPS=100 REP=52
+PRECISION N=20 docker RPS=100 runs=52 P95_CI=2.8265718857898157 accepted=False
+RUN lr docker N=20 RPS=100 REP=53
+PRECISION N=20 docker RPS=100 runs=53 P95_CI=2.8117939189660057 accepted=False
+RUN lr docker N=20 RPS=100 REP=54
+PRECISION N=20 docker RPS=100 runs=54 P95_CI=2.758688864685042 accepted=False
+RUN lr docker N=20 RPS=100 REP=55
+PRECISION N=20 docker RPS=100 runs=55 P95_CI=2.7068510028732247 accepted=False
+RUN lr docker N=20 RPS=100 REP=56
+PRECISION N=20 docker RPS=100 runs=56 P95_CI=2.6594497964382455 accepted=False
+RUN lr docker N=20 RPS=100 REP=57
+PRECISION N=20 docker RPS=100 runs=57 P95_CI=2.6122894731681963 accepted=False
+RUN lr docker N=20 RPS=100 REP=58
+PRECISION N=20 docker RPS=100 runs=58 P95_CI=2.605759178905551 accepted=False
+RUN lr docker N=20 RPS=100 REP=59
+PRECISION N=20 docker RPS=100 runs=59 P95_CI=2.560056548805501 accepted=False
+RUN lr docker N=20 RPS=100 REP=60
+PRECISION N=20 docker RPS=100 runs=60 P95_CI=2.5357841958785805 accepted=False
+RUN lr docker N=20 RPS=600 REP=1
+PRECISION N=20 docker RPS=600 runs=1 P95_CI=None accepted=False
+RUN lr docker N=20 RPS=600 REP=2
+PRECISION N=20 docker RPS=600 runs=2 P95_CI=80.01020462691932 accepted=False
+RUN lr docker N=20 RPS=600 REP=3
+PRECISION N=20 docker RPS=600 runs=3 P95_CI=17.98431215875701 accepted=False
+RUN lr docker N=20 RPS=600 REP=4
+PRECISION N=20 docker RPS=600 runs=4 P95_CI=10.615610382432033 accepted=False
+RUN lr docker N=20 RPS=600 REP=5
+PRECISION N=20 docker RPS=600 runs=5 P95_CI=7.3990675075542045 accepted=False
+RUN lr docker N=20 RPS=600 REP=6
+PRECISION N=20 docker RPS=600 runs=6 P95_CI=5.592081326748673 accepted=False
+RUN lr docker N=20 RPS=600 REP=7
+PRECISION N=20 docker RPS=600 runs=7 P95_CI=4.498531889106926 accepted=False
+RUN lr docker N=20 RPS=600 REP=8
+PRECISION N=20 docker RPS=600 runs=8 P95_CI=3.7829219382006865 accepted=False
+RUN lr docker N=20 RPS=600 REP=9
+PRECISION N=20 docker RPS=600 runs=9 P95_CI=3.3356585160472134 accepted=False
+RUN lr docker N=20 RPS=600 REP=10
+PRECISION N=20 docker RPS=600 runs=10 P95_CI=3.707377740707607 accepted=False
+RUN lr docker N=20 RPS=600 REP=11
+PRECISION N=20 docker RPS=600 runs=11 P95_CI=3.3591476204428643 accepted=False
+RUN lr docker N=20 RPS=600 REP=12
+PRECISION N=20 docker RPS=600 runs=12 P95_CI=3.1771081281711724 accepted=False
+RUN lr docker N=20 RPS=600 REP=13
+PRECISION N=20 docker RPS=600 runs=13 P95_CI=2.93499955461409 accepted=False
+RUN lr docker N=20 RPS=600 REP=14
+PRECISION N=20 docker RPS=600 runs=14 P95_CI=2.714797398569907 accepted=False
+RUN lr docker N=20 RPS=600 REP=15
+PRECISION N=20 docker RPS=600 runs=15 P95_CI=2.514410527293737 accepted=False
+RUN lr docker N=20 RPS=600 REP=16
+PRECISION N=20 docker RPS=600 runs=16 P95_CI=2.7274227443948127 accepted=False
+RUN lr docker N=20 RPS=600 REP=17
+PRECISION N=20 docker RPS=600 runs=17 P95_CI=2.6982494536124872 accepted=False
+RUN lr docker N=20 RPS=600 REP=18
+PRECISION N=20 docker RPS=600 runs=18 P95_CI=2.8191724730826877 accepted=False
+RUN lr docker N=20 RPS=600 REP=19
+PRECISION N=20 docker RPS=600 runs=19 P95_CI=2.6584606835851905 accepted=False
+RUN lr docker N=20 RPS=600 REP=20
+PRECISION N=20 docker RPS=600 runs=20 P95_CI=2.5198184202075753 accepted=False
+RUN lr docker N=20 RPS=600 REP=21
+PRECISION N=20 docker RPS=600 runs=21 P95_CI=2.414091342345283 accepted=False
+RUN lr docker N=20 RPS=600 REP=22
+PRECISION N=20 docker RPS=600 runs=22 P95_CI=2.30882476466443 accepted=False
+RUN lr docker N=20 RPS=600 REP=23
+PRECISION N=20 docker RPS=600 runs=23 P95_CI=2.2298976493334277 accepted=False
+RUN lr docker N=20 RPS=600 REP=24
+PRECISION N=20 docker RPS=600 runs=24 P95_CI=2.1296094455174814 accepted=False
+RUN lr docker N=20 RPS=600 REP=25
+PRECISION N=20 docker RPS=600 runs=25 P95_CI=2.0658268306831102 accepted=False
+RUN lr docker N=20 RPS=600 REP=26
+PRECISION N=20 docker RPS=600 runs=26 P95_CI=2.0045371389451363 accepted=False
+RUN lr docker N=20 RPS=600 REP=27
+PRECISION N=20 docker RPS=600 runs=27 P95_CI=1.9661692449274355 accepted=False
+RUN lr docker N=20 RPS=600 REP=28
+PRECISION N=20 docker RPS=600 runs=28 P95_CI=1.9012737178557162 accepted=False
+RUN lr docker N=20 RPS=600 REP=29
+PRECISION N=20 docker RPS=600 runs=29 P95_CI=1.8315877134856957 accepted=False
+RUN lr docker N=20 RPS=600 REP=30
+PRECISION N=20 docker RPS=600 runs=30 P95_CI=1.7667067706066681 accepted=False
+RUN lr docker N=20 RPS=600 REP=31
+PRECISION N=20 docker RPS=600 runs=31 P95_CI=1.706236326209156 accepted=False
+RUN lr docker N=20 RPS=600 REP=32
+PRECISION N=20 docker RPS=600 runs=32 P95_CI=1.6675322086997428 accepted=False
+RUN lr docker N=20 RPS=600 REP=33
+PRECISION N=20 docker RPS=600 runs=33 P95_CI=1.6174017841116681 accepted=False
+RUN lr docker N=20 RPS=600 REP=34
+PRECISION N=20 docker RPS=600 runs=34 P95_CI=1.5908089981437477 accepted=False
+RUN lr docker N=20 RPS=600 REP=35
+PRECISION N=20 docker RPS=600 runs=35 P95_CI=1.5623066689553007 accepted=True
+RUN lr docker N=20 RPS=2400 REP=1
+PRECISION N=20 docker RPS=2400 runs=1 P95_CI=None accepted=False
+RUN lr docker N=20 RPS=2400 REP=2
+PRECISION N=20 docker RPS=2400 runs=2 P95_CI=3.0180091975401537 accepted=False
+RUN lr docker N=20 RPS=2400 REP=3
+PRECISION N=20 docker RPS=2400 runs=3 P95_CI=1.3952256580507931 accepted=False
+RUN lr docker N=20 RPS=2400 REP=4
+PRECISION N=20 docker RPS=2400 runs=4 P95_CI=1.6754798517068745 accepted=False
+RUN lr docker N=20 RPS=2400 REP=5
+PRECISION N=20 docker RPS=2400 runs=5 P95_CI=1.1349019293507452 accepted=False
+RUN lr docker N=20 RPS=2400 REP=6
+PRECISION N=20 docker RPS=2400 runs=6 P95_CI=1.5773843520353346 accepted=False
+RUN lr docker N=20 RPS=2400 REP=7
+PRECISION N=20 docker RPS=2400 runs=7 P95_CI=1.8896074744747724 accepted=False
+RUN lr docker N=20 RPS=2400 REP=8
+PRECISION N=20 docker RPS=2400 runs=8 P95_CI=1.5866725192922388 accepted=False
+RUN lr docker N=20 RPS=2400 REP=9
+PRECISION N=20 docker RPS=2400 runs=9 P95_CI=1.9593032857631147 accepted=False
+RUN lr docker N=20 RPS=2400 REP=10
+PRECISION N=20 docker RPS=2400 runs=10 P95_CI=1.7365114377634892 accepted=False
+RUN lr docker N=20 RPS=2400 REP=11
+PRECISION N=20 docker RPS=2400 runs=11 P95_CI=1.6519918190597236 accepted=False
+RUN lr docker N=20 RPS=2400 REP=12
+PRECISION N=20 docker RPS=2400 runs=12 P95_CI=1.5162349874032046 accepted=False
+RUN lr docker N=20 RPS=2400 REP=13
+PRECISION N=20 docker RPS=2400 runs=13 P95_CI=1.4199946728885717 accepted=False
+RUN lr docker N=20 RPS=2400 REP=14
+PRECISION N=20 docker RPS=2400 runs=14 P95_CI=1.310041841712511 accepted=False
+RUN lr docker N=20 RPS=2400 REP=15
+PRECISION N=20 docker RPS=2400 runs=15 P95_CI=1.210897336234656 accepted=False
+RUN lr docker N=20 RPS=2400 REP=16
+PRECISION N=20 docker RPS=2400 runs=16 P95_CI=1.1278600792519233 accepted=False
+RUN lr docker N=20 RPS=2400 REP=17
+PRECISION N=20 docker RPS=2400 runs=17 P95_CI=1.0605113138570574 accepted=False
+RUN lr docker N=20 RPS=2400 REP=18
+PRECISION N=20 docker RPS=2400 runs=18 P95_CI=1.0031214489396594 accepted=False
+RUN lr docker N=20 RPS=2400 REP=19
+PRECISION N=20 docker RPS=2400 runs=19 P95_CI=0.9450003953934609 accepted=False
+RUN lr docker N=20 RPS=2400 REP=20
+PRECISION N=20 docker RPS=2400 runs=20 P95_CI=0.9250468185710952 accepted=False
+RUN lr docker N=20 RPS=2400 REP=21
+PRECISION N=20 docker RPS=2400 runs=21 P95_CI=0.8827999906866163 accepted=False
+RUN lr docker N=20 RPS=2400 REP=22
+PRECISION N=20 docker RPS=2400 runs=22 P95_CI=0.8725348328873551 accepted=False
+RUN lr docker N=20 RPS=2400 REP=23
+PRECISION N=20 docker RPS=2400 runs=23 P95_CI=0.8686038763370597 accepted=False
+RUN lr docker N=20 RPS=2400 REP=24
+PRECISION N=20 docker RPS=2400 runs=24 P95_CI=0.9027195324931286 accepted=False
+RUN lr docker N=20 RPS=2400 REP=25
+PRECISION N=20 docker RPS=2400 runs=25 P95_CI=0.8721107017351498 accepted=False
+RUN lr docker N=20 RPS=2400 REP=26
+PRECISION N=20 docker RPS=2400 runs=26 P95_CI=0.9226736047089402 accepted=False
+RUN lr docker N=20 RPS=2400 REP=27
+PRECISION N=20 docker RPS=2400 runs=27 P95_CI=1.1785074340049333 accepted=False
+RUN lr docker N=20 RPS=2400 REP=28
+PRECISION N=20 docker RPS=2400 runs=28 P95_CI=1.1438628703631373 accepted=False
+RUN lr docker N=20 RPS=2400 REP=29
+PRECISION N=20 docker RPS=2400 runs=29 P95_CI=1.128459623329179 accepted=False
+RUN lr docker N=20 RPS=2400 REP=30
+PRECISION N=20 docker RPS=2400 runs=30 P95_CI=1.092710706021007 accepted=False
+RUN lr docker N=20 RPS=2400 REP=31
+PRECISION N=20 docker RPS=2400 runs=31 P95_CI=1.060049680173637 accepted=False
+RUN lr docker N=20 RPS=2400 REP=32
+PRECISION N=20 docker RPS=2400 runs=32 P95_CI=1.029980886898787 accepted=False
+RUN lr docker N=20 RPS=2400 REP=33
+PRECISION N=20 docker RPS=2400 runs=33 P95_CI=1.0048490057367636 accepted=False
+RUN lr docker N=20 RPS=2400 REP=34
+PRECISION N=20 docker RPS=2400 runs=34 P95_CI=0.9737311720309971 accepted=False
+RUN lr docker N=20 RPS=2400 REP=35
+PRECISION N=20 docker RPS=2400 runs=35 P95_CI=0.9498806072356235 accepted=False
+RUN lr docker N=20 RPS=2400 REP=36
+PRECISION N=20 docker RPS=2400 runs=36 P95_CI=0.9243342313340982 accepted=False
+RUN lr docker N=20 RPS=2400 REP=37
+PRECISION N=20 docker RPS=2400 runs=37 P95_CI=0.9030973187596585 accepted=False
+RUN lr docker N=20 RPS=2400 REP=38
+PRECISION N=20 docker RPS=2400 runs=38 P95_CI=0.8792680167500087 accepted=False
+RUN lr docker N=20 RPS=2400 REP=39
+PRECISION N=20 docker RPS=2400 runs=39 P95_CI=0.8662734365709798 accepted=False
+RUN lr docker N=20 RPS=2400 REP=40
+PRECISION N=20 docker RPS=2400 runs=40 P95_CI=0.8549428787284278 accepted=False
+RUN lr docker N=20 RPS=2400 REP=41
+PRECISION N=20 docker RPS=2400 runs=41 P95_CI=0.8393309619773603 accepted=False
+RUN lr docker N=20 RPS=2400 REP=42
+PRECISION N=20 docker RPS=2400 runs=42 P95_CI=0.8244868900479471 accepted=False
+RUN lr docker N=20 RPS=2400 REP=43
+PRECISION N=20 docker RPS=2400 runs=43 P95_CI=0.849597309724061 accepted=False
+RUN lr docker N=20 RPS=2400 REP=44
+PRECISION N=20 docker RPS=2400 runs=44 P95_CI=1.0339445303117678 accepted=False
+RUN lr docker N=20 RPS=2400 REP=45
+PRECISION N=20 docker RPS=2400 runs=45 P95_CI=1.0751745326815583 accepted=False
+RUN lr docker N=20 RPS=2400 REP=46
+PRECISION N=20 docker RPS=2400 runs=46 P95_CI=1.056927967392032 accepted=False
+RUN lr docker N=20 RPS=2400 REP=47
+PRECISION N=20 docker RPS=2400 runs=47 P95_CI=1.036750993709013 accepted=False
+RUN lr docker N=20 RPS=2400 REP=48
+PRECISION N=20 docker RPS=2400 runs=48 P95_CI=1.015940726413753 accepted=False
+RUN lr docker N=20 RPS=2400 REP=49
+PRECISION N=20 docker RPS=2400 runs=49 P95_CI=0.9949563583615979 accepted=False
+RUN lr docker N=20 RPS=2400 REP=50
+PRECISION N=20 docker RPS=2400 runs=50 P95_CI=0.9814116971157637 accepted=False
+RUN lr docker N=20 RPS=2400 REP=51
+PRECISION N=20 docker RPS=2400 runs=51 P95_CI=0.9656817694980611 accepted=False
+RUN lr docker N=20 RPS=2400 REP=52
+PRECISION N=20 docker RPS=2400 runs=52 P95_CI=0.977304938220666 accepted=False
+RUN lr docker N=20 RPS=2400 REP=53
+PRECISION N=20 docker RPS=2400 runs=53 P95_CI=0.9585493120776005 accepted=False
+RUN lr docker N=20 RPS=2400 REP=54
+PRECISION N=20 docker RPS=2400 runs=54 P95_CI=0.9570363821880857 accepted=False
+RUN lr docker N=20 RPS=2400 REP=55
+PRECISION N=20 docker RPS=2400 runs=55 P95_CI=0.9412959553256173 accepted=False
+RUN lr docker N=20 RPS=2400 REP=56
+PRECISION N=20 docker RPS=2400 runs=56 P95_CI=1.0796199961950945 accepted=False
+RUN lr docker N=20 RPS=2400 REP=57
+PRECISION N=20 docker RPS=2400 runs=57 P95_CI=1.0601692179991522 accepted=False
+RUN lr docker N=20 RPS=2400 REP=58
+PRECISION N=20 docker RPS=2400 runs=58 P95_CI=1.043328279935517 accepted=False
+RUN lr docker N=20 RPS=2400 REP=59
+PRECISION N=20 docker RPS=2400 runs=59 P95_CI=1.0250962890631357 accepted=False
+RUN lr docker N=20 RPS=2400 REP=60
+PRECISION N=20 docker RPS=2400 runs=60 P95_CI=1.0082457472480835 accepted=False
+WP6 LR ONBOARDING 12/18
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp6_final_evaluation/lr_onboarding/trace_n200_rps100.json
+Requests: 1500
+Tenants: 200
+SHA-256: 56e777757000b3d0074cfeb77dbaa57c465f06103a99b799c477f0b57ca31438
+RUN lr wasmtime N=200 RPS=100 REP=1
+PRECISION N=200 wasmtime RPS=100 runs=1 P95_CI=None accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=2
+PRECISION N=200 wasmtime RPS=100 runs=2 P95_CI=167.9574506933125 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=3
+PRECISION N=200 wasmtime RPS=100 runs=3 P95_CI=32.812964655018455 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=4
+PRECISION N=200 wasmtime RPS=100 runs=4 P95_CI=17.5408249868671 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=5
+PRECISION N=200 wasmtime RPS=100 runs=5 P95_CI=12.320978595965528 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=6
+PRECISION N=200 wasmtime RPS=100 runs=6 P95_CI=9.655760174351304 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=7
+PRECISION N=200 wasmtime RPS=100 runs=7 P95_CI=7.764480030938431 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=8
+PRECISION N=200 wasmtime RPS=100 runs=8 P95_CI=6.798175926096462 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=9
+PRECISION N=200 wasmtime RPS=100 runs=9 P95_CI=5.869273625949236 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=10
+PRECISION N=200 wasmtime RPS=100 runs=10 P95_CI=5.1618259551055905 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=11
+PRECISION N=200 wasmtime RPS=100 runs=11 P95_CI=4.625974024923711 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=12
+PRECISION N=200 wasmtime RPS=100 runs=12 P95_CI=5.343214123002456 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=13
+PRECISION N=200 wasmtime RPS=100 runs=13 P95_CI=5.3730638140697895 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=14
+PRECISION N=200 wasmtime RPS=100 runs=14 P95_CI=5.139500553228523 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=15
+PRECISION N=200 wasmtime RPS=100 runs=15 P95_CI=4.74922409905224 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=16
+PRECISION N=200 wasmtime RPS=100 runs=16 P95_CI=4.472386852907499 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=17
+PRECISION N=200 wasmtime RPS=100 runs=17 P95_CI=4.2307197365321265 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=18
+PRECISION N=200 wasmtime RPS=100 runs=18 P95_CI=3.9782828315869168 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=19
+PRECISION N=200 wasmtime RPS=100 runs=19 P95_CI=3.8301140737305435 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=20
+PRECISION N=200 wasmtime RPS=100 runs=20 P95_CI=3.8503713602618497 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=21
+PRECISION N=200 wasmtime RPS=100 runs=21 P95_CI=3.769191361249374 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=22
+PRECISION N=200 wasmtime RPS=100 runs=22 P95_CI=3.5950498226906586 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=23
+PRECISION N=200 wasmtime RPS=100 runs=23 P95_CI=3.6484823866870153 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=24
+PRECISION N=200 wasmtime RPS=100 runs=24 P95_CI=3.4852833401164824 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=25
+PRECISION N=200 wasmtime RPS=100 runs=25 P95_CI=3.3614090203056883 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=26
+PRECISION N=200 wasmtime RPS=100 runs=26 P95_CI=3.4689417200810864 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=27
+PRECISION N=200 wasmtime RPS=100 runs=27 P95_CI=3.3606169313431207 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=28
+PRECISION N=200 wasmtime RPS=100 runs=28 P95_CI=3.2353929091641995 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=29
+PRECISION N=200 wasmtime RPS=100 runs=29 P95_CI=3.1232093507911216 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=30
+PRECISION N=200 wasmtime RPS=100 runs=30 P95_CI=3.015850879349821 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=31
+PRECISION N=200 wasmtime RPS=100 runs=31 P95_CI=3.010185526174583 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=32
+PRECISION N=200 wasmtime RPS=100 runs=32 P95_CI=2.923619674779256 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=33
+PRECISION N=200 wasmtime RPS=100 runs=33 P95_CI=2.8299679371233046 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=34
+PRECISION N=200 wasmtime RPS=100 runs=34 P95_CI=2.7525591090507397 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=35
+PRECISION N=200 wasmtime RPS=100 runs=35 P95_CI=2.6707662229940974 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=36
+PRECISION N=200 wasmtime RPS=100 runs=36 P95_CI=2.7186312477283647 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=37
+PRECISION N=200 wasmtime RPS=100 runs=37 P95_CI=2.7301637714755187 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=38
+PRECISION N=200 wasmtime RPS=100 runs=38 P95_CI=2.654893819450439 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=39
+PRECISION N=200 wasmtime RPS=100 runs=39 P95_CI=2.673618915400226 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=40
+PRECISION N=200 wasmtime RPS=100 runs=40 P95_CI=2.6537003949032525 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=41
+PRECISION N=200 wasmtime RPS=100 runs=41 P95_CI=2.7022695245010686 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=42
+PRECISION N=200 wasmtime RPS=100 runs=42 P95_CI=2.6499564828942783 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=43
+PRECISION N=200 wasmtime RPS=100 runs=43 P95_CI=2.588497010833546 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=44
+PRECISION N=200 wasmtime RPS=100 runs=44 P95_CI=2.5338587539272197 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=45
+PRECISION N=200 wasmtime RPS=100 runs=45 P95_CI=2.475667377293077 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=46
+PRECISION N=200 wasmtime RPS=100 runs=46 P95_CI=2.4319594633387442 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=47
+PRECISION N=200 wasmtime RPS=100 runs=47 P95_CI=2.3796543909947685 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=48
+PRECISION N=200 wasmtime RPS=100 runs=48 P95_CI=2.328059167082453 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=49
+PRECISION N=200 wasmtime RPS=100 runs=49 P95_CI=2.2874704858763657 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=50
+PRECISION N=200 wasmtime RPS=100 runs=50 P95_CI=2.245286736884918 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=51
+PRECISION N=200 wasmtime RPS=100 runs=51 P95_CI=2.2142954708796267 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=52
+PRECISION N=200 wasmtime RPS=100 runs=52 P95_CI=2.1702910781948592 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=53
+PRECISION N=200 wasmtime RPS=100 runs=53 P95_CI=2.1284323634894986 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=54
+PRECISION N=200 wasmtime RPS=100 runs=54 P95_CI=2.115635648430007 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=55
+PRECISION N=200 wasmtime RPS=100 runs=55 P95_CI=2.083446704615088 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=56
+PRECISION N=200 wasmtime RPS=100 runs=56 P95_CI=2.1487767926989605 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=57
+PRECISION N=200 wasmtime RPS=100 runs=57 P95_CI=2.1845993838582802 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=58
+PRECISION N=200 wasmtime RPS=100 runs=58 P95_CI=2.289153593772366 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=59
+PRECISION N=200 wasmtime RPS=100 runs=59 P95_CI=2.25001961113973 accepted=False
+RUN lr wasmtime N=200 RPS=100 REP=60
+PRECISION N=200 wasmtime RPS=100 runs=60 P95_CI=2.2215817682478325 accepted=False
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp6_final_evaluation/lr_onboarding/trace_n200_rps600.json
+Requests: 9000
+Tenants: 200
+SHA-256: 0dee032c89ba7aba3454f7f27f108cc82aecde43279907c4cb17d1b3a2be7982
+RUN lr wasmtime N=200 RPS=600 REP=1
+PRECISION N=200 wasmtime RPS=600 runs=1 P95_CI=None accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=2
+PRECISION N=200 wasmtime RPS=600 runs=2 P95_CI=25.000854954661193 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=3
+PRECISION N=200 wasmtime RPS=600 runs=3 P95_CI=4.895308110993201 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=4
+PRECISION N=200 wasmtime RPS=600 runs=4 P95_CI=5.895502684272016 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=5
+PRECISION N=200 wasmtime RPS=600 runs=5 P95_CI=4.427165640231165 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=6
+PRECISION N=200 wasmtime RPS=600 runs=6 P95_CI=4.155088421621328 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=7
+PRECISION N=200 wasmtime RPS=600 runs=7 P95_CI=4.8985278048955765 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=8
+PRECISION N=200 wasmtime RPS=600 runs=8 P95_CI=5.3387395309532675 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=9
+PRECISION N=200 wasmtime RPS=600 runs=9 P95_CI=4.9656417676546205 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=10
+PRECISION N=200 wasmtime RPS=600 runs=10 P95_CI=4.371231189551521 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=11
+PRECISION N=200 wasmtime RPS=600 runs=11 P95_CI=3.9562117068785456 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=12
+PRECISION N=200 wasmtime RPS=600 runs=12 P95_CI=3.709127417900409 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=13
+PRECISION N=200 wasmtime RPS=600 runs=13 P95_CI=3.6652029561535304 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=14
+PRECISION N=200 wasmtime RPS=600 runs=14 P95_CI=3.398456257724476 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=15
+PRECISION N=200 wasmtime RPS=600 runs=15 P95_CI=3.171252994689018 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=16
+PRECISION N=200 wasmtime RPS=600 runs=16 P95_CI=2.950252725214587 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=17
+PRECISION N=200 wasmtime RPS=600 runs=17 P95_CI=2.7909253064712733 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=18
+PRECISION N=200 wasmtime RPS=600 runs=18 P95_CI=2.6207534843952773 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=19
+PRECISION N=200 wasmtime RPS=600 runs=19 P95_CI=2.474675933684936 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=20
+PRECISION N=200 wasmtime RPS=600 runs=20 P95_CI=2.3430760247305202 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=21
+PRECISION N=200 wasmtime RPS=600 runs=21 P95_CI=2.373425042831344 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=22
+PRECISION N=200 wasmtime RPS=600 runs=22 P95_CI=2.2871269782233496 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=23
+PRECISION N=200 wasmtime RPS=600 runs=23 P95_CI=2.2180500919909045 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=24
+PRECISION N=200 wasmtime RPS=600 runs=24 P95_CI=2.1349723379869765 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=25
+PRECISION N=200 wasmtime RPS=600 runs=25 P95_CI=2.0430181306847954 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=26
+PRECISION N=200 wasmtime RPS=600 runs=26 P95_CI=2.172514267904314 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=27
+PRECISION N=200 wasmtime RPS=600 runs=27 P95_CI=2.087517056221052 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=28
+PRECISION N=200 wasmtime RPS=600 runs=28 P95_CI=2.0170117211526257 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=29
+PRECISION N=200 wasmtime RPS=600 runs=29 P95_CI=1.9450758001945554 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=30
+PRECISION N=200 wasmtime RPS=600 runs=30 P95_CI=1.9326550886854312 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=31
+PRECISION N=200 wasmtime RPS=600 runs=31 P95_CI=1.86921338932301 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=32
+PRECISION N=200 wasmtime RPS=600 runs=32 P95_CI=1.8228398592970694 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=33
+PRECISION N=200 wasmtime RPS=600 runs=33 P95_CI=1.8324118237493587 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=34
+PRECISION N=200 wasmtime RPS=600 runs=34 P95_CI=1.80239730045737 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=35
+PRECISION N=200 wasmtime RPS=600 runs=35 P95_CI=1.7570313590099111 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=36
+PRECISION N=200 wasmtime RPS=600 runs=36 P95_CI=1.7659250918760536 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=37
+PRECISION N=200 wasmtime RPS=600 runs=37 P95_CI=1.7289376315667786 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=38
+PRECISION N=200 wasmtime RPS=600 runs=38 P95_CI=1.681210182628156 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=39
+PRECISION N=200 wasmtime RPS=600 runs=39 P95_CI=1.674386522634683 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=40
+PRECISION N=200 wasmtime RPS=600 runs=40 P95_CI=1.6411347959939877 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=41
+PRECISION N=200 wasmtime RPS=600 runs=41 P95_CI=1.6528414277158177 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=42
+PRECISION N=200 wasmtime RPS=600 runs=42 P95_CI=1.61690066809918 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=43
+PRECISION N=200 wasmtime RPS=600 runs=43 P95_CI=1.6193510839297431 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=44
+PRECISION N=200 wasmtime RPS=600 runs=44 P95_CI=1.5880498547520379 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=45
+PRECISION N=200 wasmtime RPS=600 runs=45 P95_CI=1.5780457920052193 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=46
+PRECISION N=200 wasmtime RPS=600 runs=46 P95_CI=1.5499848845089896 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=47
+PRECISION N=200 wasmtime RPS=600 runs=47 P95_CI=1.5282473278575521 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=48
+PRECISION N=200 wasmtime RPS=600 runs=48 P95_CI=1.5258362888197297 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=49
+PRECISION N=200 wasmtime RPS=600 runs=49 P95_CI=1.493510598620826 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=50
+PRECISION N=200 wasmtime RPS=600 runs=50 P95_CI=1.516006340986318 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=51
+PRECISION N=200 wasmtime RPS=600 runs=51 P95_CI=1.4951565869447914 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=52
+PRECISION N=200 wasmtime RPS=600 runs=52 P95_CI=1.4810824635987552 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=53
+PRECISION N=200 wasmtime RPS=600 runs=53 P95_CI=1.454063865984272 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=54
+PRECISION N=200 wasmtime RPS=600 runs=54 P95_CI=1.4497583230207194 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=55
+PRECISION N=200 wasmtime RPS=600 runs=55 P95_CI=1.4359731174432417 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=56
+PRECISION N=200 wasmtime RPS=600 runs=56 P95_CI=1.409547141672034 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=57
+PRECISION N=200 wasmtime RPS=600 runs=57 P95_CI=1.3947609509580334 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=58
+PRECISION N=200 wasmtime RPS=600 runs=58 P95_CI=1.3699405377667098 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=59
+PRECISION N=200 wasmtime RPS=600 runs=59 P95_CI=1.346038594379662 accepted=False
+RUN lr wasmtime N=200 RPS=600 REP=60
+PRECISION N=200 wasmtime RPS=600 runs=60 P95_CI=1.322917346575498 accepted=False
+PASS: Created /home/sallar/wasiMultitenant/research_enhancement/reports/wp6_final_evaluation/lr_onboarding/trace_n200_rps2400.json
+Requests: 36000
+Tenants: 200
+SHA-256: c836fddf19e204ce824b2552c79432b911e8be6c47442dfcc4a8576527d6c3e3
+RUN lr wasmtime N=200 RPS=2400 REP=1
+PRECISION N=200 wasmtime RPS=2400 runs=1 P95_CI=None accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=2
+PRECISION N=200 wasmtime RPS=2400 runs=2 P95_CI=28.229538102344634 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=3
+PRECISION N=200 wasmtime RPS=2400 runs=3 P95_CI=10.467244903120777 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=4
+PRECISION N=200 wasmtime RPS=2400 runs=4 P95_CI=14.58563640733021 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=5
+PRECISION N=200 wasmtime RPS=2400 runs=5 P95_CI=12.382511705046676 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=6
+PRECISION N=200 wasmtime RPS=2400 runs=6 P95_CI=10.49908512980883 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=7
+PRECISION N=200 wasmtime RPS=2400 runs=7 P95_CI=8.68461223086735 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=8
+PRECISION N=200 wasmtime RPS=2400 runs=8 P95_CI=7.339187411254682 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=9
+PRECISION N=200 wasmtime RPS=2400 runs=9 P95_CI=6.467010522750396 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=10
+PRECISION N=200 wasmtime RPS=2400 runs=10 P95_CI=5.924264694232024 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=11
+PRECISION N=200 wasmtime RPS=2400 runs=11 P95_CI=5.396917821969463 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=12
+PRECISION N=200 wasmtime RPS=2400 runs=12 P95_CI=4.967323967205974 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=13
+PRECISION N=200 wasmtime RPS=2400 runs=13 P95_CI=4.578116161121483 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=14
+PRECISION N=200 wasmtime RPS=2400 runs=14 P95_CI=4.279192667931148 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=15
+PRECISION N=200 wasmtime RPS=2400 runs=15 P95_CI=4.0829986473831 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=16
+PRECISION N=200 wasmtime RPS=2400 runs=16 P95_CI=3.7985964367408513 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=17
+PRECISION N=200 wasmtime RPS=2400 runs=17 P95_CI=3.5516492175973786 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=18
+PRECISION N=200 wasmtime RPS=2400 runs=18 P95_CI=3.3393541418220285 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=19
+PRECISION N=200 wasmtime RPS=2400 runs=19 P95_CI=3.1509513958640323 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=20
+PRECISION N=200 wasmtime RPS=2400 runs=20 P95_CI=3.0062632921760635 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=21
+PRECISION N=200 wasmtime RPS=2400 runs=21 P95_CI=2.860010107725878 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=22
+PRECISION N=200 wasmtime RPS=2400 runs=22 P95_CI=2.719388053787714 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=23
+PRECISION N=200 wasmtime RPS=2400 runs=23 P95_CI=2.61327116465612 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=24
+PRECISION N=200 wasmtime RPS=2400 runs=24 P95_CI=2.501400833220024 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=25
+PRECISION N=200 wasmtime RPS=2400 runs=25 P95_CI=2.4090617836553974 accepted=False
+RUN lr wasmtime N=200 RPS=2400 REP=26
+PRECISION N=200 wasmtime RPS=2400 runs=26 P95_CI=2.323766796164546 accepted=True
+WP6 LR ONBOARDING 15/18
+RUN lr docker N=200 RPS=100 REP=1
+PRECISION N=200 docker RPS=100 runs=1 P95_CI=None accepted=False
+RUN lr docker N=200 RPS=100 REP=2
+PRECISION N=200 docker RPS=100 runs=2 P95_CI=41.74957375766081 accepted=False
+RUN lr docker N=200 RPS=100 REP=3
+PRECISION N=200 docker RPS=100 runs=3 P95_CI=15.923123359433951 accepted=False
+RUN lr docker N=200 RPS=100 REP=4
+PRECISION N=200 docker RPS=100 runs=4 P95_CI=8.972074422764514 accepted=False
+RUN lr docker N=200 RPS=100 REP=5
+PRECISION N=200 docker RPS=100 runs=5 P95_CI=8.163491002325303 accepted=False
+RUN lr docker N=200 RPS=100 REP=6
+PRECISION N=200 docker RPS=100 runs=6 P95_CI=6.169742736416646 accepted=False
+RUN lr docker N=200 RPS=100 REP=7
+PRECISION N=200 docker RPS=100 runs=7 P95_CI=5.851115508606134 accepted=False
+RUN lr docker N=200 RPS=100 REP=8
+PRECISION N=200 docker RPS=100 runs=8 P95_CI=5.131086754933907 accepted=False
+RUN lr docker N=200 RPS=100 REP=9
+PRECISION N=200 docker RPS=100 runs=9 P95_CI=5.127154740394253 accepted=False
+RUN lr docker N=200 RPS=100 REP=10
+PRECISION N=200 docker RPS=100 runs=10 P95_CI=4.547362337136747 accepted=False
+RUN lr docker N=200 RPS=100 REP=11
+PRECISION N=200 docker RPS=100 runs=11 P95_CI=4.617645294758541 accepted=False
+RUN lr docker N=200 RPS=100 REP=12
+PRECISION N=200 docker RPS=100 runs=12 P95_CI=4.201032775928133 accepted=False
+RUN lr docker N=200 RPS=100 REP=13
+PRECISION N=200 docker RPS=100 runs=13 P95_CI=4.30247634239532 accepted=False
+RUN lr docker N=200 RPS=100 REP=14
+PRECISION N=200 docker RPS=100 runs=14 P95_CI=4.240415600802244 accepted=False
+RUN lr docker N=200 RPS=100 REP=15
+PRECISION N=200 docker RPS=100 runs=15 P95_CI=3.988466288489734 accepted=False
+RUN lr docker N=200 RPS=100 REP=16
+PRECISION N=200 docker RPS=100 runs=16 P95_CI=3.740079283994606 accepted=False
+RUN lr docker N=200 RPS=100 REP=17
+PRECISION N=200 docker RPS=100 runs=17 P95_CI=3.938065649411391 accepted=False
+RUN lr docker N=200 RPS=100 REP=18
+PRECISION N=200 docker RPS=100 runs=18 P95_CI=3.7017494541128317 accepted=False
+RUN lr docker N=200 RPS=100 REP=19
+PRECISION N=200 docker RPS=100 runs=19 P95_CI=3.5012470584490205 accepted=False
+RUN lr docker N=200 RPS=100 REP=20
+PRECISION N=200 docker RPS=100 runs=20 P95_CI=3.436313017862404 accepted=False
+RUN lr docker N=200 RPS=100 REP=21
+PRECISION N=200 docker RPS=100 runs=21 P95_CI=3.388536770352116 accepted=False
+RUN lr docker N=200 RPS=100 REP=22
+PRECISION N=200 docker RPS=100 runs=22 P95_CI=3.2464269064698383 accepted=False
+RUN lr docker N=200 RPS=100 REP=23
+PRECISION N=200 docker RPS=100 runs=23 P95_CI=3.172239183253185 accepted=False
+RUN lr docker N=200 RPS=100 REP=24
+PRECISION N=200 docker RPS=100 runs=24 P95_CI=3.06054626237251 accepted=False
+RUN lr docker N=200 RPS=100 REP=25
+PRECISION N=200 docker RPS=100 runs=25 P95_CI=3.1532639941693024 accepted=False
+RUN lr docker N=200 RPS=100 REP=26
+PRECISION N=200 docker RPS=100 runs=26 P95_CI=3.097017014443845 accepted=False
+RUN lr docker N=200 RPS=100 REP=27
+PRECISION N=200 docker RPS=100 runs=27 P95_CI=3.0457289503165765 accepted=False
+RUN lr docker N=200 RPS=100 REP=28
+PRECISION N=200 docker RPS=100 runs=28 P95_CI=2.952612272989309 accepted=False
+RUN lr docker N=200 RPS=100 REP=29
+PRECISION N=200 docker RPS=100 runs=29 P95_CI=2.9243691310270195 accepted=False
+RUN lr docker N=200 RPS=100 REP=30
+PRECISION N=200 docker RPS=100 runs=30 P95_CI=2.8679071358813424 accepted=False
+RUN lr docker N=200 RPS=100 REP=31
+PRECISION N=200 docker RPS=100 runs=31 P95_CI=2.8225823601815083 accepted=False
+RUN lr docker N=200 RPS=100 REP=32
+PRECISION N=200 docker RPS=100 runs=32 P95_CI=2.7317002032661244 accepted=False
+RUN lr docker N=200 RPS=100 REP=33
+PRECISION N=200 docker RPS=100 runs=33 P95_CI=2.6834541113165877 accepted=False
+RUN lr docker N=200 RPS=100 REP=34
+PRECISION N=200 docker RPS=100 runs=34 P95_CI=2.6693098568965046 accepted=False
+RUN lr docker N=200 RPS=100 REP=35
+PRECISION N=200 docker RPS=100 runs=35 P95_CI=2.6223817776071487 accepted=False
+RUN lr docker N=200 RPS=100 REP=36
+PRECISION N=200 docker RPS=100 runs=36 P95_CI=2.562520812807767 accepted=False
+RUN lr docker N=200 RPS=100 REP=37
+PRECISION N=200 docker RPS=100 runs=37 P95_CI=2.49289473561464 accepted=False
+RUN lr docker N=200 RPS=100 REP=38
+PRECISION N=200 docker RPS=100 runs=38 P95_CI=2.4492942052141915 accepted=False
+RUN lr docker N=200 RPS=100 REP=39
+PRECISION N=200 docker RPS=100 runs=39 P95_CI=2.3945023551799385 accepted=False
+RUN lr docker N=200 RPS=100 REP=40
+PRECISION N=200 docker RPS=100 runs=40 P95_CI=2.3729170112425866 accepted=False
+RUN lr docker N=200 RPS=100 REP=41
+PRECISION N=200 docker RPS=100 runs=41 P95_CI=2.3691645655593274 accepted=False
+RUN lr docker N=200 RPS=100 REP=42
+PRECISION N=200 docker RPS=100 runs=42 P95_CI=2.312480627943718 accepted=False
+RUN lr docker N=200 RPS=100 REP=43
+PRECISION N=200 docker RPS=100 runs=43 P95_CI=2.2602776429936977 accepted=False
+RUN lr docker N=200 RPS=100 REP=44
+PRECISION N=200 docker RPS=100 runs=44 P95_CI=2.2350652997188543 accepted=False
+RUN lr docker N=200 RPS=100 REP=45
+PRECISION N=200 docker RPS=100 runs=45 P95_CI=2.1967415696554204 accepted=True
+RUN lr docker N=200 RPS=600 REP=1
+PRECISION N=200 docker RPS=600 runs=1 P95_CI=None accepted=False
+RUN lr docker N=200 RPS=600 REP=2
+PRECISION N=200 docker RPS=600 runs=2 P95_CI=45.20047203321533 accepted=False
+RUN lr docker N=200 RPS=600 REP=3
+PRECISION N=200 docker RPS=600 runs=3 P95_CI=8.902855036365152 accepted=False
+RUN lr docker N=200 RPS=600 REP=4
+PRECISION N=200 docker RPS=600 runs=4 P95_CI=4.660681820221612 accepted=False
+RUN lr docker N=200 RPS=600 REP=5
+PRECISION N=200 docker RPS=600 runs=5 P95_CI=3.958056599336593 accepted=False
+RUN lr docker N=200 RPS=600 REP=6
+PRECISION N=200 docker RPS=600 runs=6 P95_CI=3.852948050277456 accepted=False
+RUN lr docker N=200 RPS=600 REP=7
+PRECISION N=200 docker RPS=600 runs=7 P95_CI=3.2671474034092203 accepted=False
+RUN lr docker N=200 RPS=600 REP=8
+PRECISION N=200 docker RPS=600 runs=8 P95_CI=2.7760317739670723 accepted=False
+RUN lr docker N=200 RPS=600 REP=9
+PRECISION N=200 docker RPS=600 runs=9 P95_CI=2.4307667484160747 accepted=False
+RUN lr docker N=200 RPS=600 REP=10
+PRECISION N=200 docker RPS=600 runs=10 P95_CI=2.13464400960406 accepted=False
+RUN lr docker N=200 RPS=600 REP=11
+PRECISION N=200 docker RPS=600 runs=11 P95_CI=1.9019016261965889 accepted=False
+RUN lr docker N=200 RPS=600 REP=12
+PRECISION N=200 docker RPS=600 runs=12 P95_CI=1.716155978447928 accepted=False
+RUN lr docker N=200 RPS=600 REP=13
+PRECISION N=200 docker RPS=600 runs=13 P95_CI=1.7104592023757252 accepted=False
+RUN lr docker N=200 RPS=600 REP=14
+PRECISION N=200 docker RPS=600 runs=14 P95_CI=1.5790300841796119 accepted=False
+RUN lr docker N=200 RPS=600 REP=15
+PRECISION N=200 docker RPS=600 runs=15 P95_CI=1.7170046564111394 accepted=False
+RUN lr docker N=200 RPS=600 REP=16
+PRECISION N=200 docker RPS=600 runs=16 P95_CI=1.6053595215455965 accepted=False
+RUN lr docker N=200 RPS=600 REP=17
+PRECISION N=200 docker RPS=600 runs=17 P95_CI=1.5233346056119854 accepted=False
+RUN lr docker N=200 RPS=600 REP=18
+PRECISION N=200 docker RPS=600 runs=18 P95_CI=1.4293815063963744 accepted=False
+RUN lr docker N=200 RPS=600 REP=19
+PRECISION N=200 docker RPS=600 runs=19 P95_CI=1.3569456760836327 accepted=False
+RUN lr docker N=200 RPS=600 REP=20
+PRECISION N=200 docker RPS=600 runs=20 P95_CI=1.2868238715670341 accepted=True
+RUN lr docker N=200 RPS=2400 REP=1
+PRECISION N=200 docker RPS=2400 runs=1 P95_CI=None accepted=False
+RUN lr docker N=200 RPS=2400 REP=2
+PRECISION N=200 docker RPS=2400 runs=2 P95_CI=9.55521057888706 accepted=False
+RUN lr docker N=200 RPS=2400 REP=3
+PRECISION N=200 docker RPS=2400 runs=3 P95_CI=2.4386226316103565 accepted=False
+RUN lr docker N=200 RPS=2400 REP=4
+PRECISION N=200 docker RPS=2400 runs=4 P95_CI=1.3190341877192653 accepted=False
+RUN lr docker N=200 RPS=2400 REP=5
+PRECISION N=200 docker RPS=2400 runs=5 P95_CI=1.0660469063549471 accepted=False
+RUN lr docker N=200 RPS=2400 REP=6
+PRECISION N=200 docker RPS=2400 runs=6 P95_CI=1.504585878390589 accepted=False
+RUN lr docker N=200 RPS=2400 REP=7
+PRECISION N=200 docker RPS=2400 runs=7 P95_CI=1.243857211700484 accepted=False
+RUN lr docker N=200 RPS=2400 REP=8
+PRECISION N=200 docker RPS=2400 runs=8 P95_CI=1.0493076526358658 accepted=False
+RUN lr docker N=200 RPS=2400 REP=9
+PRECISION N=200 docker RPS=2400 runs=9 P95_CI=0.9205357848260955 accepted=False
+RUN lr docker N=200 RPS=2400 REP=10
+PRECISION N=200 docker RPS=2400 runs=10 P95_CI=0.8665154114512694 accepted=False
+RUN lr docker N=200 RPS=2400 REP=11
+PRECISION N=200 docker RPS=2400 runs=11 P95_CI=0.8023651202224042 accepted=False
+RUN lr docker N=200 RPS=2400 REP=12
+PRECISION N=200 docker RPS=2400 runs=12 P95_CI=0.7243395890655402 accepted=False
+RUN lr docker N=200 RPS=2400 REP=13
+PRECISION N=200 docker RPS=2400 runs=13 P95_CI=0.6630106195383525 accepted=False
+RUN lr docker N=200 RPS=2400 REP=14
+PRECISION N=200 docker RPS=2400 runs=14 P95_CI=0.6197951476455075 accepted=False
+RUN lr docker N=200 RPS=2400 REP=15
+PRECISION N=200 docker RPS=2400 runs=15 P95_CI=0.5728511656780574 accepted=False
+RUN lr docker N=200 RPS=2400 REP=16
+PRECISION N=200 docker RPS=2400 runs=16 P95_CI=0.5430154391201545 accepted=False
+RUN lr docker N=200 RPS=2400 REP=17
+PRECISION N=200 docker RPS=2400 runs=17 P95_CI=0.5266406261650864 accepted=False
+RUN lr docker N=200 RPS=2400 REP=18
+PRECISION N=200 docker RPS=2400 runs=18 P95_CI=0.510087986698648 accepted=False
+RUN lr docker N=200 RPS=2400 REP=19
+PRECISION N=200 docker RPS=2400 runs=19 P95_CI=0.7023904617783192 accepted=False
+RUN lr docker N=200 RPS=2400 REP=20
+PRECISION N=200 docker RPS=2400 runs=20 P95_CI=0.6805673228621809 accepted=True
+WP6 LR ONBOARDING 18/18
+WP6 LR ONBOARDING COMPLETE
