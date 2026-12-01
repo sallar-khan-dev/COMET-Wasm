@@ -1,0 +1,5 @@
+policy,scenarios,admitted,rejected,wasmtime_selected,docker_selected,correct_decisions,incorrect_decisions,unknown_decisions,sla_violations,memory_violations,mean_completion_rate,mean_latency_regret_pct,mean_throughput_regret_pct,changed_decisions,decision_accuracy_pct
+Full COMET,108,40,68,32,8,90,18,0,17,2,1.0,1.837682902989235,0.0,0,83.33333333333333
+no_compute_service_cost,108,40,68,32,8,90,18,0,17,2,1.0,1.837682902989235,0.0,0,83.33333333333333
+no_memory_density,108,48,60,24,24,75,33,0,25,15,1.0,3.8599969367741473,0.0,16,69.44444444444444
+no_interpolation_correction,108,40,68,32,8,90,18,0,17,2,1.0,1.837682902989235,0.0,0,83.33333333333333

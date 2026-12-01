@@ -1,0 +1,25 @@
+model,backend,tenants,offered_rps,repetitions,p95_ms,p95_ci95_halfwidth_ms,p95_precision_ok,goodput_rps,completion_rate,error_rate,correctness_pass,precision_ok,lost_requests,memory_coverage,memory_source,memory_repetitions,memory_complete,memory_pss_mib,memory_precision_ok,memory_ci95_relative_pct
+lr,wasmtime,5,300,20,2.7695728,0.04343862571605723,True,300.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,12.12978515625,True,0.01440772719363723
+lr,docker,5,300,28,4.121655285714286,0.05889658653361826,True,300.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,11.249169921875,True,2.413317692259241
+lr,wasmtime,10,1200,23,2.257563,0.050411599725174214,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,11.949169921875,True,0.10622748468532886
+lr,docker,10,1200,20,2.66788575,0.02508373434216805,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,10.68388671875,True,0.8335489038877858
+lr,wasmtime,50,300,60,2.2163409166666668,0.05277096907627363,True,300.0,1.0,0.0,True,False,0,20,separate matched-condition recovery,20,True,12.34912109375,True,0.037311056975015584
+lr,docker,50,300,60,3.1793278666666667,0.09527586930132706,False,300.0,1.0,0.0,True,False,0,20,separate matched-condition recovery,20,True,22.98095703125,True,0.34554463987018286
+lr,wasmtime,100,1200,20,2.3027237,0.026924745209105334,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,13.062451171875,True,0.15903139584740447
+lr,docker,100,1200,20,2.70503095,0.042192370149841396,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,37.65390625,True,0.12516575364477217
+rf_trees_400,wasmtime,5,300,60,2.31004635,0.0685198186944368,False,300.0,1.0,0.0,True,False,0,20,separate matched-condition recovery,20,True,13.72265625,True,0.011935460870179071
+rf_trees_400,docker,5,300,28,3.087725285714286,0.05546960071907671,True,300.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,8.516552734375,True,0.10357183918427296
+rf_trees_400,wasmtime,10,1200,20,2.35034475,0.02516274077560063,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,13.7423828125,True,0.07762753081864743
+rf_trees_400,docker,10,1200,31,2.8084310967741937,0.06298391748360126,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,11.062060546875,True,1.2586449868503147
+rf_trees_400,wasmtime,50,300,60,2.369274633333333,0.05558034750888803,True,300.0,1.0,0.0,True,False,0,20,separate matched-condition recovery,20,True,14.21494140625,True,0.00344401978377603
+rf_trees_400,docker,50,300,60,3.1974416333333333,0.08074617708963618,False,300.0,1.0,0.0,True,False,0,20,separate matched-condition recovery,20,True,24.470458984375,True,0.1367101960576309
+rf_trees_400,wasmtime,100,1200,20,2.34518205,0.02875816717393883,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,14.9693359375,True,0.03555660488138886
+rf_trees_400,docker,100,1200,20,2.7341729,0.03208125954303239,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,37.84599609375,True,0.12033158812291093
+svm_c_0p03,wasmtime,5,300,52,2.2916477307692307,0.04241108089509817,True,300.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,17.797900390625,True,0.0010118699549718588
+svm_c_0p03,docker,5,300,30,3.141687666666667,0.0655481120694973,True,300.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,8.157421875,True,0.08732222726683479
+svm_c_0p03,wasmtime,10,1200,20,2.35959675,0.023379846037685507,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,12.074267578125,True,0.017689662741689302
+svm_c_0p03,docker,10,1200,38,2.8536691052631578,0.06541353731038488,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,12.434326171875,True,0.9188132063266794
+svm_c_0p03,wasmtime,50,300,43,2.308216023255814,0.0432833893986213,True,300.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,12.524658203125,True,0.006890825172556914
+svm_c_0p03,docker,50,300,60,3.1958669166666667,0.07889357857154179,True,300.0,1.0,0.0,True,False,0,20,separate matched-condition recovery,20,True,22.38564453125,True,0.05341723412484443
+svm_c_0p03,wasmtime,100,1200,20,2.35778005,0.029272780668878496,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,13.42197265625,True,0.06318511003405958
+svm_c_0p03,docker,100,1200,20,2.74980945,0.03792035207275182,True,1200.0,1.0,0.0,True,True,0,20,separate matched-condition recovery,20,True,37.63447265625,True,0.10395258131035595

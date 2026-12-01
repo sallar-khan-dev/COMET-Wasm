@@ -1,0 +1,6306 @@
+{
+  "profile_sha256": "35c6c782dfba0889bce1b081c10ebdf44f86944963c27121fd978ebd6d959e82",
+  "heldout_results_used": false,
+  "best_static": {
+    "lr": "wasmtime",
+    "rf_trees_400": "wasmtime",
+    "svm_c_0p03": "wasmtime"
+  },
+  "best_static_definition": "Lowest mean onboarding application PSS; mean onboarding P95 breaks ties",
+  "scenarios": [
+    {
+      "model": "lr",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 3.307274105674342,
+      "sla_p95_ms": 1.778861242973865,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 10.973429790296052,
+              "p95_ms": 1.9765124921931834,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 3.6747490063048245,
+              "p95_ms": 2.1760141905640618,
+              "capacity_rps": 0.0,
+              "error_rate": 1.0526315789473693e-05,
+              "completion_rate": 0.9999894736842105,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 3.307274105674342,
+      "sla_p95_ms": 2.0762633413786227,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 10.973429790296052,
+              "p95_ms": 1.9765124921931834,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 3.6747490063048245,
+              "p95_ms": 2.1760141905640618,
+              "capacity_rps": 0.0,
+              "error_rate": 1.0526315789473693e-05,
+              "completion_rate": 0.9999894736842105,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 3.307274105674342,
+      "sla_p95_ms": 2.720017738205077,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 10.973429790296052,
+              "p95_ms": 1.9765124921931834,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 3.6747490063048245,
+              "p95_ms": 2.1760141905640618,
+              "capacity_rps": 2400.0,
+              "error_rate": 1.0526315789473693e-05,
+              "completion_rate": 0.9999894736842105,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 7.324089398300439,
+      "sla_p95_ms": 1.778861242973865,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 10.973429790296052,
+              "p95_ms": 1.9765124921931834,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 3.6747490063048245,
+              "p95_ms": 2.1760141905640618,
+              "capacity_rps": 0.0,
+              "error_rate": 1.0526315789473693e-05,
+              "completion_rate": 0.9999894736842105,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 7.324089398300439,
+      "sla_p95_ms": 2.0762633413786227,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 10.973429790296052,
+              "p95_ms": 1.9765124921931834,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 3.6747490063048245,
+              "p95_ms": 2.1760141905640618,
+              "capacity_rps": 0.0,
+              "error_rate": 1.0526315789473693e-05,
+              "completion_rate": 0.9999894736842105,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 7.324089398300439,
+      "sla_p95_ms": 2.720017738205077,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 10.973429790296052,
+              "p95_ms": 1.9765124921931834,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 3.6747490063048245,
+              "p95_ms": 2.1760141905640618,
+              "capacity_rps": 2400.0,
+              "error_rate": 1.0526315789473693e-05,
+              "completion_rate": 0.9999894736842105,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 13.716787237870065,
+      "sla_p95_ms": 1.778861242973865,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 10.973429790296052,
+              "p95_ms": 1.9765124921931834,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 3.6747490063048245,
+              "p95_ms": 2.1760141905640618,
+              "capacity_rps": 0.0,
+              "error_rate": 1.0526315789473693e-05,
+              "completion_rate": 0.9999894736842105,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 13.716787237870065,
+      "sla_p95_ms": 2.0762633413786227,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 10.973429790296052,
+              "p95_ms": 1.9765124921931834,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 3.6747490063048245,
+              "p95_ms": 2.1760141905640618,
+              "capacity_rps": 0.0,
+              "error_rate": 1.0526315789473693e-05,
+              "completion_rate": 0.9999894736842105,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 13.716787237870065,
+      "sla_p95_ms": 2.720017738205077,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 10.973429790296052,
+              "p95_ms": 1.9765124921931834,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 3.6747490063048245,
+              "p95_ms": 2.1760141905640618,
+              "capacity_rps": 2400.0,
+              "error_rate": 1.0526315789473693e-05,
+              "completion_rate": 0.9999894736842105,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 4.855166786595396,
+      "sla_p95_ms": 1.8276918814447976,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.031098375822369,
+              "p95_ms": 2.030768757160886,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 5.394629762883772,
+              "p95_ms": 2.260334074184608,
+              "capacity_rps": 0.0,
+              "error_rate": 1.1695906432748547e-05,
+              "completion_rate": 0.9999883040935672,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 4.855166786595396,
+      "sla_p95_ms": 2.145551415672747,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.031098375822369,
+              "p95_ms": 2.030768757160886,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 5.394629762883772,
+              "p95_ms": 2.260334074184608,
+              "capacity_rps": 0.0,
+              "error_rate": 1.1695906432748547e-05,
+              "completion_rate": 0.9999883040935672,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 4.855166786595396,
+      "sla_p95_ms": 2.8254175927307603,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.031098375822369,
+              "p95_ms": 2.030768757160886,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 5.394629762883772,
+              "p95_ms": 2.260334074184608,
+              "capacity_rps": 2400.0,
+              "error_rate": 1.1695906432748547e-05,
+              "completion_rate": 0.9999883040935672,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 8.21286406935307,
+      "sla_p95_ms": 1.8276918814447976,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.031098375822369,
+              "p95_ms": 2.030768757160886,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 5.394629762883772,
+              "p95_ms": 2.260334074184608,
+              "capacity_rps": 0.0,
+              "error_rate": 1.1695906432748547e-05,
+              "completion_rate": 0.9999883040935672,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 8.21286406935307,
+      "sla_p95_ms": 2.145551415672747,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.031098375822369,
+              "p95_ms": 2.030768757160886,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 5.394629762883772,
+              "p95_ms": 2.260334074184608,
+              "capacity_rps": 0.0,
+              "error_rate": 1.1695906432748547e-05,
+              "completion_rate": 0.9999883040935672,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 8.21286406935307,
+      "sla_p95_ms": 2.8254175927307603,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.031098375822369,
+              "p95_ms": 2.030768757160886,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 5.394629762883772,
+              "p95_ms": 2.260334074184608,
+              "capacity_rps": 2400.0,
+              "error_rate": 1.1695906432748547e-05,
+              "completion_rate": 0.9999883040935672,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 13.78887296977796,
+      "sla_p95_ms": 1.8276918814447976,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.031098375822369,
+              "p95_ms": 2.030768757160886,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 5.394629762883772,
+              "p95_ms": 2.260334074184608,
+              "capacity_rps": 0.0,
+              "error_rate": 1.1695906432748547e-05,
+              "completion_rate": 0.9999883040935672,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 13.78887296977796,
+      "sla_p95_ms": 2.145551415672747,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.031098375822369,
+              "p95_ms": 2.030768757160886,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 5.394629762883772,
+              "p95_ms": 2.260334074184608,
+              "capacity_rps": 0.0,
+              "error_rate": 1.1695906432748547e-05,
+              "completion_rate": 0.9999883040935672,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 13.78887296977796,
+      "sla_p95_ms": 2.8254175927307603,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.031098375822369,
+              "p95_ms": 2.030768757160886,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 5.394629762883772,
+              "p95_ms": 2.260334074184608,
+              "capacity_rps": 2400.0,
+              "error_rate": 1.1695906432748547e-05,
+              "completion_rate": 0.9999883040935672,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 10.326401367187502,
+      "sla_p95_ms": 1.812589332733538,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.473779296875001,
+              "p95_ms": 2.013988147481709,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 16.84706759982639,
+              "p95_ms": 2.5506267874587665,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 10.326401367187502,
+      "sla_p95_ms": 2.282307467470238,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.473779296875001,
+              "p95_ms": 2.013988147481709,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 16.84706759982639,
+              "p95_ms": 2.5506267874587665,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 10.326401367187502,
+      "sla_p95_ms": 3.188283484323458,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.473779296875001,
+              "p95_ms": 2.013988147481709,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 16.84706759982639,
+              "p95_ms": 2.5506267874587665,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 14.160423448350695,
+      "sla_p95_ms": 1.812589332733538,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.473779296875001,
+              "p95_ms": 2.013988147481709,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 16.84706759982639,
+              "p95_ms": 2.5506267874587665,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 14.160423448350695,
+      "sla_p95_ms": 2.282307467470238,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.473779296875001,
+              "p95_ms": 2.013988147481709,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 16.84706759982639,
+              "p95_ms": 2.5506267874587665,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 14.160423448350695,
+      "sla_p95_ms": 3.188283484323458,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.473779296875001,
+              "p95_ms": 2.013988147481709,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 16.84706759982639,
+              "p95_ms": 2.5506267874587665,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 21.058834499782986,
+      "sla_p95_ms": 1.812589332733538,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.473779296875001,
+              "p95_ms": 2.013988147481709,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 16.84706759982639,
+              "p95_ms": 2.5506267874587665,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 21.058834499782986,
+      "sla_p95_ms": 2.282307467470238,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.473779296875001,
+              "p95_ms": 2.013988147481709,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 16.84706759982639,
+              "p95_ms": 2.5506267874587665,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 21.058834499782986,
+      "sla_p95_ms": 3.188283484323458,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.473779296875001,
+              "p95_ms": 2.013988147481709,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 16.84706759982639,
+              "p95_ms": 2.5506267874587665,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 10.817416992187502,
+      "sla_p95_ms": 1.8789339394129358,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.019352213541667,
+              "p95_ms": 2.087704377125484,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 30.20152813946759,
+              "p95_ms": 2.717788394718863,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 10.817416992187502,
+      "sla_p95_ms": 2.402746385922174,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.019352213541667,
+              "p95_ms": 2.087704377125484,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 30.20152813946759,
+              "p95_ms": 2.717788394718863,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 10.817416992187502,
+      "sla_p95_ms": 3.3972354933985787,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.019352213541667,
+              "p95_ms": 2.087704377125484,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 30.20152813946759,
+              "p95_ms": 2.717788394718863,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 21.11044017650463,
+      "sla_p95_ms": 1.8789339394129358,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.019352213541667,
+              "p95_ms": 2.087704377125484,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 30.20152813946759,
+              "p95_ms": 2.717788394718863,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 21.11044017650463,
+      "sla_p95_ms": 2.402746385922174,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.019352213541667,
+              "p95_ms": 2.087704377125484,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 30.20152813946759,
+              "p95_ms": 2.717788394718863,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 21.11044017650463,
+      "sla_p95_ms": 3.3972354933985787,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.019352213541667,
+              "p95_ms": 2.087704377125484,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 30.20152813946759,
+              "p95_ms": 2.717788394718863,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 37.75191017433449,
+      "sla_p95_ms": 1.8789339394129358,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.019352213541667,
+              "p95_ms": 2.087704377125484,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 30.20152813946759,
+              "p95_ms": 2.717788394718863,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 37.75191017433449,
+      "sla_p95_ms": 2.402746385922174,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.019352213541667,
+              "p95_ms": 2.087704377125484,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 30.20152813946759,
+              "p95_ms": 2.717788394718863,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "lr",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 37.75191017433449,
+      "sla_p95_ms": 3.3972354933985787,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.019352213541667,
+              "p95_ms": 2.087704377125484,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 30.20152813946759,
+              "p95_ms": 2.717788394718863,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 6.6791192948190785,
+      "sla_p95_ms": 1.8849248323920458,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.41292146381579,
+              "p95_ms": 2.0943609248800508,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.421243660910087,
+              "p95_ms": 2.378697319800301,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 6.6791192948190785,
+      "sla_p95_ms": 2.236529122340176,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.41292146381579,
+              "p95_ms": 2.0943609248800508,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.421243660910087,
+              "p95_ms": 2.378697319800301,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 6.6791192948190785,
+      "sla_p95_ms": 2.9733716497503764,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.41292146381579,
+              "p95_ms": 2.0943609248800508,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.421243660910087,
+              "p95_ms": 2.378697319800301,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 10.417082562362939,
+      "sla_p95_ms": 1.8849248323920458,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.41292146381579,
+              "p95_ms": 2.0943609248800508,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.421243660910087,
+              "p95_ms": 2.378697319800301,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 10.417082562362939,
+      "sla_p95_ms": 2.236529122340176,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.41292146381579,
+              "p95_ms": 2.0943609248800508,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.421243660910087,
+              "p95_ms": 2.378697319800301,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 10.417082562362939,
+      "sla_p95_ms": 2.9733716497503764,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "docker",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.41292146381579,
+              "p95_ms": 2.0943609248800508,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.421243660910087,
+              "p95_ms": 2.378697319800301,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 16.766151829769736,
+      "sla_p95_ms": 1.8849248323920458,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.41292146381579,
+              "p95_ms": 2.0943609248800508,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.421243660910087,
+              "p95_ms": 2.378697319800301,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 16.766151829769736,
+      "sla_p95_ms": 2.236529122340176,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.41292146381579,
+              "p95_ms": 2.0943609248800508,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.421243660910087,
+              "p95_ms": 2.378697319800301,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 16.766151829769736,
+      "sla_p95_ms": 2.9733716497503764,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "docker",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.41292146381579,
+              "p95_ms": 2.0943609248800508,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.421243660910087,
+              "p95_ms": 2.378697319800301,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 8.281955180921052,
+      "sla_p95_ms": 1.9553686766223881,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.444291392543859,
+              "p95_ms": 2.1726318629137644,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.202172423245614,
+              "p95_ms": 2.4451286791367064,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 8.281955180921052,
+      "sla_p95_ms": 2.3088802710252354,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.444291392543859,
+              "p95_ms": 2.1726318629137644,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.202172423245614,
+              "p95_ms": 2.4451286791367064,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 8.281955180921052,
+      "sla_p95_ms": 3.056410848920883,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.444291392543859,
+              "p95_ms": 2.1726318629137644,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.202172423245614,
+              "p95_ms": 2.4451286791367064,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 11.323231907894737,
+      "sla_p95_ms": 1.9553686766223881,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.444291392543859,
+              "p95_ms": 2.1726318629137644,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.202172423245614,
+              "p95_ms": 2.4451286791367064,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 11.323231907894737,
+      "sla_p95_ms": 2.3088802710252354,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.444291392543859,
+              "p95_ms": 2.1726318629137644,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.202172423245614,
+              "p95_ms": 2.4451286791367064,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 11.323231907894737,
+      "sla_p95_ms": 3.056410848920883,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "docker",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.444291392543859,
+              "p95_ms": 2.1726318629137644,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.202172423245614,
+              "p95_ms": 2.4451286791367064,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 16.805364240679822,
+      "sla_p95_ms": 1.9553686766223881,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.444291392543859,
+              "p95_ms": 2.1726318629137644,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.202172423245614,
+              "p95_ms": 2.4451286791367064,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 16.805364240679822,
+      "sla_p95_ms": 2.3088802710252354,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.444291392543859,
+              "p95_ms": 2.1726318629137644,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.202172423245614,
+              "p95_ms": 2.4451286791367064,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 16.805364240679822,
+      "sla_p95_ms": 3.056410848920883,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "docker",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.444291392543859,
+              "p95_ms": 2.1726318629137644,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.202172423245614,
+              "p95_ms": 2.4451286791367064,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 12.483601074218749,
+      "sla_p95_ms": 1.8637357928522746,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.870667860243053,
+              "p95_ms": 2.0708175476136383,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.35760362413194,
+              "p95_ms": 2.4518631507717923,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 12.483601074218749,
+      "sla_p95_ms": 2.2613403491927153,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.870667860243053,
+              "p95_ms": 2.0708175476136383,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.35760362413194,
+              "p95_ms": 2.4518631507717923,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 12.483601074218749,
+      "sla_p95_ms": 3.0648289384647405,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.870667860243053,
+              "p95_ms": 2.0708175476136383,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.35760362413194,
+              "p95_ms": 2.4518631507717923,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 17.614135742187496,
+      "sla_p95_ms": 1.8637357928522746,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.870667860243053,
+              "p95_ms": 2.0708175476136383,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.35760362413194,
+              "p95_ms": 2.4518631507717923,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 17.614135742187496,
+      "sla_p95_ms": 2.2613403491927153,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.870667860243053,
+              "p95_ms": 2.0708175476136383,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.35760362413194,
+              "p95_ms": 2.4518631507717923,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 17.614135742187496,
+      "sla_p95_ms": 3.0648289384647405,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.870667860243053,
+              "p95_ms": 2.0708175476136383,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.35760362413194,
+              "p95_ms": 2.4518631507717923,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 26.697004530164925,
+      "sla_p95_ms": 1.8637357928522746,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.870667860243053,
+              "p95_ms": 2.0708175476136383,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.35760362413194,
+              "p95_ms": 2.4518631507717923,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 26.697004530164925,
+      "sla_p95_ms": 2.2613403491927153,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.870667860243053,
+              "p95_ms": 2.0708175476136383,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.35760362413194,
+              "p95_ms": 2.4518631507717923,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 26.697004530164925,
+      "sla_p95_ms": 3.0648289384647405,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.870667860243053,
+              "p95_ms": 2.0708175476136383,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.35760362413194,
+              "p95_ms": 2.4518631507717923,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 13.029055989583332,
+      "sla_p95_ms": 1.9559402058792472,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 14.476728877314812,
+              "p95_ms": 2.173266895421386,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.680226417824066,
+              "p95_ms": 2.5183393810124963,
+              "capacity_rps": 0.0,
+              "error_rate": 2.331961591220777e-06,
+              "completion_rate": 0.9999976680384087,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 13.029055989583332,
+      "sla_p95_ms": 2.345803138216941,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 14.476728877314812,
+              "p95_ms": 2.173266895421386,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.680226417824066,
+              "p95_ms": 2.5183393810124963,
+              "capacity_rps": 0.0,
+              "error_rate": 2.331961591220777e-06,
+              "completion_rate": 0.9999976680384087,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 13.029055989583332,
+      "sla_p95_ms": 3.14792422626562,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 14.476728877314812,
+              "p95_ms": 2.173266895421386,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.680226417824066,
+              "p95_ms": 2.5183393810124963,
+              "capacity_rps": 600.0,
+              "error_rate": 2.331961591220777e-06,
+              "completion_rate": 0.9999976680384087,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 25.07847764756944,
+      "sla_p95_ms": 1.9559402058792472,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 14.476728877314812,
+              "p95_ms": 2.173266895421386,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.680226417824066,
+              "p95_ms": 2.5183393810124963,
+              "capacity_rps": 0.0,
+              "error_rate": 2.331961591220777e-06,
+              "completion_rate": 0.9999976680384087,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 25.07847764756944,
+      "sla_p95_ms": 2.345803138216941,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 14.476728877314812,
+              "p95_ms": 2.173266895421386,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.680226417824066,
+              "p95_ms": 2.5183393810124963,
+              "capacity_rps": 0.0,
+              "error_rate": 2.331961591220777e-06,
+              "completion_rate": 0.9999976680384087,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 25.07847764756944,
+      "sla_p95_ms": 3.14792422626562,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 14.476728877314812,
+              "p95_ms": 2.173266895421386,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.680226417824066,
+              "p95_ms": 2.5183393810124963,
+              "capacity_rps": 600.0,
+              "error_rate": 2.331961591220777e-06,
+              "completion_rate": 0.9999976680384087,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 44.60028302228008,
+      "sla_p95_ms": 1.9559402058792472,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 14.476728877314812,
+              "p95_ms": 2.173266895421386,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.680226417824066,
+              "p95_ms": 2.5183393810124963,
+              "capacity_rps": 0.0,
+              "error_rate": 2.331961591220777e-06,
+              "completion_rate": 0.9999976680384087,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 44.60028302228008,
+      "sla_p95_ms": 2.345803138216941,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 14.476728877314812,
+              "p95_ms": 2.173266895421386,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.680226417824066,
+              "p95_ms": 2.5183393810124963,
+              "capacity_rps": 0.0,
+              "error_rate": 2.331961591220777e-06,
+              "completion_rate": 0.9999976680384087,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "rf_trees_400",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 44.60028302228008,
+      "sla_p95_ms": 3.14792422626562,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 14.476728877314812,
+              "p95_ms": 2.173266895421386,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.680226417824066,
+              "p95_ms": 2.5183393810124963,
+              "capacity_rps": 600.0,
+              "error_rate": 2.331961591220777e-06,
+              "completion_rate": 0.9999976680384087,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 6.502900133634869,
+      "sla_p95_ms": 1.8766744662249597,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.829166666666666,
+              "p95_ms": 2.0851938513610664,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.225444592927632,
+              "p95_ms": 2.35076364901182,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 6.502900133634869,
+      "sla_p95_ms": 2.217978750186443,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.829166666666666,
+              "p95_ms": 2.0851938513610664,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.225444592927632,
+              "p95_ms": 2.35076364901182,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 6.502900133634869,
+      "sla_p95_ms": 2.9384545612647752,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.829166666666666,
+              "p95_ms": 2.0851938513610664,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.225444592927632,
+              "p95_ms": 2.35076364901182,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 9.527305629797148,
+      "sla_p95_ms": 1.8766744662249597,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.829166666666666,
+              "p95_ms": 2.0851938513610664,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.225444592927632,
+              "p95_ms": 2.35076364901182,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 9.527305629797148,
+      "sla_p95_ms": 2.217978750186443,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.829166666666666,
+              "p95_ms": 2.0851938513610664,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.225444592927632,
+              "p95_ms": 2.35076364901182,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 9.527305629797148,
+      "sla_p95_ms": 2.9384545612647752,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "docker",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.829166666666666,
+              "p95_ms": 2.0851938513610664,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.225444592927632,
+              "p95_ms": 2.35076364901182,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 14.786458333333332,
+      "sla_p95_ms": 1.8766744662249597,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.829166666666666,
+              "p95_ms": 2.0851938513610664,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.225444592927632,
+              "p95_ms": 2.35076364901182,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 14.786458333333332,
+      "sla_p95_ms": 2.217978750186443,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.829166666666666,
+              "p95_ms": 2.0851938513610664,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.225444592927632,
+              "p95_ms": 2.35076364901182,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 5,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 14.786458333333332,
+      "sla_p95_ms": 2.9384545612647752,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "docker",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.829166666666666,
+              "p95_ms": 2.0851938513610664,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 7.225444592927632,
+              "p95_ms": 2.35076364901182,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 8.100501130756578,
+      "sla_p95_ms": 1.9484073994190325,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.86123046875,
+              "p95_ms": 2.1648971104655916,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.000556811951753,
+              "p95_ms": 2.43087228262936,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 8.100501130756578,
+      "sla_p95_ms": 2.2978846965474755,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.86123046875,
+              "p95_ms": 2.1648971104655916,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.000556811951753,
+              "p95_ms": 2.43087228262936,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 8.100501130756578,
+      "sla_p95_ms": 3.0385903532866996,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.86123046875,
+              "p95_ms": 2.1648971104655916,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.000556811951753,
+              "p95_ms": 2.43087228262936,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 10.430893640350877,
+      "sla_p95_ms": 1.9484073994190325,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.86123046875,
+              "p95_ms": 2.1648971104655916,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.000556811951753,
+              "p95_ms": 2.43087228262936,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 10.430893640350877,
+      "sla_p95_ms": 2.2978846965474755,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.86123046875,
+              "p95_ms": 2.1648971104655916,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.000556811951753,
+              "p95_ms": 2.43087228262936,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 10.430893640350877,
+      "sla_p95_ms": 3.0385903532866996,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "docker",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.86123046875,
+              "p95_ms": 2.1648971104655916,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.000556811951753,
+              "p95_ms": 2.43087228262936,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 14.8265380859375,
+      "sla_p95_ms": 1.9484073994190325,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.86123046875,
+              "p95_ms": 2.1648971104655916,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.000556811951753,
+              "p95_ms": 2.43087228262936,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 14.8265380859375,
+      "sla_p95_ms": 2.2978846965474755,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.86123046875,
+              "p95_ms": 2.1648971104655916,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.000556811951753,
+              "p95_ms": 2.43087228262936,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 10,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 14.8265380859375,
+      "sla_p95_ms": 3.0385903532866996,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "docker",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 11.86123046875,
+              "p95_ms": 2.1648971104655916,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 9.000556811951753,
+              "p95_ms": 2.43087228262936,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 11.120903320312499,
+      "sla_p95_ms": 1.9091147889079911,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.356559244791665,
+              "p95_ms": 2.1212386543422124,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.14511990017361,
+              "p95_ms": 2.4182210660201346,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 11.120903320312499,
+      "sla_p95_ms": 2.2697298601811733,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.356559244791665,
+              "p95_ms": 2.1212386543422124,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.14511990017361,
+              "p95_ms": 2.4182210660201346,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 11.120903320312499,
+      "sla_p95_ms": 3.022776332525168,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.356559244791665,
+              "p95_ms": 2.1212386543422124,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.14511990017361,
+              "p95_ms": 2.4182210660201346,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 16.75083957248264,
+      "sla_p95_ms": 1.9091147889079911,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.356559244791665,
+              "p95_ms": 2.1212386543422124,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.14511990017361,
+              "p95_ms": 2.4182210660201346,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 16.75083957248264,
+      "sla_p95_ms": 2.2697298601811733,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.356559244791665,
+              "p95_ms": 2.1212386543422124,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.14511990017361,
+              "p95_ms": 2.4182210660201346,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 16.75083957248264,
+      "sla_p95_ms": 3.022776332525168,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.356559244791665,
+              "p95_ms": 2.1212386543422124,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.14511990017361,
+              "p95_ms": 2.4182210660201346,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 26.431399875217014,
+      "sla_p95_ms": 1.9091147889079911,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.356559244791665,
+              "p95_ms": 2.1212386543422124,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.14511990017361,
+              "p95_ms": 2.4182210660201346,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 26.431399875217014,
+      "sla_p95_ms": 2.2697298601811733,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.356559244791665,
+              "p95_ms": 2.1212386543422124,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.14511990017361,
+              "p95_ms": 2.4182210660201346,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 50,
+      "offered_rps": 300,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 26.431399875217014,
+      "sla_p95_ms": 3.022776332525168,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 12.356559244791665,
+              "p95_ms": 2.1212386543422124,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 21.14511990017361,
+              "p95_ms": 2.4182210660201346,
+              "capacity_rps": 600.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "tight",
+      "memory_budget_mib": 11.767705078125,
+      "sla_p95_ms": 1.9639965972319136,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.075227864583333,
+              "p95_ms": 2.182218441368793,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.469017650462966,
+              "p95_ms": 2.4671897542058634,
+              "capacity_rps": 0.0,
+              "error_rate": 6.172839506172159e-07,
+              "completion_rate": 0.9999993827160494,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "selective",
+      "memory_budget_mib": 11.767705078125,
+      "sla_p95_ms": 2.324704097787328,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.075227864583333,
+              "p95_ms": 2.182218441368793,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.469017650462966,
+              "p95_ms": 2.4671897542058634,
+              "capacity_rps": 0.0,
+              "error_rate": 6.172839506172159e-07,
+              "completion_rate": 0.9999993827160494,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "constrained",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 11.767705078125,
+      "sla_p95_ms": 3.0839871927573292,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.075227864583333,
+              "p95_ms": 2.182218441368793,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.469017650462966,
+              "p95_ms": 2.4671897542058634,
+              "capacity_rps": 600.0,
+              "error_rate": 6.172839506172159e-07,
+              "completion_rate": 0.9999993827160494,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "tight",
+      "memory_budget_mib": 24.27212275752315,
+      "sla_p95_ms": 1.9639965972319136,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.075227864583333,
+              "p95_ms": 2.182218441368793,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.469017650462966,
+              "p95_ms": 2.4671897542058634,
+              "capacity_rps": 0.0,
+              "error_rate": 6.172839506172159e-07,
+              "completion_rate": 0.9999993827160494,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "selective",
+      "memory_budget_mib": 24.27212275752315,
+      "sla_p95_ms": 2.324704097787328,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.075227864583333,
+              "p95_ms": 2.182218441368793,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.469017650462966,
+              "p95_ms": 2.4671897542058634,
+              "capacity_rps": 0.0,
+              "error_rate": 6.172839506172159e-07,
+              "completion_rate": 0.9999993827160494,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "selective",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 24.27212275752315,
+      "sla_p95_ms": 3.0839871927573292,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.075227864583333,
+              "p95_ms": 2.182218441368793,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.469017650462966,
+              "p95_ms": 2.4671897542058634,
+              "capacity_rps": 600.0,
+              "error_rate": 6.172839506172159e-07,
+              "completion_rate": 0.9999993827160494,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "memory_budget",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "tight",
+      "memory_budget_mib": 44.33627206307871,
+      "sla_p95_ms": 1.9639965972319136,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": false,
+        "backend": null,
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.075227864583333,
+              "p95_ms": 2.182218441368793,
+              "capacity_rps": 0.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity"
+            ],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.469017650462966,
+              "p95_ms": 2.4671897542058634,
+              "capacity_rps": 0.0,
+              "error_rate": 6.172839506172159e-07,
+              "completion_rate": 0.9999993827160494,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "selective",
+      "memory_budget_mib": 44.33627206307871,
+      "sla_p95_ms": 2.324704097787328,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.075227864583333,
+              "p95_ms": 2.182218441368793,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.469017650462966,
+              "p95_ms": 2.4671897542058634,
+              "capacity_rps": 0.0,
+              "error_rate": 6.172839506172159e-07,
+              "completion_rate": 0.9999993827160494,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "p95_sla",
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    },
+    {
+      "model": "svm_c_0p03",
+      "tenants": 100,
+      "offered_rps": 1200,
+      "budget_class": "relaxed",
+      "sla_class": "relaxed",
+      "memory_budget_mib": 44.33627206307871,
+      "sla_p95_ms": 3.0839871927573292,
+      "max_error_rate": 0.0,
+      "best_static_backend": "wasmtime",
+      "comet_decision": {
+        "admitted": true,
+        "backend": "wasmtime",
+        "candidates": [
+          {
+            "backend": "wasmtime",
+            "estimate": {
+              "memory_mib": 13.075227864583333,
+              "p95_ms": 2.182218441368793,
+              "capacity_rps": 2400.0,
+              "error_rate": 0.0,
+              "completion_rate": 1.0,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": true,
+            "reasons": [],
+            "compute_explanation": {}
+          },
+          {
+            "backend": "docker",
+            "estimate": {
+              "memory_mib": 35.469017650462966,
+              "p95_ms": 2.4671897542058634,
+              "capacity_rps": 600.0,
+              "error_rate": 6.172839506172159e-07,
+              "completion_rate": 0.9999993827160494,
+              "compute_ratio": 0.0,
+              "native_kernel_ns": 0.0,
+              "wasmtime_kernel_ns": 0.0,
+              "request_path_ns": 0.0
+            },
+            "feasible": false,
+            "reasons": [
+              "insufficient_capacity",
+              "error_rate",
+              "completion_rate"
+            ],
+            "compute_explanation": {}
+          }
+        ],
+        "policy": "memory_first_feasible_v2",
+        "compute_boundary": {}
+      }
+    }
+  ]
+}

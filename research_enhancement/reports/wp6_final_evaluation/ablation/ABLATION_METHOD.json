@@ -1,0 +1,11 @@
+{
+  "evaluation": "Deterministic held-out policy replay",
+  "scenarios": 108,
+  "compute_ablation": "Remove kernel and service-cost explanation",
+  "memory_ablation": "Replace density-dependent PSS with N=1 PSS",
+  "load_ablation": "Disable calibrated P95 interpolation correction",
+  "statistical_precision": "Inherited from measured held-out backend results",
+  "independent_policy_repetitions": false,
+  "frozen_scheduler_modified": false,
+  "heldout_tuning": false
+}
