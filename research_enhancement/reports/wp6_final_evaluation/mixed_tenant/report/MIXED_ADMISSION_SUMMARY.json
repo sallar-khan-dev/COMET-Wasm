@@ -1,0 +1,38 @@
+[
+  {
+    "phase": 1,
+    "repetitions": 20,
+    "admitted": 60,
+    "rejected": 0,
+    "wasmtime_selected": 60,
+    "docker_selected": 0,
+    "memory_violation": 0,
+    "sla_violations": 0,
+    "correctness_passed": 20,
+    "no_migration_passed": 20
+  },
+  {
+    "phase": 2,
+    "repetitions": 20,
+    "admitted": 60,
+    "rejected": 0,
+    "wasmtime_selected": 60,
+    "docker_selected": 0,
+    "memory_violation": 0,
+    "sla_violations": 0,
+    "correctness_passed": 20,
+    "no_migration_passed": 20
+  },
+  {
+    "phase": 3,
+    "repetitions": 20,
+    "admitted": 35,
+    "rejected": 25,
+    "wasmtime_selected": 35,
+    "docker_selected": 0,
+    "memory_violation": 20,
+    "sla_violations": 0,
+    "correctness_passed": 20,
+    "no_migration_passed": 20
+  }
+]

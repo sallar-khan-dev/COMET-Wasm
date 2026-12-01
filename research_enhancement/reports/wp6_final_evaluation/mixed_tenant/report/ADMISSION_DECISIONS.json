@@ -1,0 +1,6402 @@
+[
+  {
+    "repetition": 1,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.4560546875,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.4560546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.5263671875
+  },
+  {
+    "repetition": 1,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.5263671875,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.4560546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.5341796875
+  },
+  {
+    "repetition": 1,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.5341796875,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.4560546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.5419921875
+  },
+  {
+    "repetition": 1,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.96875,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.96875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.03125
+  },
+  {
+    "repetition": 1,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.03125,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.96875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.03515625
+  },
+  {
+    "repetition": 1,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.03515625,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.96875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.03515625
+  },
+  {
+    "repetition": 1,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.12109375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.13109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 1,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.12109375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.13109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.12109375
+  },
+  {
+    "repetition": 1,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.12109375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.13109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.125
+  },
+  {
+    "repetition": 2,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.318359375,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.318359375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.388671875
+  },
+  {
+    "repetition": 2,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.388671875,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.318359375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.396484375
+  },
+  {
+    "repetition": 2,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.396484375,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.318359375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.404296875
+  },
+  {
+    "repetition": 2,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.8310546875,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.8310546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.8935546875
+  },
+  {
+    "repetition": 2,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.8935546875,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.8310546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.8974609375
+  },
+  {
+    "repetition": 2,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.8974609375,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.8310546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.8974609375
+  },
+  {
+    "repetition": 2,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 13.990234375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.000234375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 2,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.990234375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.000234375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.990234375
+  },
+  {
+    "repetition": 2,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.990234375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.000234375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.990234375
+  },
+  {
+    "repetition": 3,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.4990234375,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.4990234375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.5693359375
+  },
+  {
+    "repetition": 3,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.5693359375,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.4990234375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.5771484375
+  },
+  {
+    "repetition": 3,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.5771484375,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.4990234375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.5849609375
+  },
+  {
+    "repetition": 3,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 14.0458984375,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 24.0458984375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.1083984375
+  },
+  {
+    "repetition": 3,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.1083984375,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 24.0458984375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.1083984375
+  },
+  {
+    "repetition": 3,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.1083984375,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 24.0458984375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.1083984375
+  },
+  {
+    "repetition": 3,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.2021484375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.2121484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 3,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.2021484375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.2121484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.2021484375
+  },
+  {
+    "repetition": 3,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.2021484375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.2121484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.2021484375
+  },
+  {
+    "repetition": 4,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.521484375,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.521484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.591796875
+  },
+  {
+    "repetition": 4,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.591796875,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.521484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.599609375
+  },
+  {
+    "repetition": 4,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.599609375,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.521484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.607421875
+  },
+  {
+    "repetition": 4,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 14.037109375,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 24.037109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.099609375
+  },
+  {
+    "repetition": 4,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.099609375,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 24.037109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.103515625
+  },
+  {
+    "repetition": 4,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.103515625,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 24.037109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.107421875
+  },
+  {
+    "repetition": 4,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.166015625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.176015625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 4,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.166015625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.176015625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.166015625
+  },
+  {
+    "repetition": 4,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.166015625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.176015625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.173828125
+  },
+  {
+    "repetition": 5,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.447265625,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.447265625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.517578125
+  },
+  {
+    "repetition": 5,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.517578125,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.447265625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.525390625
+  },
+  {
+    "repetition": 5,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.525390625,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.447265625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.533203125
+  },
+  {
+    "repetition": 5,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.9560546875,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.9560546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.0185546875
+  },
+  {
+    "repetition": 5,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.0185546875,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.9560546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.0224609375
+  },
+  {
+    "repetition": 5,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.0224609375,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.9560546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.0224609375
+  },
+  {
+    "repetition": 5,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.091796875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.101796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 5,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.091796875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.101796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.095703125
+  },
+  {
+    "repetition": 5,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.095703125,
+    "remaining_memory_mib": 0.006093749999999787,
+    "memory_budget_mib": 14.101796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 6,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.37109375,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.37109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.44140625
+  },
+  {
+    "repetition": 6,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.44140625,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.37109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.44921875
+  },
+  {
+    "repetition": 6,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.44921875,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.37109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.45703125
+  },
+  {
+    "repetition": 6,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.8828125,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.8828125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.94921875
+  },
+  {
+    "repetition": 6,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.94921875,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.8828125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.94921875
+  },
+  {
+    "repetition": 6,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.94921875,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.8828125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.953125
+  },
+  {
+    "repetition": 6,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.06640625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.07640625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 6,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.06640625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.07640625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.06640625
+  },
+  {
+    "repetition": 6,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.06640625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.07640625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.06640625
+  },
+  {
+    "repetition": 7,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.3349609375,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.3349609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.4052734375
+  },
+  {
+    "repetition": 7,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.4052734375,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.3349609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.4130859375
+  },
+  {
+    "repetition": 7,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.4130859375,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.3349609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.4208984375
+  },
+  {
+    "repetition": 7,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.8466796875,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.8466796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9091796875
+  },
+  {
+    "repetition": 7,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.9091796875,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.8466796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9130859375
+  },
+  {
+    "repetition": 7,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.9130859375,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.8466796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9130859375
+  },
+  {
+    "repetition": 7,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 13.9755859375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 13.9855859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 7,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.9755859375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 13.9855859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9794921875
+  },
+  {
+    "repetition": 7,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.9794921875,
+    "remaining_memory_mib": 0.006093749999999787,
+    "memory_budget_mib": 13.9855859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 8,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.458984375,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.458984375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.529296875
+  },
+  {
+    "repetition": 8,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.529296875,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.458984375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.537109375
+  },
+  {
+    "repetition": 8,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.537109375,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.458984375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.544921875
+  },
+  {
+    "repetition": 8,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.974609375,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.974609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.037109375
+  },
+  {
+    "repetition": 8,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.037109375,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.974609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.041015625
+  },
+  {
+    "repetition": 8,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.041015625,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.974609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.041015625
+  },
+  {
+    "repetition": 8,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.099609375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.109609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 8,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.099609375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.109609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.099609375
+  },
+  {
+    "repetition": 8,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.099609375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.109609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.099609375
+  },
+  {
+    "repetition": 9,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.5634765625,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.5634765625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.6337890625
+  },
+  {
+    "repetition": 9,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.6337890625,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.5634765625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.6416015625
+  },
+  {
+    "repetition": 9,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.6416015625,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.5634765625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.6494140625
+  },
+  {
+    "repetition": 9,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 14.072265625,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 24.072265625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.134765625
+  },
+  {
+    "repetition": 9,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.134765625,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 24.072265625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.138671875
+  },
+  {
+    "repetition": 9,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.138671875,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 24.072265625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.138671875
+  },
+  {
+    "repetition": 9,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.216796875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.226796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 9,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.216796875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.226796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.216796875
+  },
+  {
+    "repetition": 9,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.216796875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.226796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.216796875
+  },
+  {
+    "repetition": 10,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.357421875,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.357421875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.427734375
+  },
+  {
+    "repetition": 10,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.427734375,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.357421875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.435546875
+  },
+  {
+    "repetition": 10,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.435546875,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.357421875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.443359375
+  },
+  {
+    "repetition": 10,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.869140625,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.869140625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.931640625
+  },
+  {
+    "repetition": 10,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.931640625,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.869140625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.931640625
+  },
+  {
+    "repetition": 10,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.931640625,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.869140625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.935546875
+  },
+  {
+    "repetition": 10,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.017578125,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.027578125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 10,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.017578125,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.027578125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.017578125
+  },
+  {
+    "repetition": 10,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.017578125,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.027578125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.017578125
+  },
+  {
+    "repetition": 11,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.537109375,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.537109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.607421875
+  },
+  {
+    "repetition": 11,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.607421875,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.537109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.615234375
+  },
+  {
+    "repetition": 11,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.615234375,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.537109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.623046875
+  },
+  {
+    "repetition": 11,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 14.056640625,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 24.056640625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.123046875
+  },
+  {
+    "repetition": 11,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.123046875,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 24.056640625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.123046875
+  },
+  {
+    "repetition": 11,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.123046875,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 24.056640625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.123046875
+  },
+  {
+    "repetition": 11,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.279296875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.289296875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 11,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.279296875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.289296875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.279296875
+  },
+  {
+    "repetition": 11,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.279296875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.289296875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.279296875
+  },
+  {
+    "repetition": 12,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.423828125,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.423828125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.494140625
+  },
+  {
+    "repetition": 12,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.494140625,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.423828125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.501953125
+  },
+  {
+    "repetition": 12,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.501953125,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.423828125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.509765625
+  },
+  {
+    "repetition": 12,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.9287109375,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.9287109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9912109375
+  },
+  {
+    "repetition": 12,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.9912109375,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.9287109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9951171875
+  },
+  {
+    "repetition": 12,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.9951171875,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.9287109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9951171875
+  },
+  {
+    "repetition": 12,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.130859375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.140859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 12,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.130859375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.140859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.130859375
+  },
+  {
+    "repetition": 12,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.130859375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.140859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.130859375
+  },
+  {
+    "repetition": 13,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.6142578125,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.6142578125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.6845703125
+  },
+  {
+    "repetition": 13,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.6845703125,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.6142578125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.6923828125
+  },
+  {
+    "repetition": 13,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.6923828125,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.6142578125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.7001953125
+  },
+  {
+    "repetition": 13,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 14.130859375,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 24.130859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.193359375
+  },
+  {
+    "repetition": 13,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.193359375,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 24.130859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.197265625
+  },
+  {
+    "repetition": 13,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.197265625,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 24.130859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.197265625
+  },
+  {
+    "repetition": 13,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.302734375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.312734375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 13,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.302734375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.312734375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.306640625
+  },
+  {
+    "repetition": 13,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.306640625,
+    "remaining_memory_mib": 0.006093749999999787,
+    "memory_budget_mib": 14.312734375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 14,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.541015625,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.541015625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.611328125
+  },
+  {
+    "repetition": 14,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.611328125,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.541015625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.619140625
+  },
+  {
+    "repetition": 14,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.619140625,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.541015625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.626953125
+  },
+  {
+    "repetition": 14,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 14.056640625,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 24.056640625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.119140625
+  },
+  {
+    "repetition": 14,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.119140625,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 24.056640625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.123046875
+  },
+  {
+    "repetition": 14,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.123046875,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 24.056640625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.126953125
+  },
+  {
+    "repetition": 14,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.197265625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.207265625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 14,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.197265625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.207265625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.197265625
+  },
+  {
+    "repetition": 14,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.197265625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.207265625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.197265625
+  },
+  {
+    "repetition": 15,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.146484375,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.146484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.216796875
+  },
+  {
+    "repetition": 15,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.216796875,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.146484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.224609375
+  },
+  {
+    "repetition": 15,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.224609375,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.146484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.232421875
+  },
+  {
+    "repetition": 15,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.658203125,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.658203125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.720703125
+  },
+  {
+    "repetition": 15,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.720703125,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.658203125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.724609375
+  },
+  {
+    "repetition": 15,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.724609375,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.658203125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.724609375
+  },
+  {
+    "repetition": 15,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 13.7939453125,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 13.8039453125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 15,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.7939453125,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 13.8039453125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.7978515625
+  },
+  {
+    "repetition": 15,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.7978515625,
+    "remaining_memory_mib": 0.006093749999999787,
+    "memory_budget_mib": 13.8039453125,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 16,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.5537109375,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.5537109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.6240234375
+  },
+  {
+    "repetition": 16,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.6240234375,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.5537109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.6318359375
+  },
+  {
+    "repetition": 16,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.6318359375,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.5537109375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.6396484375
+  },
+  {
+    "repetition": 16,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 14.0732421875,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 24.0732421875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.1357421875
+  },
+  {
+    "repetition": 16,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.1357421875,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 24.0732421875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.1396484375
+  },
+  {
+    "repetition": 16,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.1396484375,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 24.0732421875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.1396484375
+  },
+  {
+    "repetition": 16,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.2255859375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.2355859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 16,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.2255859375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.2355859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.2255859375
+  },
+  {
+    "repetition": 16,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.2255859375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.2355859375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.2255859375
+  },
+  {
+    "repetition": 17,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.5185546875,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.5185546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.5888671875
+  },
+  {
+    "repetition": 17,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.5888671875,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.5185546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.5966796875
+  },
+  {
+    "repetition": 17,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.5966796875,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.5185546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.6044921875
+  },
+  {
+    "repetition": 17,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 14.0263671875,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 24.0263671875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.0888671875
+  },
+  {
+    "repetition": 17,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.0888671875,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 24.0263671875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.0927734375
+  },
+  {
+    "repetition": 17,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.0927734375,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 24.0263671875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.0927734375
+  },
+  {
+    "repetition": 17,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.2138671875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.2238671875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 17,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.2138671875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.2238671875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.2138671875
+  },
+  {
+    "repetition": 17,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.2138671875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.2238671875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.2177734375
+  },
+  {
+    "repetition": 18,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.263671875,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.263671875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.333984375
+  },
+  {
+    "repetition": 18,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.333984375,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.263671875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.341796875
+  },
+  {
+    "repetition": 18,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.341796875,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.263671875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.349609375
+  },
+  {
+    "repetition": 18,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.794921875,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.794921875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.857421875
+  },
+  {
+    "repetition": 18,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.857421875,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.794921875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.861328125
+  },
+  {
+    "repetition": 18,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.861328125,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.794921875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.861328125
+  },
+  {
+    "repetition": 18,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 13.9228515625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 13.9328515625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 18,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.9228515625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 13.9328515625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9228515625
+  },
+  {
+    "repetition": 18,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.9228515625,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 13.9328515625,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9267578125
+  },
+  {
+    "repetition": 19,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.326171875,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.326171875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.396484375
+  },
+  {
+    "repetition": 19,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.396484375,
+    "remaining_memory_mib": 24.9296875,
+    "memory_budget_mib": 38.326171875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.404296875
+  },
+  {
+    "repetition": 19,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.404296875,
+    "remaining_memory_mib": 24.921875,
+    "memory_budget_mib": 38.326171875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.412109375
+  },
+  {
+    "repetition": 19,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.8466796875,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.8466796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9091796875
+  },
+  {
+    "repetition": 19,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.9091796875,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.8466796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9130859375
+  },
+  {
+    "repetition": 19,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.9130859375,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.8466796875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.9130859375
+  },
+  {
+    "repetition": 19,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 13.974609375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 13.984609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 19,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.974609375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 13.984609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.974609375
+  },
+  {
+    "repetition": 19,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.974609375,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 13.984609375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.974609375
+  },
+  {
+    "repetition": 20,
+    "phase": 1,
+    "tenant": 3,
+    "model": "lr",
+    "memory_before_mib": 13.3232421875,
+    "remaining_memory_mib": 25.0,
+    "memory_budget_mib": 38.3232421875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 400,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.0058203064510964
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 400,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.12784325072219
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.4560546875
+  },
+  {
+    "repetition": 20,
+    "phase": 1,
+    "tenant": 4,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.4560546875,
+    "remaining_memory_mib": 24.8671875,
+    "memory_budget_mib": 38.3232421875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.13079353833593
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 500,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4174225170846384
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.4638671875
+  },
+  {
+    "repetition": 20,
+    "phase": 1,
+    "tenant": 5,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.4638671875,
+    "remaining_memory_mib": 24.859375,
+    "memory_budget_mib": 38.3232421875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 1,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.11216406842092
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 600,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.3089661
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.4716796875
+  },
+  {
+    "repetition": 20,
+    "phase": 2,
+    "tenant": 6,
+    "model": "lr",
+    "memory_before_mib": 13.896484375,
+    "remaining_memory_mib": 10.0,
+    "memory_budget_mib": 23.896484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.011533717105262298,
+        "predicted_total_load_rps": 1050,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.045431615322057
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 1050,
+        "feasible": false,
+        "reasons": [
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.160511386093845
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.958984375
+  },
+  {
+    "repetition": 20,
+    "phase": 2,
+    "tenant": 7,
+    "model": "rf_trees_400",
+    "memory_before_mib": 13.958984375,
+    "remaining_memory_mib": 9.9375,
+    "memory_budget_mib": 23.896484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006273985745615107,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1762976754948213
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 1200,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.443889135545555
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.962890625
+  },
+  {
+    "repetition": 20,
+    "phase": 2,
+    "tenant": 8,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 13.962890625,
+    "remaining_memory_mib": 9.93359375,
+    "memory_budget_mib": 23.896484375,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 2,
+        "marginal_memory_mib": 0.006412760416665719,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.1692349187961852
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 1350,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.4349125775546177
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 13.962890625
+  },
+  {
+    "repetition": 20,
+    "phase": 3,
+    "tenant": 9,
+    "model": "lr",
+    "memory_before_mib": 14.060546875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.070546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.011533717105264074,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 1.9831333862350942
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 2.298844401041667,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget",
+          "error_rate",
+          "completion_rate"
+        ],
+        "estimated_p95_ms": 2.327974052192336
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  },
+  {
+    "repetition": 20,
+    "phase": 3,
+    "tenant": 10,
+    "model": "rf_trees_400",
+    "memory_before_mib": 14.060546875,
+    "remaining_memory_mib": 0.009999999999999787,
+    "memory_budget_mib": 14.070546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006273985745613331,
+        "predicted_total_load_rps": 2000,
+        "feasible": true,
+        "reasons": [],
+        "estimated_p95_ms": 2.217788626009034
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.996500651041666,
+        "predicted_total_load_rps": 2000,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.445712401215354
+      }
+    ],
+    "admitted": true,
+    "backend": "wasmtime",
+    "route_cached": true,
+    "memory_after_mib": 14.064453125
+  },
+  {
+    "repetition": 20,
+    "phase": 3,
+    "tenant": 11,
+    "model": "svm_c_0p03",
+    "memory_before_mib": 14.064453125,
+    "remaining_memory_mib": 0.006093749999999787,
+    "memory_budget_mib": 14.070546875,
+    "sla_p95_ms": 5.123148972222222,
+    "candidates": [
+      {
+        "backend": "wasmtime",
+        "model_backend_count": 3,
+        "marginal_memory_mib": 0.006412760416667496,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.2315674403105112
+      },
+      {
+        "backend": "docker",
+        "model_backend_count": 0,
+        "marginal_memory_mib": 5.805354817708333,
+        "predicted_total_load_rps": 2200,
+        "feasible": false,
+        "reasons": [
+          "memory_budget"
+        ],
+        "estimated_p95_ms": 2.4405504075005213
+      }
+    ],
+    "admitted": false,
+    "backend": null
+  }
+]

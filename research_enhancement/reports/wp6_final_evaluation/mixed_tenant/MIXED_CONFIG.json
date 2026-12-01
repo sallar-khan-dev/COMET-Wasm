@@ -1,0 +1,54 @@
+{
+  "models": {
+    "lr": {
+      "wasm": "/home/sallar/wasiMultitenant/wasm/tenant_lr_real/target/wasm32-unknown-unknown/release/tenant_lr_real.wasm",
+      "golden": "/home/sallar/wasiMultitenant/research_enhancement/v2_references/lr_iris_golden_v1.json",
+      "reference": "/home/sallar/wasiMultitenant/research_enhancement/v2_references/lr_iris_golden_v1.json",
+      "docker_image_id": "sha256:883b5a144ebcc2cd75a22ce38b1f8dcf29a99cf0396feef939d12c9a054927e5",
+      "wasm_sha256": "f78b0eb25db720a01f5f8e9496fbc145603e75ebd670036dcc504f3f88574faf",
+      "reference_sha256": "37020d0a69705dc99f2054da29a069535512830ca20d7413dbe29c990082fc34"
+    },
+    "rf_trees_400": {
+      "wasm": "/home/sallar/wasiMultitenant/research_enhancement/wp4_compute_crossover/generated/rf_trees_400/wasm/target/wasm32-unknown-unknown/release/tenant_rf_real.wasm",
+      "golden": "/home/sallar/wasiMultitenant/research_enhancement/wp4_compute_crossover/validation/rf_trees_400_golden.json",
+      "reference": "/home/sallar/wasiMultitenant/research_enhancement/reports/wp4_scaled_gateway_adaptive/rf_trees_400/20261126_190502_3178321/rf_trees_400_golden_v2.json",
+      "docker_image_id": "sha256:8144f80001c1dc60627678a664cbca9031c952ca1cae4ce51277dc461e5c66b4",
+      "wasm_sha256": "41ad0bc10f8d8010ee114ef768c0c8f3f9981b4a99aca487eed38262d05a93ae",
+      "reference_sha256": "bfe1058c22acd9f1c9224644a022b79c244a4f8ed6643ceaabdd6ca279064e61"
+    },
+    "svm_c_0p03": {
+      "wasm": "/home/sallar/wasiMultitenant/research_enhancement/wp4_compute_crossover/generated/svm_c_0p03/wasm/target/wasm32-unknown-unknown/release/tenant_svm_real.wasm",
+      "golden": "/home/sallar/wasiMultitenant/research_enhancement/wp4_compute_crossover/validation/svm_c_0p03_golden.json",
+      "reference": "/home/sallar/wasiMultitenant/research_enhancement/reports/wp4_scaled_gateway_adaptive/svm_c_0p03/20261126_203635_3230166/svm_c_0p03_golden_v2.json",
+      "docker_image_id": "sha256:08aa8da0d92a85c107063b6af03196fe2db94fb4535843f09018cf0a1d656963",
+      "wasm_sha256": "e79cbbd6b657b5ee5db2452f2a741810a4638210b8012ff6950664435a91d324",
+      "reference_sha256": "19b5dd86e36d0bc607988363c1529b8002ebb9171850ff042d4ea6947b2c9c6a"
+    }
+  },
+  "phases": [
+    {
+      "phase": 1,
+      "offered_rps_per_tenant": 100,
+      "constraint_regime": "relaxed"
+    },
+    {
+      "phase": 2,
+      "offered_rps_per_tenant": 150,
+      "constraint_regime": "selective"
+    },
+    {
+      "phase": 3,
+      "offered_rps_per_tenant": 200,
+      "constraint_regime": "constrained"
+    }
+  ],
+  "minimum_repetitions": 20,
+  "maximum_repetitions": 60,
+  "relative_ci_target_pct": 2.5,
+  "duration_seconds": 15,
+  "server_cpu": 0,
+  "client_cpu": 1,
+  "migration_allowed": false,
+  "profile_sha256": "35c6c782dfba0889bce1b081c10ebdf44f86944963c27121fd978ebd6d959e82",
+  "scheduler_frozen": true
+}
