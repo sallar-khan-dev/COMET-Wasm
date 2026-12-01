@@ -1,0 +1,6 @@
+policy,scenarios,admitted,rejected,wasmtime_selected,docker_selected,correct_decisions,incorrect_decisions,unknown_decisions,sla_violations,memory_violations,mean_completion_rate,mean_latency_regret_pct,mean_throughput_regret_pct
+Wasmtime-only,108,108,0,108,0,0,0,108,66,0,1.0,,
+Docker-only,108,108,0,0,108,0,0,108,87,0,1.0,,
+Best-static,108,108,0,108,0,0,0,108,66,0,1.0,,
+COMET,108,40,68,32,8,0,0,108,17,0,1.0,,
+Oracle,108,0,108,0,0,0,0,108,0,0,,,
